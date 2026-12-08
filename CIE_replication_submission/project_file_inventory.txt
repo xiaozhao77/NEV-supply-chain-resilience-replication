@@ -1,0 +1,217 @@
+.DS_Store
+C&IE/.DS_Store
+C&IE/Anonymous manuscript.docx
+C&IE/Guide for authors - Computers & Industrial Engineering - ISSN 0360-8352 | ScienceDirect.com by Elsevier.pdf
+C&IE/Highlights.docx
+C&IE/Title page.docx
+C&IE/~$onymous manuscript.docx
+Energy Policy【拒稿-主题不符】/.DS_Store
+Energy Policy【拒稿-主题不符】/manuscript.docx
+Energy Policy【拒稿-主题不符】/截屏2026-07-18 13.59.09.png
+代码包1/.DS_Store
+代码包1/NEV_figures_publication/.DS_Store
+代码包1/NEV_figures_publication/fig10.eps
+代码包1/NEV_figures_publication/fig10.pdf
+代码包1/NEV_figures_publication/fig10.png
+代码包1/NEV_figures_publication/fig10.svg
+代码包1/NEV_figures_publication/fig10.tiff
+代码包1/NEV_figures_publication/fig11.eps
+代码包1/NEV_figures_publication/fig11.pdf
+代码包1/NEV_figures_publication/fig11.png
+代码包1/NEV_figures_publication/fig11.svg
+代码包1/NEV_figures_publication/fig11.tiff
+代码包1/NEV_figures_publication/fig4.eps
+代码包1/NEV_figures_publication/fig4.pdf
+代码包1/NEV_figures_publication/fig4.png
+代码包1/NEV_figures_publication/fig4.svg
+代码包1/NEV_figures_publication/fig4.tiff
+代码包1/NEV_figures_publication/fig5.eps
+代码包1/NEV_figures_publication/fig5.pdf
+代码包1/NEV_figures_publication/fig5.png
+代码包1/NEV_figures_publication/fig5.svg
+代码包1/NEV_figures_publication/fig5.tiff
+代码包1/NEV_figures_publication/fig6.eps
+代码包1/NEV_figures_publication/fig6.pdf
+代码包1/NEV_figures_publication/fig6.png
+代码包1/NEV_figures_publication/fig6.svg
+代码包1/NEV_figures_publication/fig6.tiff
+代码包1/NEV_figures_publication/fig7.eps
+代码包1/NEV_figures_publication/fig7.pdf
+代码包1/NEV_figures_publication/fig7.png
+代码包1/NEV_figures_publication/fig7.svg
+代码包1/NEV_figures_publication/fig7.tiff
+代码包1/NEV_figures_publication/fig8.eps
+代码包1/NEV_figures_publication/fig8.pdf
+代码包1/NEV_figures_publication/fig8.png
+代码包1/NEV_figures_publication/fig8.svg
+代码包1/NEV_figures_publication/fig8.tiff
+代码包1/NEV_figures_publication/fig9.eps
+代码包1/NEV_figures_publication/fig9.pdf
+代码包1/NEV_figures_publication/fig9.png
+代码包1/NEV_figures_publication/fig9.svg
+代码包1/NEV_figures_publication/fig9.tiff
+代码包1/NEV_figures_publication/fig_ranking_robustness.eps
+代码包1/NEV_figures_publication/fig_ranking_robustness.pdf
+代码包1/NEV_figures_publication/fig_ranking_robustness.png
+代码包1/NEV_figures_publication/fig_ranking_robustness.svg
+代码包1/NEV_figures_publication/fig_ranking_robustness.tiff
+代码包1/NEV_figures_publication/fig_robustness.eps
+代码包1/NEV_figures_publication/fig_robustness.pdf
+代码包1/NEV_figures_publication/fig_robustness.png
+代码包1/NEV_figures_publication/fig_robustness.svg
+代码包1/NEV_figures_publication/fig_robustness.tiff
+代码包1/彩线版/.DS_Store
+代码包1/彩线版/ranking_robustness.py
+代码包1/彩线版/robustness_check.py
+代码包1/彩线版/simulation_NEV_dual_parameter.py
+代码包1/彩线版/simulation_NEV_fixed.py
+代码包1/黑线版/ranking_robustness.py
+代码包1/黑线版/robustness_check.py
+代码包1/黑线版/simulation_NEV_dual_parameter.py
+代码包1/黑线版/simulation_NEV_fixed.py
+代码包2/.DS_Store
+代码包2/NEV_figures_publication/.DS_Store
+代码包2/NEV_figures_publication/fig10.eps
+代码包2/NEV_figures_publication/fig10.pdf
+代码包2/NEV_figures_publication/fig10.png
+代码包2/NEV_figures_publication/fig10.svg
+代码包2/NEV_figures_publication/fig10.tiff
+代码包2/NEV_figures_publication/fig11.eps
+代码包2/NEV_figures_publication/fig11.pdf
+代码包2/NEV_figures_publication/fig11.png
+代码包2/NEV_figures_publication/fig11.svg
+代码包2/NEV_figures_publication/fig11.tiff
+代码包2/NEV_figures_publication/fig4.eps
+代码包2/NEV_figures_publication/fig4.pdf
+代码包2/NEV_figures_publication/fig4.png
+代码包2/NEV_figures_publication/fig4.svg
+代码包2/NEV_figures_publication/fig4.tiff
+代码包2/NEV_figures_publication/fig5.eps
+代码包2/NEV_figures_publication/fig5.pdf
+代码包2/NEV_figures_publication/fig5.png
+代码包2/NEV_figures_publication/fig5.svg
+代码包2/NEV_figures_publication/fig5.tiff
+代码包2/NEV_figures_publication/fig6.eps
+代码包2/NEV_figures_publication/fig6.pdf
+代码包2/NEV_figures_publication/fig6.png
+代码包2/NEV_figures_publication/fig6.svg
+代码包2/NEV_figures_publication/fig6.tiff
+代码包2/NEV_figures_publication/fig7.eps
+代码包2/NEV_figures_publication/fig7.pdf
+代码包2/NEV_figures_publication/fig7.png
+代码包2/NEV_figures_publication/fig7.svg
+代码包2/NEV_figures_publication/fig7.tiff
+代码包2/NEV_figures_publication/fig8.eps
+代码包2/NEV_figures_publication/fig8.pdf
+代码包2/NEV_figures_publication/fig8.png
+代码包2/NEV_figures_publication/fig8.svg
+代码包2/NEV_figures_publication/fig8.tiff
+代码包2/NEV_figures_publication/fig9.eps
+代码包2/NEV_figures_publication/fig9.pdf
+代码包2/NEV_figures_publication/fig9.png
+代码包2/NEV_figures_publication/fig9.svg
+代码包2/NEV_figures_publication/fig9.tiff
+代码包2/NEV_figures_publication/fig_ranking_robustness.eps
+代码包2/NEV_figures_publication/fig_ranking_robustness.pdf
+代码包2/NEV_figures_publication/fig_ranking_robustness.png
+代码包2/NEV_figures_publication/fig_ranking_robustness.svg
+代码包2/NEV_figures_publication/fig_ranking_robustness.tiff
+代码包2/NEV_figures_publication/fig_robustness.eps
+代码包2/NEV_figures_publication/fig_robustness.pdf
+代码包2/NEV_figures_publication/fig_robustness.png
+代码包2/NEV_figures_publication/fig_robustness.svg
+代码包2/NEV_figures_publication/fig_robustness.tiff
+代码包2/ranking_robustness.py
+代码包2/robustness_check.py
+代码包2/simulation_NEV_dual_parameter.py
+代码包2/simulation_NEV_fixed.py
+代码包2/three_party_phase_diagram.py
+代码包2/修改前1.0.py.py
+代码包2/修改前2.0.py
+代码包2/演化路径失败版/Figure5.png
+代码包2/演化路径失败版/dynamics.py
+代码包2/演化路径失败版/main.py
+代码包2/演化路径失败版/merged_simulation.py
+代码包2/演化路径失败版/parameters.py
+数据/%E5%85%AC%E5%8F%B8%E6%96%87%E4%BB%B6141827324(%E4%BB%85%E4%BE%9Bvip%E4%BD%BF%E7%94%A8)/TRD_Co.xlsx
+数据/%E5%85%AC%E5%8F%B8%E6%96%87%E4%BB%B6141827324(%E4%BB%85%E4%BE%9Bvip%E4%BD%BF%E7%94%A8)/TRD_Co[DES][xlsx].txt
+数据/%E5%85%AC%E5%8F%B8%E6%96%87%E4%BB%B6141827324(%E4%BB%85%E4%BE%9Bvip%E4%BD%BF%E7%94%A8)/版权声明.pdf
+数据/.DS_Store
+数据/1991 投资者情绪（2007-2024）/optimized_sentiment_results.xlsx
+数据/2010-2024A股beta参考.xlsx
+数据/2025企业研发投入数据/原始数据.dta
+数据/2025企业研发投入数据/导出数据（原始+插值+填补）.xlsx
+数据/297个地级市1990-2023高新技术企业数excel数据.xlsx
+数据/CSMAR-年市场回报率文件/TRD_Yearm.xlsx
+数据/CSMAR-年市场回报率文件/TRD_Yearm[DES][xlsx].txt
+数据/CSMAR-年市场回报率文件/版权声明.pdf
+数据/CSMAR-综合年市场回报率文件/TRD_Yearcm.xlsx
+数据/CSMAR-综合年市场回报率文件/TRD_Yearcm[DES][xlsx].txt
+数据/CSMAR-综合年市场回报率文件/版权声明.pdf
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/.DS_Store
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/“人工智能+”如何赋能券商高质量发展？——基于IPO抑价率的解释_王嘉鑫.pdf
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/《管理世界》上市公司战略新兴企业数据.dta
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/《管理世界》上市公司战略新兴企业数据.xlsx
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/中国战略新兴产业综合指数样本股数据.xlsx
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/马克数据汇总（2026年5月31日更新）.pdf
+数据/《管理世界》上市公司战略性新兴产业企业数据（1999-2025年）/马克数据网-搜一搜与二维码.png
+数据/上市公司基本信息年度表232300693(仅供Vip使用)/STK_LISTEDCOINFOANL.xlsx
+数据/上市公司基本信息年度表232300693(仅供Vip使用)/STK_LISTEDCOINFOANL[DES][xlsx].txt
+数据/上市公司基本信息年度表232300693(仅供Vip使用)/版权声明.pdf
+数据/上市公司经营风险指标Stata计算代码/.DS_Store
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/.DS_Store
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/代码.do
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/原始数据.dta
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/原始数据.xlsx
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/数据说明.pdf
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险与营运资金融资决策-王竹泉.pdf
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险指标（已缩尾已剔除金融STPT）.dta
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险指标（已缩尾已剔除金融STPT）.xlsx
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险指标（已缩尾未剔除）.dta
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险指标（已缩尾未剔除）.xlsx
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险指标（未缩尾未剔除）.dta
+数据/上市公司经营风险指标Stata计算代码/上市公司经营风险指标Stata计算代码/经营风险指标（未缩尾未剔除）.xlsx
+数据/事务所国内上市公司各行业业务收入情况/事务所国内上市公司各行业业务收入情况.xlsx
+数据/事务所国内上市公司各行业业务收入情况/事务所国内上市公司各行业业务收入情况_字段说明.txt
+数据/事务所国内上市公司各行业业务收入情况/版权声明与数据来源说明.pdf
+数据/公司基本信息/公司基本信息.xlsx
+数据/公司基本信息/公司基本信息_字段说明.txt
+数据/公司基本信息/版权声明与数据来源说明.pdf
+数据/市场年回报率/市场年回报率.xlsx
+数据/市场年回报率/市场年回报率_字段说明.txt
+数据/市场年回报率/版权声明与数据来源说明.pdf
+查重+AI率/.DS_Store
+查重+AI率/23489179_zzz.docx_AI_Writing.pdf
+查重+AI率/23489179_zzz.docx_Full_Similarity.pdf
+查重+AI率/23489179_zzz.docx_Similarity.pdf
+查重+AI率/查重开票和SCI润色修改服务，专业到位.pdf
+版本/.DS_Store
+版本/中文版0.0.docx
+版本/英文版0.0.docx
+版本/英文版0.0_标红精简版.docx
+版本/赵云清-博弈小论文7.15.docx
+版本/赵云清-博弈小论文7.18.docx
+配图/.DS_Store
+配图/Figure 1. Coupled model of NEV.docx
+配图/修改版图10.docx
+配图/图10 新能源汽车供应链跨域数据治理合作机制.docx
+配图/图10彩色版.docx
+配图/配图参考/ChatGPT Image 2026年7月6日 20_20_44.png
+配图/配图参考/ChatGPT Image 2026年7月8日 14_24_40.png
+配图/配图参考/ChatGPT Image 2026年7月8日 15_01_08.png
+配图/配图参考/ChatGPT Image 2026年7月8日 15_08_04.png
+配图/配图参考/ChatGPT Image 2026年7月8日 15_26_32.png
+配图/配图参考/model_structure_diagram.svg
+配图/配图参考/tripartite_relationship_diagram.svg
+配图/配图参考/图片.png
+配图/配图参考/图片1.png
+配图/配图参考/截屏2026-07-07 19.10.53.png
+配图/配图参考/截屏2026-07-07 19.10.56.png
+配图/配图参考/截屏2026-07-07 19.11.05.png
+配图/配图参考/截屏2026-07-07 19.11.16.png
+配图/配图参考/截屏2026-07-08 14.03.29.png
+配图/配图参考/截屏2026-07-09 12.17.44 (2).png
+配图/配图参考/截屏2026-07-09 12.17.51 (2).png
+配图/配图参考/截屏2026-07-09 13.27.46.png
+配图/配图参考/截屏2026-07-09 13.27.53.png
+配图/配图参考/截屏2026-07-09 13.27.54.png

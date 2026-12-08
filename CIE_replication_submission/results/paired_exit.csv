@@ -1,0 +1,7 @@
+stage,policy,gL,gM,gB,corner
+Threshold-crossing,Continued,68.60000000000002,14.799999999999997,16.6,8
+Threshold-crossing,Credit exit,-431.4,14.799999999999997,16.6,7
+Threshold-crossing,All policy off,-431.4,14.799999999999997,16.6,7
+Joint-incentive,Continued,1459.0,127.0,49.0,8
+Joint-incentive,Credit exit,959.0,127.0,49.0,8
+Joint-incentive,All policy off,259.0,87.0,29.0,8

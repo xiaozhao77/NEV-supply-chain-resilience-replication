@@ -1,0 +1,8 @@
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+/private/tmp/CIE-audit/legacy/simulation_NEV_dual_parameter.py:236: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Saved -> /private/tmp/CIE-audit/legacy/NEV_figures_publication/fig10.png  (+tiff/pdf/eps/svg)
+Saved -> /private/tmp/CIE-audit/legacy/NEV_figures_publication/fig11.png  (+tiff/pdf/eps/svg)
+
+Done. Font used: Times New Roman

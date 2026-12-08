@@ -1,0 +1,26 @@
+variant,Vb,db,E7_lead_eigenvalue,corner
+original,80,0.02,-231.40000000000003,1
+original,400,0.02,63.0,1
+original,80,0.08,-251.2,1
+original,400,0.08,24.0,8
+original,80,0.12,-264.40000000000003,7
+downstream lower,80,0.02,-167.00000000000006,1
+downstream lower,400,0.02,127.39999999999999,1
+downstream lower,80,0.08,-191.0,1
+downstream lower,400,0.08,84.19999999999999,1
+downstream lower,80,0.12,-207.00000000000006,1
+downstream higher,80,0.02,-295.8,1
+downstream higher,400,0.02,-1.3999999999999915,1
+downstream higher,80,0.08,-311.4,7
+downstream higher,400,0.08,-36.19999999999999,7
+downstream higher,80,0.12,-321.8,7
+half passive spillover,80,0.02,-70.40000000000003,1
+half passive spillover,400,0.02,224.0,1
+half passive spillover,80,0.08,-100.69999999999999,1
+half passive spillover,400,0.08,174.5,8
+half passive spillover,80,0.12,-120.90000000000003,7
+zero passive spillover,80,0.02,90.59999999999997,1
+zero passive spillover,400,0.02,385.0,1
+zero passive spillover,80,0.08,49.80000000000001,8
+zero passive spillover,400,0.08,325.0,8
+zero passive spillover,80,0.12,22.599999999999966,8

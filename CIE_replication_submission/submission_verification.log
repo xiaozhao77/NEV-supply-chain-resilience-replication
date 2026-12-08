@@ -1,0 +1,2 @@
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+Saved -> /private/tmp/CIE-submission/results/fig_ranking_robustness.png  (+tiff/pdf/eps/svg)

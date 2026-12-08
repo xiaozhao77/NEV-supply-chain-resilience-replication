@@ -1,0 +1,3007 @@
+stage,policy,time,alpha,beta,gamma
+Threshold-crossing,Continued,0.0,0.99,0.99,0.99
+Threshold-crossing,Continued,0.01,0.994954615476765,0.9913590816762406,0.9915139435388742
+Threshold-crossing,Continued,0.02,0.9974596706801351,0.9925371702912805,0.9928015578866477
+Threshold-crossing,Continued,0.03,0.998722091994609,0.9935566543462374,0.9938955040506617
+Threshold-crossing,Continued,0.04,0.9993573516811811,0.9944380410706779,0.9948242752784876
+Threshold-crossing,Continued,0.05,0.9996768309133094,0.9951995946247854,0.9956124430954203
+Threshold-crossing,Continued,0.06,0.9998374744455267,0.9958573591121077,0.9962810661209844
+Threshold-crossing,Continued,0.07,0.9999182534458897,0.9964253294629696,0.9968481292796307
+Threshold-crossing,Continued,0.08,0.9999588776137666,0.9969156670841205,0.9973289601301207
+Threshold-crossing,Continued,0.09,0.9999793106792249,0.9973389175541443,0.9977366037965665
+Threshold-crossing,Continued,0.1,0.9999895895791133,0.9977042135224983,0.9980821524226304
+Threshold-crossing,Continued,0.11,0.9999947611185533,0.9980194573841441,0.9983750310381561
+Threshold-crossing,Continued,0.12,0.9999973633580351,0.9982914829871535,0.9986232438553514
+Threshold-crossing,Continued,0.13,0.9999986729095297,0.9985261975180905,0.9988335855658939
+Threshold-crossing,Continued,0.14,0.9999993319919319,0.9987287053938824,0.9990118221131516
+Threshold-crossing,Continued,0.15,0.9999996637283154,0.9989034161137494,0.9991628450448061
+Threshold-crossing,Continued,0.16,0.9999998307134428,0.9990541379734597,0.9992908031192884
+Threshold-crossing,Continued,0.17,0.9999999147734514,0.9991841593826561,0.9993992143911513
+Threshold-crossing,Continued,0.18,0.9999999570913635,0.9992963193566162,0.9994910615863579
+Threshold-crossing,Continued,0.19,0.9999999783962352,0.9993930685757836,0.9995688731994316
+Threshold-crossing,Continued,0.2,0.9999999891225538,0.9994765222405781,0.9996347924079563
+Threshold-crossing,Continued,0.21,0.9999999945230924,0.9995485058002117,0.9996906356052149
+Threshold-crossing,Continued,0.22,0.9999999972422604,0.9996105944986077,0.9997379420939762
+Threshold-crossing,Continued,0.23,0.9999999986113937,0.9996641475603556,0.9997780162611457
+Threshold-crossing,Continued,0.24,0.9999999993007831,0.999710337733516,0.9998119633602499
+Threshold-crossing,Continued,0.25,0.9999999996479125,0.9997501768127638,0.9998407198628899
+Threshold-crossing,Continued,0.26,0.9999999998227058,0.999784537684498,0.9998650791979847
+Threshold-crossing,Continued,0.27,0.9999999999107223,0.9998141733641064,0.9998857135757955
+Threshold-crossing,Continued,0.28,0.9999999999550433,0.9998397334326578,0.9999031924893903
+Threshold-crossing,Continued,0.29,0.9999999999773614,0.9998617782260946,0.9999179983973518
+Threshold-crossing,Continued,0.3,0.9999999999886,0.999880791082732,0.999930540015775
+Threshold-crossing,Continued,0.31,0.9999999999942593,0.9998971889134791,0.9999411635829241
+Threshold-crossing,Continued,0.32,0.9999999999971092,0.9999113313236111,0.9999501624050323
+Threshold-crossing,Continued,0.33,0.9999999999985443,0.9999235284838996,0.9999577849449802
+Threshold-crossing,Continued,0.34,0.9999999999992668,0.9999340479220726,0.999964241675897
+Threshold-crossing,Continued,0.35000000000000003,0.9999999999996307,0.9999431203823242,0.9999697108879928
+Threshold-crossing,Continued,0.36,0.9999999999998141,0.9999509448804895,0.9999743436083014
+Threshold-crossing,Continued,0.37,0.9999999999999063,0.9999576930650812,0.9999782677687098
+Threshold-crossing,Continued,0.38,0.9999999999999529,0.9999635129793556,0.999981591737031
+Threshold-crossing,Continued,0.39,0.9999999999999762,0.9999685323065571,0.9999844073083864
+Threshold-crossing,Continued,0.4,0.999999999999988,0.9999728611692547,0.999986792239333
+Threshold-crossing,Continued,0.41000000000000003,0.999999999999994,0.9999765945439767,0.9999888123945928
+Threshold-crossing,Continued,0.42,0.9999999999999969,0.9999798143439678,0.9999905235655789
+Threshold-crossing,Continued,0.43,0.9999999999999984,0.9999825912156429,0.9999919730108777
+Threshold-crossing,Continued,0.44,0.9999999999999993,0.9999849860880717,0.9999932007611843
+Threshold-crossing,Continued,0.45,0.9999999999999996,0.9999870515094241,0.9999942407246978
+Threshold-crossing,Continued,0.46,0.9999999999999998,0.9999888327996547,0.9999951216234809
+Threshold-crossing,Continued,0.47000000000000003,1.0,0.9999903690446794,0.999995867786629
+Threshold-crossing,Continued,0.48,1.0,0.9999916939538395,0.9999964998221382
+Threshold-crossing,Continued,0.49,1.0,0.999992836599441,0.9999970351860276
+Threshold-crossing,Continued,0.5,1.0,0.9999938220545834,0.9999974886644175
+Threshold-crossing,Continued,0.51,1.0,0.9999946719432661,0.9999978727818839
+Threshold-crossing,Continued,0.52,1.0,0.9999954049148305,0.9999981981473548
+Threshold-crossing,Continued,0.53,1.0,0.9999960370531478,0.9999984737471079
+Threshold-crossing,Continued,0.54,1.0,0.9999965822295224,0.9999987071929526
+Threshold-crossing,Continued,0.55,1.0,0.9999970524070527,0.9999989049324564
+Threshold-crossing,Continued,0.56,1.0,0.999997457903128,0.9999990724270158
+Threshold-crossing,Continued,0.5700000000000001,1.0,0.9999978076158162,0.9999992143026926
+Threshold-crossing,Continued,0.58,1.0,0.99999810921911,0.99999933447798
+Threshold-crossing,Continued,0.59,1.0,0.9999983693313169,0.9999994362720257
+Threshold-crossing,Continued,0.6,1.0,0.9999985936602829,0.9999995224963041
+Threshold-crossing,Continued,0.61,1.0,0.9999987871286415,0.9999995955322651
+Threshold-crossing,Continued,0.62,1.0,0.999998953981832,0.9999996573971087
+Threshold-crossing,Continued,0.63,1.0,0.9999990978812587,0.9999997097994971
+Threshold-crossing,Continued,0.64,1.0,0.9999992219846341,0.9999997541867467
+Threshold-crossing,Continued,0.65,1.0,0.9999993290152706,0.9999997917848022
+Threshold-crossing,Continued,0.66,1.0,0.9999994213218397,0.9999998236320957
+Threshold-crossing,Continued,0.67,1.0,0.9999995009299102,0.9999998506082272
+Threshold-crossing,Continued,0.68,1.0,0.9999995695863971,0.9999998734582587
+Threshold-crossing,Continued,0.6900000000000001,1.0,0.9999996287978953,0.9999998928132926
+Threshold-crossing,Continued,0.7000000000000001,1.0,0.9999996798637388,0.9999999092079017
+Threshold-crossing,Continued,0.71,1.0,0.9999997239045156,0.999999923094894
+Threshold-crossing,Continued,0.72,1.0,0.9999997618866546,0.999999934857819
+Threshold-crossing,Continued,0.73,1.0,0.9999997946436354,0.9999999448215603
+Threshold-crossing,Continued,0.74,1.0,0.9999998228942767,0.9999999532613102
+Threshold-crossing,Continued,0.75,1.0,0.9999998472585099,0.9999999604101686
+Threshold-crossing,Continued,0.76,1.0,0.9999998682709836,0.9999999664655821
+Threshold-crossing,Continued,0.77,1.0,0.9999998863927957,0.9999999715947975
+Threshold-crossing,Continued,0.78,1.0,0.9999999020216106,0.9999999759394801
+Threshold-crossing,Continued,0.79,1.0,0.9999999155003871,0.9999999796196273
+Threshold-crossing,Continued,0.8,1.0,0.999999927124904,0.9999999827368818
+Threshold-crossing,Continued,0.81,1.0,0.999999937150249,0.9999999853773407
+Threshold-crossing,Continued,0.8200000000000001,1.0,0.9999999457964186,0.9999999876139315
+Threshold-crossing,Continued,0.8300000000000001,1.0,0.9999999532531447,0.9999999895084274
+Threshold-crossing,Continued,0.84,1.0,0.9999999596840571,0.9999999911131529
+Threshold-crossing,Continued,0.85,1.0,0.9999999652302763,0.9999999924724298
+Threshold-crossing,Continued,0.86,1.0,0.9999999700135083,0.9999999936237998
+Threshold-crossing,Continued,0.87,1.0,0.9999999741387164,0.9999999945990636
+Threshold-crossing,Continued,0.88,1.0,0.9999999776964241,0.9999999954251573
+Threshold-crossing,Continued,0.89,1.0,0.9999999807647023,0.9999999961248967
+Threshold-crossing,Continued,0.9,1.0,0.9999999834108806,0.9999999967176083
+Threshold-crossing,Continued,0.91,1.0,0.9999999856930273,0.9999999972196625
+Threshold-crossing,Continued,0.92,1.0,0.9999999876612214,0.9999999976449256
+Threshold-crossing,Continued,0.93,1.0,0.9999999893586534,0.999999998005143
+Threshold-crossing,Continued,0.9400000000000001,1.0,0.9999999908225717,0.9999999983102639
+Threshold-crossing,Continued,0.9500000000000001,1.0,0.9999999920851003,0.9999999985687154
+Threshold-crossing,Continued,0.96,1.0,0.9999999931739441,0.9999999987876358
+Threshold-crossing,Continued,0.97,1.0,0.9999999941129971,0.9999999989730715
+Threshold-crossing,Continued,0.98,1.0,0.9999999949228655,0.999999999130144
+Threshold-crossing,Continued,0.99,1.0,0.9999999956213212,0.9999999992631918
+Threshold-crossing,Continued,1.0,1.0,0.9999999962236912,0.9999999993758895
+Threshold-crossing,Continued,1.01,1.0,0.9999999967431938,0.9999999994713495
+Threshold-crossing,Continued,1.02,1.0,0.999999997191229,0.9999999995522086
+Threshold-crossing,Continued,1.03,1.0,0.9999999975776284,0.9999999996206999
+Threshold-crossing,Continued,1.04,1.0,0.9999999979108714,0.9999999996787152
+Threshold-crossing,Continued,1.05,1.0,0.9999999981982706,0.999999999727857
+Threshold-crossing,Continued,1.06,1.0,0.9999999984461325,0.9999999997694824
+Threshold-crossing,Continued,1.07,1.0,0.9999999986598962,0.9999999998047409
+Threshold-crossing,Continued,1.08,1.0,0.9999999988442527,0.9999999998346065
+Threshold-crossing,Continued,1.09,1.0,0.9999999990032478,0.9999999998599041
+Threshold-crossing,Continued,1.1,1.0,0.9999999991403699,0.9999999998813323
+Threshold-crossing,Continued,1.11,1.0,0.9999999992586281,0.9999999998994828
+Threshold-crossing,Continued,1.12,1.0,0.9999999993606179,0.9999999999148574
+Threshold-crossing,Continued,1.1300000000000001,1.0,0.9999999994485769,0.9999999999278804
+Threshold-crossing,Continued,1.1400000000000001,1.0,0.9999999995244355,0.9999999999389113
+Threshold-crossing,Continued,1.1500000000000001,1.0,0.9999999995898585,0.999999999948255
+Threshold-crossing,Continued,1.16,1.0,0.9999999996462812,0.9999999999561695
+Threshold-crossing,Continued,1.17,1.0,0.9999999996949418,0.9999999999628737
+Threshold-crossing,Continued,1.18,1.0,0.9999999997369085,0.9999999999685523
+Threshold-crossing,Continued,1.19,1.0,0.9999999997731015,0.9999999999733622
+Threshold-crossing,Continued,1.2,1.0,0.9999999998043159,0.9999999999774367
+Threshold-crossing,Continued,1.21,1.0,0.9999999998312359,0.9999999999808877
+Threshold-crossing,Continued,1.22,1.0,0.9999999998544524,0.9999999999838112
+Threshold-crossing,Continued,1.23,1.0,0.9999999998744753,0.9999999999862872
+Threshold-crossing,Continued,1.24,1.0,0.9999999998917437,0.9999999999883846
+Threshold-crossing,Continued,1.25,1.0,0.9999999999066362,0.9999999999901612
+Threshold-crossing,Continued,1.26,1.0,0.9999999999194802,0.9999999999916662
+Threshold-crossing,Continued,1.27,1.0,0.9999999999305573,0.9999999999929408
+Threshold-crossing,Continued,1.28,1.0,0.9999999999401104,0.9999999999940206
+Threshold-crossing,Continued,1.29,1.0,0.9999999999483493,0.9999999999949352
+Threshold-crossing,Continued,1.3,1.0,0.999999999955455,0.9999999999957099
+Threshold-crossing,Continued,1.31,1.0,0.999999999961583,0.999999999996366
+Threshold-crossing,Continued,1.32,1.0,0.9999999999668678,0.9999999999969218
+Threshold-crossing,Continued,1.33,1.0,0.9999999999714257,0.9999999999973928
+Threshold-crossing,Continued,1.34,1.0,0.9999999999753568,0.9999999999977915
+Threshold-crossing,Continued,1.35,1.0,0.999999999978747,0.9999999999981293
+Threshold-crossing,Continued,1.36,1.0,0.9999999999816707,0.9999999999984155
+Threshold-crossing,Continued,1.37,1.0,0.9999999999841922,0.9999999999986577
+Threshold-crossing,Continued,1.3800000000000001,1.0,0.9999999999863669,0.9999999999988631
+Threshold-crossing,Continued,1.3900000000000001,1.0,0.9999999999882423,0.999999999999037
+Threshold-crossing,Continued,1.4000000000000001,1.0,0.9999999999898599,0.9999999999991842
+Threshold-crossing,Continued,1.41,1.0,0.9999999999912548,0.999999999999309
+Threshold-crossing,Continued,1.42,1.0,0.9999999999924578,0.9999999999994147
+Threshold-crossing,Continued,1.43,1.0,0.9999999999934954,0.9999999999995042
+Threshold-crossing,Continued,1.44,1.0,0.9999999999943903,0.9999999999995801
+Threshold-crossing,Continued,1.45,1.0,0.9999999999951621,0.9999999999996443
+Threshold-crossing,Continued,1.46,1.0,0.9999999999958276,0.9999999999996987
+Threshold-crossing,Continued,1.47,1.0,0.9999999999964015,0.9999999999997449
+Threshold-crossing,Continued,1.48,1.0,0.9999999999968965,0.9999999999997837
+Threshold-crossing,Continued,1.49,1.0,0.9999999999973235,0.9999999999998168
+Threshold-crossing,Continued,1.5,1.0,0.9999999999976916,0.9999999999998448
+Threshold-crossing,Continued,1.51,1.0,0.9999999999980094,0.9999999999998685
+Threshold-crossing,Continued,1.52,1.0,0.9999999999982832,0.9999999999998888
+Threshold-crossing,Continued,1.53,1.0,0.9999999999985194,0.9999999999999056
+Threshold-crossing,Continued,1.54,1.0,0.999999999998723,0.9999999999999201
+Threshold-crossing,Continued,1.55,1.0,0.9999999999988987,0.9999999999999323
+Threshold-crossing,Continued,1.56,1.0,0.9999999999990501,0.9999999999999427
+Threshold-crossing,Continued,1.57,1.0,0.9999999999991809,0.9999999999999514
+Threshold-crossing,Continued,1.58,1.0,0.9999999999992935,0.9999999999999589
+Threshold-crossing,Continued,1.59,1.0,0.9999999999993907,0.9999999999999651
+Threshold-crossing,Continued,1.6,1.0,0.9999999999994746,0.9999999999999705
+Threshold-crossing,Continued,1.61,1.0,0.9999999999995468,0.9999999999999749
+Threshold-crossing,Continued,1.62,1.0,0.9999999999996092,0.9999999999999789
+Threshold-crossing,Continued,1.6300000000000001,1.0,0.9999999999996629,0.999999999999982
+Threshold-crossing,Continued,1.6400000000000001,1.0,0.9999999999997093,0.9999999999999849
+Threshold-crossing,Continued,1.6500000000000001,1.0,0.9999999999997493,0.9999999999999871
+Threshold-crossing,Continued,1.6600000000000001,1.0,0.9999999999997837,0.9999999999999891
+Threshold-crossing,Continued,1.67,1.0,0.9999999999998135,0.9999999999999907
+Threshold-crossing,Continued,1.68,1.0,0.9999999999998392,0.9999999999999922
+Threshold-crossing,Continued,1.69,1.0,0.9999999999998612,0.9999999999999933
+Threshold-crossing,Continued,1.7,1.0,0.9999999999998803,0.9999999999999944
+Threshold-crossing,Continued,1.71,1.0,0.9999999999998967,0.9999999999999953
+Threshold-crossing,Continued,1.72,1.0,0.999999999999911,0.999999999999996
+Threshold-crossing,Continued,1.73,1.0,0.9999999999999232,0.9999999999999967
+Threshold-crossing,Continued,1.74,1.0,0.9999999999999338,0.9999999999999971
+Threshold-crossing,Continued,1.75,1.0,0.9999999999999429,0.9999999999999976
+Threshold-crossing,Continued,1.76,1.0,0.9999999999999507,0.999999999999998
+Threshold-crossing,Continued,1.77,1.0,0.9999999999999576,0.9999999999999982
+Threshold-crossing,Continued,1.78,1.0,0.9999999999999634,0.9999999999999984
+Threshold-crossing,Continued,1.79,1.0,0.9999999999999685,0.9999999999999987
+Threshold-crossing,Continued,1.8,1.0,0.9999999999999727,0.9999999999999989
+Threshold-crossing,Continued,1.81,1.0,0.9999999999999765,0.9999999999999991
+Threshold-crossing,Continued,1.82,1.0,0.9999999999999798,0.9999999999999993
+Threshold-crossing,Continued,1.83,1.0,0.9999999999999825,0.9999999999999993
+Threshold-crossing,Continued,1.84,1.0,0.9999999999999849,0.9999999999999996
+Threshold-crossing,Continued,1.85,1.0,0.9999999999999869,0.9999999999999996
+Threshold-crossing,Continued,1.86,1.0,0.9999999999999889,0.9999999999999996
+Threshold-crossing,Continued,1.87,1.0,0.9999999999999902,0.9999999999999996
+Threshold-crossing,Continued,1.8800000000000001,1.0,0.9999999999999916,0.9999999999999998
+Threshold-crossing,Continued,1.8900000000000001,1.0,0.9999999999999929,0.9999999999999998
+Threshold-crossing,Continued,1.9000000000000001,1.0,0.9999999999999938,0.9999999999999998
+Threshold-crossing,Continued,1.9100000000000001,1.0,0.9999999999999947,0.9999999999999998
+Threshold-crossing,Continued,1.92,1.0,0.9999999999999953,0.9999999999999998
+Threshold-crossing,Continued,1.93,1.0,0.999999999999996,0.9999999999999998
+Threshold-crossing,Continued,1.94,1.0,0.9999999999999967,1.0
+Threshold-crossing,Continued,1.95,1.0,0.9999999999999971,1.0
+Threshold-crossing,Continued,1.96,1.0,0.9999999999999976,1.0
+Threshold-crossing,Continued,1.97,1.0,0.9999999999999978,1.0
+Threshold-crossing,Continued,1.98,1.0,0.999999999999998,1.0
+Threshold-crossing,Continued,1.99,1.0,0.9999999999999984,1.0
+Threshold-crossing,Continued,2.0,1.0,0.9999999999999987,1.0
+Threshold-crossing,Continued,2.0100000000000002,1.0,0.9999999999999989,1.0
+Threshold-crossing,Continued,2.02,1.0,0.9999999999999989,1.0
+Threshold-crossing,Continued,2.0300000000000002,1.0,0.9999999999999991,1.0
+Threshold-crossing,Continued,2.04,1.0,0.9999999999999991,1.0
+Threshold-crossing,Continued,2.05,1.0,0.9999999999999993,1.0
+Threshold-crossing,Continued,2.06,1.0,0.9999999999999993,1.0
+Threshold-crossing,Continued,2.07,1.0,0.9999999999999996,1.0
+Threshold-crossing,Continued,2.08,1.0,0.9999999999999996,1.0
+Threshold-crossing,Continued,2.09,1.0,0.9999999999999996,1.0
+Threshold-crossing,Continued,2.1,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.11,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.12,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.13,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.14,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.15,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.16,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.17,1.0,0.9999999999999998,1.0
+Threshold-crossing,Continued,2.18,1.0,1.0,1.0
+Threshold-crossing,Continued,2.19,1.0,1.0,1.0
+Threshold-crossing,Continued,2.2,1.0,1.0,1.0
+Threshold-crossing,Continued,2.21,1.0,1.0,1.0
+Threshold-crossing,Continued,2.22,1.0,1.0,1.0
+Threshold-crossing,Continued,2.23,1.0,1.0,1.0
+Threshold-crossing,Continued,2.24,1.0,1.0,1.0
+Threshold-crossing,Continued,2.25,1.0,1.0,1.0
+Threshold-crossing,Continued,2.2600000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,2.27,1.0,1.0,1.0
+Threshold-crossing,Continued,2.2800000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,2.29,1.0,1.0,1.0
+Threshold-crossing,Continued,2.3000000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,2.31,1.0,1.0,1.0
+Threshold-crossing,Continued,2.32,1.0,1.0,1.0
+Threshold-crossing,Continued,2.33,1.0,1.0,1.0
+Threshold-crossing,Continued,2.34,1.0,1.0,1.0
+Threshold-crossing,Continued,2.35,1.0,1.0,1.0
+Threshold-crossing,Continued,2.36,1.0,1.0,1.0
+Threshold-crossing,Continued,2.37,1.0,1.0,1.0
+Threshold-crossing,Continued,2.38,1.0,1.0,1.0
+Threshold-crossing,Continued,2.39,1.0,1.0,1.0
+Threshold-crossing,Continued,2.4,1.0,1.0,1.0
+Threshold-crossing,Continued,2.41,1.0,1.0,1.0
+Threshold-crossing,Continued,2.42,1.0,1.0,1.0
+Threshold-crossing,Continued,2.43,1.0,1.0,1.0
+Threshold-crossing,Continued,2.44,1.0,1.0,1.0
+Threshold-crossing,Continued,2.45,1.0,1.0,1.0
+Threshold-crossing,Continued,2.46,1.0,1.0,1.0
+Threshold-crossing,Continued,2.47,1.0,1.0,1.0
+Threshold-crossing,Continued,2.48,1.0,1.0,1.0
+Threshold-crossing,Continued,2.49,1.0,1.0,1.0
+Threshold-crossing,Continued,2.5,1.0,1.0,1.0
+Threshold-crossing,Continued,2.5100000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,2.52,1.0,1.0,1.0
+Threshold-crossing,Continued,2.5300000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,2.54,1.0,1.0,1.0
+Threshold-crossing,Continued,2.5500000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,2.56,1.0,1.0,1.0
+Threshold-crossing,Continued,2.57,1.0,1.0,1.0
+Threshold-crossing,Continued,2.58,1.0,1.0,1.0
+Threshold-crossing,Continued,2.59,1.0,1.0,1.0
+Threshold-crossing,Continued,2.6,1.0,1.0,1.0
+Threshold-crossing,Continued,2.61,1.0,1.0,1.0
+Threshold-crossing,Continued,2.62,1.0,1.0,1.0
+Threshold-crossing,Continued,2.63,1.0,1.0,1.0
+Threshold-crossing,Continued,2.64,1.0,1.0,1.0
+Threshold-crossing,Continued,2.65,1.0,1.0,1.0
+Threshold-crossing,Continued,2.66,1.0,1.0,1.0
+Threshold-crossing,Continued,2.67,1.0,1.0,1.0
+Threshold-crossing,Continued,2.68,1.0,1.0,1.0
+Threshold-crossing,Continued,2.69,1.0,1.0,1.0
+Threshold-crossing,Continued,2.7,1.0,1.0,1.0
+Threshold-crossing,Continued,2.71,1.0,1.0,1.0
+Threshold-crossing,Continued,2.72,1.0,1.0,1.0
+Threshold-crossing,Continued,2.73,1.0,1.0,1.0
+Threshold-crossing,Continued,2.74,1.0,1.0,1.0
+Threshold-crossing,Continued,2.75,1.0,1.0,1.0
+Threshold-crossing,Continued,2.7600000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,2.77,1.0,1.0,1.0
+Threshold-crossing,Continued,2.7800000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,2.79,1.0,1.0,1.0
+Threshold-crossing,Continued,2.8000000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,2.81,1.0,1.0,1.0
+Threshold-crossing,Continued,2.82,1.0,1.0,1.0
+Threshold-crossing,Continued,2.83,1.0,1.0,1.0
+Threshold-crossing,Continued,2.84,1.0,1.0,1.0
+Threshold-crossing,Continued,2.85,1.0,1.0,1.0
+Threshold-crossing,Continued,2.86,1.0,1.0,1.0
+Threshold-crossing,Continued,2.87,1.0,1.0,1.0
+Threshold-crossing,Continued,2.88,1.0,1.0,1.0
+Threshold-crossing,Continued,2.89,1.0,1.0,1.0
+Threshold-crossing,Continued,2.9,1.0,1.0,1.0
+Threshold-crossing,Continued,2.91,1.0,1.0,1.0
+Threshold-crossing,Continued,2.92,1.0,1.0,1.0
+Threshold-crossing,Continued,2.93,1.0,1.0,1.0
+Threshold-crossing,Continued,2.94,1.0,1.0,1.0
+Threshold-crossing,Continued,2.95,1.0,1.0,1.0
+Threshold-crossing,Continued,2.96,1.0,1.0,1.0
+Threshold-crossing,Continued,2.97,1.0,1.0,1.0
+Threshold-crossing,Continued,2.98,1.0,1.0,1.0
+Threshold-crossing,Continued,2.99,1.0,1.0,1.0
+Threshold-crossing,Continued,3.0,1.0,1.0,1.0
+Threshold-crossing,Continued,3.0100000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.02,1.0,1.0,1.0
+Threshold-crossing,Continued,3.0300000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.04,1.0,1.0,1.0
+Threshold-crossing,Continued,3.0500000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.06,1.0,1.0,1.0
+Threshold-crossing,Continued,3.0700000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.08,1.0,1.0,1.0
+Threshold-crossing,Continued,3.09,1.0,1.0,1.0
+Threshold-crossing,Continued,3.1,1.0,1.0,1.0
+Threshold-crossing,Continued,3.11,1.0,1.0,1.0
+Threshold-crossing,Continued,3.12,1.0,1.0,1.0
+Threshold-crossing,Continued,3.13,1.0,1.0,1.0
+Threshold-crossing,Continued,3.14,1.0,1.0,1.0
+Threshold-crossing,Continued,3.15,1.0,1.0,1.0
+Threshold-crossing,Continued,3.16,1.0,1.0,1.0
+Threshold-crossing,Continued,3.17,1.0,1.0,1.0
+Threshold-crossing,Continued,3.18,1.0,1.0,1.0
+Threshold-crossing,Continued,3.19,1.0,1.0,1.0
+Threshold-crossing,Continued,3.2,1.0,1.0,1.0
+Threshold-crossing,Continued,3.21,1.0,1.0,1.0
+Threshold-crossing,Continued,3.22,1.0,1.0,1.0
+Threshold-crossing,Continued,3.23,1.0,1.0,1.0
+Threshold-crossing,Continued,3.24,1.0,1.0,1.0
+Threshold-crossing,Continued,3.25,1.0,1.0,1.0
+Threshold-crossing,Continued,3.2600000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.27,1.0,1.0,1.0
+Threshold-crossing,Continued,3.2800000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.29,1.0,1.0,1.0
+Threshold-crossing,Continued,3.3000000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.31,1.0,1.0,1.0
+Threshold-crossing,Continued,3.3200000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.33,1.0,1.0,1.0
+Threshold-crossing,Continued,3.34,1.0,1.0,1.0
+Threshold-crossing,Continued,3.35,1.0,1.0,1.0
+Threshold-crossing,Continued,3.36,1.0,1.0,1.0
+Threshold-crossing,Continued,3.37,1.0,1.0,1.0
+Threshold-crossing,Continued,3.38,1.0,1.0,1.0
+Threshold-crossing,Continued,3.39,1.0,1.0,1.0
+Threshold-crossing,Continued,3.4,1.0,1.0,1.0
+Threshold-crossing,Continued,3.41,1.0,1.0,1.0
+Threshold-crossing,Continued,3.42,1.0,1.0,1.0
+Threshold-crossing,Continued,3.43,1.0,1.0,1.0
+Threshold-crossing,Continued,3.44,1.0,1.0,1.0
+Threshold-crossing,Continued,3.45,1.0,1.0,1.0
+Threshold-crossing,Continued,3.46,1.0,1.0,1.0
+Threshold-crossing,Continued,3.47,1.0,1.0,1.0
+Threshold-crossing,Continued,3.48,1.0,1.0,1.0
+Threshold-crossing,Continued,3.49,1.0,1.0,1.0
+Threshold-crossing,Continued,3.5,1.0,1.0,1.0
+Threshold-crossing,Continued,3.5100000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.52,1.0,1.0,1.0
+Threshold-crossing,Continued,3.5300000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.54,1.0,1.0,1.0
+Threshold-crossing,Continued,3.5500000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.56,1.0,1.0,1.0
+Threshold-crossing,Continued,3.5700000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.58,1.0,1.0,1.0
+Threshold-crossing,Continued,3.59,1.0,1.0,1.0
+Threshold-crossing,Continued,3.6,1.0,1.0,1.0
+Threshold-crossing,Continued,3.61,1.0,1.0,1.0
+Threshold-crossing,Continued,3.62,1.0,1.0,1.0
+Threshold-crossing,Continued,3.63,1.0,1.0,1.0
+Threshold-crossing,Continued,3.64,1.0,1.0,1.0
+Threshold-crossing,Continued,3.65,1.0,1.0,1.0
+Threshold-crossing,Continued,3.66,1.0,1.0,1.0
+Threshold-crossing,Continued,3.67,1.0,1.0,1.0
+Threshold-crossing,Continued,3.68,1.0,1.0,1.0
+Threshold-crossing,Continued,3.69,1.0,1.0,1.0
+Threshold-crossing,Continued,3.7,1.0,1.0,1.0
+Threshold-crossing,Continued,3.71,1.0,1.0,1.0
+Threshold-crossing,Continued,3.72,1.0,1.0,1.0
+Threshold-crossing,Continued,3.73,1.0,1.0,1.0
+Threshold-crossing,Continued,3.74,1.0,1.0,1.0
+Threshold-crossing,Continued,3.75,1.0,1.0,1.0
+Threshold-crossing,Continued,3.7600000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.77,1.0,1.0,1.0
+Threshold-crossing,Continued,3.7800000000000002,1.0,1.0,1.0
+Threshold-crossing,Continued,3.79,1.0,1.0,1.0
+Threshold-crossing,Continued,3.8000000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.81,1.0,1.0,1.0
+Threshold-crossing,Continued,3.8200000000000003,1.0,1.0,1.0
+Threshold-crossing,Continued,3.83,1.0,1.0,1.0
+Threshold-crossing,Continued,3.84,1.0,1.0,1.0
+Threshold-crossing,Continued,3.85,1.0,1.0,1.0
+Threshold-crossing,Continued,3.86,1.0,1.0,1.0
+Threshold-crossing,Continued,3.87,1.0,1.0,1.0
+Threshold-crossing,Continued,3.88,1.0,1.0,1.0
+Threshold-crossing,Continued,3.89,1.0,1.0,1.0
+Threshold-crossing,Continued,3.9,1.0,1.0,1.0
+Threshold-crossing,Continued,3.91,1.0,1.0,1.0
+Threshold-crossing,Continued,3.92,1.0,1.0,1.0
+Threshold-crossing,Continued,3.93,1.0,1.0,1.0
+Threshold-crossing,Continued,3.94,1.0,1.0,1.0
+Threshold-crossing,Continued,3.95,1.0,1.0,1.0
+Threshold-crossing,Continued,3.96,1.0,1.0,1.0
+Threshold-crossing,Continued,3.97,1.0,1.0,1.0
+Threshold-crossing,Continued,3.98,1.0,1.0,1.0
+Threshold-crossing,Continued,3.99,1.0,1.0,1.0
+Threshold-crossing,Continued,4.0,1.0,1.0,1.0
+Threshold-crossing,Continued,4.01,1.0,1.0,1.0
+Threshold-crossing,Continued,4.0200000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.03,1.0,1.0,1.0
+Threshold-crossing,Continued,4.04,1.0,1.0,1.0
+Threshold-crossing,Continued,4.05,1.0,1.0,1.0
+Threshold-crossing,Continued,4.0600000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.07,1.0,1.0,1.0
+Threshold-crossing,Continued,4.08,1.0,1.0,1.0
+Threshold-crossing,Continued,4.09,1.0,1.0,1.0
+Threshold-crossing,Continued,4.1,1.0,1.0,1.0
+Threshold-crossing,Continued,4.11,1.0,1.0,1.0
+Threshold-crossing,Continued,4.12,1.0,1.0,1.0
+Threshold-crossing,Continued,4.13,1.0,1.0,1.0
+Threshold-crossing,Continued,4.14,1.0,1.0,1.0
+Threshold-crossing,Continued,4.15,1.0,1.0,1.0
+Threshold-crossing,Continued,4.16,1.0,1.0,1.0
+Threshold-crossing,Continued,4.17,1.0,1.0,1.0
+Threshold-crossing,Continued,4.18,1.0,1.0,1.0
+Threshold-crossing,Continued,4.19,1.0,1.0,1.0
+Threshold-crossing,Continued,4.2,1.0,1.0,1.0
+Threshold-crossing,Continued,4.21,1.0,1.0,1.0
+Threshold-crossing,Continued,4.22,1.0,1.0,1.0
+Threshold-crossing,Continued,4.23,1.0,1.0,1.0
+Threshold-crossing,Continued,4.24,1.0,1.0,1.0
+Threshold-crossing,Continued,4.25,1.0,1.0,1.0
+Threshold-crossing,Continued,4.26,1.0,1.0,1.0
+Threshold-crossing,Continued,4.2700000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.28,1.0,1.0,1.0
+Threshold-crossing,Continued,4.29,1.0,1.0,1.0
+Threshold-crossing,Continued,4.3,1.0,1.0,1.0
+Threshold-crossing,Continued,4.3100000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.32,1.0,1.0,1.0
+Threshold-crossing,Continued,4.33,1.0,1.0,1.0
+Threshold-crossing,Continued,4.34,1.0,1.0,1.0
+Threshold-crossing,Continued,4.3500000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.36,1.0,1.0,1.0
+Threshold-crossing,Continued,4.37,1.0,1.0,1.0
+Threshold-crossing,Continued,4.38,1.0,1.0,1.0
+Threshold-crossing,Continued,4.39,1.0,1.0,1.0
+Threshold-crossing,Continued,4.4,1.0,1.0,1.0
+Threshold-crossing,Continued,4.41,1.0,1.0,1.0
+Threshold-crossing,Continued,4.42,1.0,1.0,1.0
+Threshold-crossing,Continued,4.43,1.0,1.0,1.0
+Threshold-crossing,Continued,4.44,1.0,1.0,1.0
+Threshold-crossing,Continued,4.45,1.0,1.0,1.0
+Threshold-crossing,Continued,4.46,1.0,1.0,1.0
+Threshold-crossing,Continued,4.47,1.0,1.0,1.0
+Threshold-crossing,Continued,4.48,1.0,1.0,1.0
+Threshold-crossing,Continued,4.49,1.0,1.0,1.0
+Threshold-crossing,Continued,4.5,1.0,1.0,1.0
+Threshold-crossing,Continued,4.51,1.0,1.0,1.0
+Threshold-crossing,Continued,4.5200000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.53,1.0,1.0,1.0
+Threshold-crossing,Continued,4.54,1.0,1.0,1.0
+Threshold-crossing,Continued,4.55,1.0,1.0,1.0
+Threshold-crossing,Continued,4.5600000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.57,1.0,1.0,1.0
+Threshold-crossing,Continued,4.58,1.0,1.0,1.0
+Threshold-crossing,Continued,4.59,1.0,1.0,1.0
+Threshold-crossing,Continued,4.6000000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.61,1.0,1.0,1.0
+Threshold-crossing,Continued,4.62,1.0,1.0,1.0
+Threshold-crossing,Continued,4.63,1.0,1.0,1.0
+Threshold-crossing,Continued,4.64,1.0,1.0,1.0
+Threshold-crossing,Continued,4.65,1.0,1.0,1.0
+Threshold-crossing,Continued,4.66,1.0,1.0,1.0
+Threshold-crossing,Continued,4.67,1.0,1.0,1.0
+Threshold-crossing,Continued,4.68,1.0,1.0,1.0
+Threshold-crossing,Continued,4.69,1.0,1.0,1.0
+Threshold-crossing,Continued,4.7,1.0,1.0,1.0
+Threshold-crossing,Continued,4.71,1.0,1.0,1.0
+Threshold-crossing,Continued,4.72,1.0,1.0,1.0
+Threshold-crossing,Continued,4.73,1.0,1.0,1.0
+Threshold-crossing,Continued,4.74,1.0,1.0,1.0
+Threshold-crossing,Continued,4.75,1.0,1.0,1.0
+Threshold-crossing,Continued,4.76,1.0,1.0,1.0
+Threshold-crossing,Continued,4.7700000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.78,1.0,1.0,1.0
+Threshold-crossing,Continued,4.79,1.0,1.0,1.0
+Threshold-crossing,Continued,4.8,1.0,1.0,1.0
+Threshold-crossing,Continued,4.8100000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.82,1.0,1.0,1.0
+Threshold-crossing,Continued,4.83,1.0,1.0,1.0
+Threshold-crossing,Continued,4.84,1.0,1.0,1.0
+Threshold-crossing,Continued,4.8500000000000005,1.0,1.0,1.0
+Threshold-crossing,Continued,4.86,1.0,1.0,1.0
+Threshold-crossing,Continued,4.87,1.0,1.0,1.0
+Threshold-crossing,Continued,4.88,1.0,1.0,1.0
+Threshold-crossing,Continued,4.89,1.0,1.0,1.0
+Threshold-crossing,Continued,4.9,1.0,1.0,1.0
+Threshold-crossing,Continued,4.91,1.0,1.0,1.0
+Threshold-crossing,Continued,4.92,1.0,1.0,1.0
+Threshold-crossing,Continued,4.93,1.0,1.0,1.0
+Threshold-crossing,Continued,4.94,1.0,1.0,1.0
+Threshold-crossing,Continued,4.95,1.0,1.0,1.0
+Threshold-crossing,Continued,4.96,1.0,1.0,1.0
+Threshold-crossing,Continued,4.97,1.0,1.0,1.0
+Threshold-crossing,Continued,4.98,1.0,1.0,1.0
+Threshold-crossing,Continued,4.99,1.0,1.0,1.0
+Threshold-crossing,Continued,5.0,1.0,1.0,1.0
+Threshold-crossing,Credit exit,0.0,0.99,0.99,0.99
+Threshold-crossing,Credit exit,0.01,0.5705825789467656,0.9912642776493605,0.991465093097421
+Threshold-crossing,Credit exit,0.02,0.01751555862034745,0.9918871717567437,0.9924779958612591
+Threshold-crossing,Credit exit,0.03,0.00023908852731461936,0.9923394009980133,0.9933126713615911
+Threshold-crossing,Credit exit,0.04,3.207313255890997e-06,0.9927660417879851,0.9940547258718461
+Threshold-crossing,Credit exit,0.05,4.30076193690754e-08,0.9931707629647806,0.9947153440856839
+Threshold-crossing,Credit exit,0.06,5.766025378328821e-10,0.9935544255076082,0.9953033087320996
+Threshold-crossing,Credit exit,0.07,7.729327844151344e-12,0.9939178739478305,0.9958264731132512
+Threshold-crossing,Credit exit,0.08,1.0359674606631525e-13,0.9942619610183947,0.9962918668326443
+Threshold-crossing,Credit exit,0.09,1.3883356376367599e-15,0.9945875390323443,0.9967057775904965
+Threshold-crossing,Credit exit,0.1,1.8603351699774336e-17,0.994895452561534,0.9970738256125119
+Threshold-crossing,Credit exit,0.11,2.4925296985623686e-19,0.995186532596491,0.9974010313511728
+Threshold-crossing,Credit exit,0.12,3.339224669652643e-21,0.9954615919620041,0.997691876922605
+Threshold-crossing,Credit exit,0.13,4.4731197864606306e-23,0.9957214217901489,0.9979503617394552
+Threshold-crossing,Credit exit,0.14,5.991535913226196e-25,0.9959667888795438,0.9981800527917983
+Threshold-crossing,Credit exit,0.15,8.024749080135943e-27,0.9961984337925621,0.9983841300131964
+Threshold-crossing,Credit exit,0.16,1.0747144394211565e-28,0.9964170695628711,0.9985654271495146
+Threshold-crossing,Credit exit,0.17,1.439214374061315e-30,0.9966233809039567,0.9987264685255093
+Threshold-crossing,Credit exit,0.18,1.9272183767026463e-32,0.9968180238280959,0.9988695020796285
+Threshold-crossing,Credit exit,0.19,2.5805452335011908e-34,0.9970016256021321,0.9989965290125082
+Threshold-crossing,Credit exit,0.2,3.455166929138981e-36,0.9971747849583628,0.9991093303696081
+Threshold-crossing,Credit exit,0.21,4.6259970406579584e-38,0.9973380725260871,0.9992094908527781
+Threshold-crossing,Credit exit,0.22,6.1932987687756364e-40,0.9974920314269624,0.999298420132146
+Threshold-crossing,Credit exit,0.23,8.291260337432245e-42,0.9976371779948662,0.9993773719063774
+Threshold-crossing,Credit exit,0.24,1.1099470699421078e-43,0.9977740025895256,0.9994474609375325
+Threshold-crossing,Credit exit,0.25,1.4858276311920932e-45,0.9979029704781459,0.9995096782662971
+Threshold-crossing,Credit exit,0.26,1.9889331360369933e-47,0.9980245227635864,0.9995649047942878
+Threshold-crossing,Credit exit,0.27,2.6623097538822924e-49,0.9981390773413427,0.999613923402456
+Threshold-crossing,Credit exit,0.28,3.563564324198511e-51,0.998247029870799,0.9996574297583124
+Threshold-crossing,Credit exit,0.29,4.769788650358762e-53,0.9983487547489439,0.9996960419497247
+Threshold-crossing,Credit exit,0.3,6.384148908680406e-55,0.9984446060770666,0.999730309069351
+Threshold-crossing,Credit exit,0.31,8.544703159371076e-57,0.9985349186129283,0.999760718861286
+Threshold-crossing,Credit exit,0.32,1.1436200280512622e-58,0.9986200087025576,0.9997877045301446
+Threshold-crossing,Credit exit,0.33,1.5305868325269765e-60,0.9987001751872127,0.9998116508025134
+Threshold-crossing,Credit exit,0.34,2.048454107772407e-62,0.9987757002828387,0.9998328993213733
+Threshold-crossing,Credit exit,0.35000000000000003,2.7414927547453092e-64,0.99884685043501,0.9998517534456473
+Threshold-crossing,Credit exit,0.36,3.668943926622075e-66,0.9989138771351291,0.9998684825196138
+Threshold-crossing,Credit exit,0.37,4.910080662004871e-68,0.9989770177061529,0.9998833256698234
+Threshold-crossing,Credit exit,0.38,6.570980774204682e-70,0.9990364960570182,0.9998964951811904
+Threshold-crossing,Credit exit,0.39,8.793589508390635e-72,0.9990925234034862,0.9999081794983612
+Threshold-crossing,Credit exit,0.4,1.1767846041277662e-73,0.9991452989560493,0.9999185458935104
+Threshold-crossing,Credit exit,0.41000000000000003,1.5747909568262553e-75,0.9991950105754825,0.9999277428372708
+Threshold-crossing,Credit exit,0.42,2.107387084585551e-77,0.9992418353967832,0.9999359021055413
+Threshold-crossing,Credit exit,0.43,2.8200803531762636e-79,0.9992859404223536,0.9999431406513458
+Threshold-crossing,Credit exit,0.44,3.773763649627394e-81,0.999327483085379,0.9999495622677512
+Threshold-crossing,Credit exit,0.45,5.049916699413936e-83,0.9993666117844111,0.999955259064999
+Threshold-crossing,Credit exit,0.46,6.757565680636137e-85,0.9994034663902253,0.9999603127824708
+Threshold-crossing,Credit exit,0.47000000000000003,9.042595501517235e-87,0.9994381787260358,0.9999647959538479
+Threshold-crossing,Credit exit,0.48,1.2100210018311775e-88,0.9994708730221803,0.9999687729417986
+Threshold-crossing,Credit exit,0.49,1.6191604292832058e-90,0.9995016663463795,0.999972300856729
+Threshold-crossing,Credit exit,0.5,2.1666272677180782e-92,0.9995306690106754,0.9999754303725229
+Threshold-crossing,Credit exit,0.51,2.8991857781778677e-94,0.9995579849561386,0.9999782064507747
+Threshold-crossing,Credit exit,0.52,3.8794089326966655e-96,0.9995837121164072,0.9999806689837311
+Threshold-crossing,Credit exit,0.53,5.191022348477631e-98,0.9996079427611037,0.999982853365037
+Threshold-crossing,Credit exit,0.54,6.94605461584765e-100,0.9996307638201373,0.9999847909963612
+Threshold-crossing,Credit exit,0.55,9.294404612144901e-102,0.9996522571902897,0.9999865097370803
+Threshold-crossing,Credit exit,0.56,1.243664278322328e-103,0.9996725000244736,0.9999880343034048
+Threshold-crossing,Credit exit,0.5700000000000001,1.6641139534594319e-105,0.9996915650041471,0.9999893866226108
+Threshold-crossing,Credit exit,0.58,2.2266983346589818e-107,0.9997095205968812,0.9999905861474155
+Threshold-crossing,Credit exit,0.59,2.9794645619592424e-109,0.9997264312992502,0.9999916501349725
+Threshold-crossing,Credit exit,0.6,3.9867010735570996e-111,0.9997423578659173,0.9999925938944538
+Threshold-crossing,Credit exit,0.61,5.334427488979176e-113,0.9997573575256732,0.9999934310067538
+Threshold-crossing,Credit exit,0.62,7.137740147033551e-115,0.9997714841851494,0.9999941735194419
+Threshold-crossing,Credit exit,0.63,9.550640525811839e-117,0.9997847886208875,0.9999948321197527
+Threshold-crossing,Credit exit,0.64,1.277918577785975e-118,0.9997973186604128,0.9999954162880793
+Threshold-crossing,Credit exit,0.65,1.7099084277855754e-120,0.9998091193529284,0.9999959344341655
+Threshold-crossing,Credit exit,0.66,2.2879238623272055e-122,0.9998202331302087,0.9999963940179439
+Threshold-crossing,Credit exit,0.67,3.061324635750726e-124,0.9998306999582457,0.9999968016567474
+Threshold-crossing,Credit exit,0.68,4.0961548160365534e-126,0.9998405574801696,0.9999971632204299
+Threshold-crossing,Credit exit,0.6900000000000001,5.480782238871375e-128,0.9998498411509359,0.9999974839157568
+Threshold-crossing,Credit exit,0.7000000000000001,7.333444127625333e-130,0.9998585843642467,0.9999977683612764
+Threshold-crossing,Credit exit,0.71,9.812343167802646e-132,0.9998668185721498,0.9999980206537408
+Threshold-crossing,Credit exit,0.72,1.3129156094086403e-133,0.9998745733977277,0.9999982444270336
+Threshold-crossing,Credit exit,0.73,1.756710822334509e-135,0.999881876741276,0.9999984429044466
+Threshold-crossing,Credit exit,0.74,2.350515722644477e-137,0.9998887548803403,0.9999986189450549
+Threshold-crossing,Credit exit,0.75,3.145035106273724e-139,0.9998952325639658,0.9999987750848572
+Threshold-crossing,Credit exit,0.76,4.208112294196556e-141,0.9999013331014879,0.9999989135732718
+Threshold-crossing,Credit exit,0.77,5.630522002117095e-143,0.9999070784461822,0.9999990364055121
+Threshold-crossing,Credit exit,0.78,7.533721202298418e-145,0.9999124892740647,0.9999991453513056
+Threshold-crossing,Credit exit,0.79,1.008021977600354e-146,0.9999175850581258,0.999999241980369
+Threshold-crossing,Credit exit,0.8,1.348745644110676e-148,0.9999223841382578,0.9999993276850089
+Threshold-crossing,Credit exit,0.81,1.804636473059687e-150,0.9999269037871267,0.9999994037001666
+Threshold-crossing,Credit exit,0.8200000000000001,2.4146214248016326e-152,0.9999311602722225,0.9999994711212009
+Threshold-crossing,Credit exit,0.8300000000000001,3.23078482168896e-154,0.999935168914342,0.9999995309196614
+Threshold-crossing,Credit exit,0.84,4.322815525635748e-156,0.9999389441426209,0.9999995839572796
+Threshold-crossing,Credit exit,0.85,5.783957251589864e-158,0.9999424995463863,0.9999996309983805
+Threshold-crossing,Credit exit,0.86,7.738970070329543e-160,0.9999458479240106,0.9999996727208907
+Threshold-crossing,Credit exit,0.87,1.0354782875325464e-161,0.999949001328924,0.9999997097261023
+Threshold-crossing,Credit exit,0.88,1.38547463484323e-163,0.9999519711129498,0.9999997425473358
+Threshold-crossing,Credit exit,0.89,1.8537703377493872e-165,0.9999547679671259,0.9999997716576223
+Threshold-crossing,Credit exit,0.9,2.4803505202882747e-167,0.9999574019601504,0.9999997974765172
+Threshold-crossing,Credit exit,0.91,3.318715191907775e-169,0.9999598825745931,0.9999998203761463
+Threshold-crossing,Credit exit,0.92,4.4404472321238895e-171,0.9999622187410033,0.9999998406865652
+Threshold-crossing,Credit exit,0.93,5.941324333722075e-173,0.9999644188700322,0.9999998587005163
+Threshold-crossing,Credit exit,0.9400000000000001,7.949496754464158e-175,0.9999664908826892,0.9999998746776461
+Threshold-crossing,Credit exit,0.9500000000000001,1.0636429109534919e-176,0.9999684422388381,0.9999998888482463
+Threshold-crossing,Credit exit,0.96,1.4231540435338364e-178,0.9999702799640358,0.9999999014165726
+Threshold-crossing,Credit exit,0.97,1.904179251959182e-180,0.99997201067481,0.9999999125637876
+Threshold-crossing,Credit exit,0.98,2.547789898334552e-182,0.9999736406024673,0.999999922450572
+Threshold-crossing,Credit exit,0.99,3.408939289030717e-184,0.9999751756155145,0.9999999312194398
+Threshold-crossing,Credit exit,1.0,4.561154701290073e-186,0.999976621240778,0.9999999389967917
+Threshold-crossing,Credit exit,1.01,6.102815288114128e-188,0.999977982683292,0.9999999458947373
+Threshold-crossing,Credit exit,1.02,8.165551878519961e-190,0.9999792648450313,0.9999999520127109
+Threshold-crossing,Credit exit,1.03,1.0925485860536423e-191,0.9999804723425533,0.9999999574389038
+Threshold-crossing,Credit exit,1.04,1.461826673890588e-193,0.999981609523613,0.9999999622515364
+Threshold-crossing,Credit exit,1.05,1.95591922951685e-195,0.9999826804828121,0.9999999665199846
+Threshold-crossing,Credit exit,1.06,2.6170129236711214e-197,0.9999836890763372,0.9999999703057803
+Threshold-crossing,Credit exit,1.07,3.501553285540105e-199,0.9999846389358389,0.9999999736634977
+Threshold-crossing,Credit exit,1.08,4.685064110066739e-201,0.9999855334815048,0.9999999766415414
+Threshold-crossing,Credit exit,1.09,6.26859579375682e-203,0.9999863759343715,0.9999999792828416
+Threshold-crossing,Credit exit,1.1,8.387353165804363e-205,0.9999871693279181,0.9999999816254753
+Threshold-crossing,Credit exit,1.11,1.1222239469096846e-206,0.9999879165189873,0.9999999837032139
+Threshold-crossing,Credit exit,1.12,1.501530212972665e-208,0.9999886201980696,0.99999998554601
+Threshold-crossing,Credit exit,1.1300000000000001,2.0090399092515997e-210,0.9999892828989878,0.9999999871804296
+Threshold-crossing,Credit exit,1.1400000000000001,2.6880850237487033e-212,0.9999899070080208,0.9999999886300351
+Threshold-crossing,Credit exit,1.1500000000000001,3.5966434785638683e-214,0.9999904947724927,0.999999989915724
+Threshold-crossing,Credit exit,1.16,4.8122893572499125e-216,0.9999910483088641,0.9999999910560314
+Threshold-crossing,Credit exit,1.17,6.438816274600585e-218,0.9999915696103525,0.9999999920673962
+Threshold-crossing,Credit exit,1.18,8.615099399092436e-220,0.9999920605541066,0.9999999929643988
+Threshold-crossing,Credit exit,1.19,1.15269527765354e-221,0.9999925229079667,0.9999999937599711
+Threshold-crossing,Credit exit,1.2,1.5422994345214995e-223,0.9999929583368282,0.999999994465582
+Threshold-crossing,Credit exit,1.21,2.0635873213326266e-225,0.9999933684086361,0.999999995091404
+Threshold-crossing,Credit exit,1.22,2.761067160456071e-227,0.9999937546000308,0.9999999956464598
+Threshold-crossing,Credit exit,1.23,3.6942906457674554e-229,0.9999941183016638,0.9999999961387511
+Threshold-crossing,Credit exit,1.24,4.9429375293315577e-231,0.9999944608232058,0.9999999965753752
+Threshold-crossing,Credit exit,1.25,6.6136187616906385e-233,0.9999947833980614,0.9999999969626265
+Threshold-crossing,Credit exit,1.26,8.848979042748276e-235,0.9999950871878107,0.9999999973060885
+Threshold-crossing,Credit exit,1.27,1.1839875969509292e-236,0.9999953732863921,0.9999999976107123
+Threshold-crossing,Credit exit,1.28,1.584167564718405e-238,0.9999956427240393,0.9999999978808898
+Threshold-crossing,Credit exit,1.29,2.1196056096097684e-240,0.999995896470993,0.9999999981205161
+Threshold-crossing,Credit exit,1.3,2.8360180049707362e-242,0.9999961354409926,0.9999999983330459
+Threshold-crossing,Credit exit,1.31,3.794572794272928e-244,0.9999963604945679,0.9999999985215431
+Threshold-crossing,Credit exit,1.32,5.077112375996678e-246,0.999996572442136,0.9999999986887254
+Threshold-crossing,Credit exit,1.33,6.79314128340832e-248,0.9999967720469212,0.999999998837003
+Threshold-crossing,Credit exit,1.34,9.089175781862179e-250,0.9999969600277017,0.9999999989685133
+Threshold-crossing,Credit exit,1.35,1.2161253560221488e-251,0.9999971370613986,0.9999999990851529
+Threshold-crossing,Credit exit,1.36,1.6271671604416864e-253,0.9999973037855129,0.9999999991886028
+Threshold-crossing,Credit exit,1.37,2.177138134686898e-255,0.9999974608004216,0.9999999992803548
+Threshold-crossing,Credit exit,1.3800000000000001,2.912995320829547e-257,0.9999976086715393,0.9999999993617317
+Threshold-crossing,Credit exit,1.3900000000000001,3.89756689293211e-259,0.9999977479313534,0.9999999994339066
+Threshold-crossing,Credit exit,1.4000000000000001,5.214916480824536e-261,0.999997879081343,0.9999999994979198
+Threshold-crossing,Credit exit,1.41,6.977520594852824e-263,0.999998002593783,0.9999999995546947
+Threshold-crossing,Credit exit,1.42,9.33587196596698e-265,0.9999981189134466,0.9999999996050495
+Threshold-crossing,Credit exit,1.43,1.2491328742139874e-266,0.9999982284592053,0.9999999996497102
+Threshold-crossing,Credit exit,1.44,1.6713306615832581e-268,0.9999983316255373,0.9999999996893207
+Threshold-crossing,Credit exit,1.45,2.23622817602075e-270,0.9999984287839494,0.999999999724452
+Threshold-crossing,Credit exit,1.46,2.992056858313457e-272,0.9999985202843136,0.9999999997556108
+Threshold-crossing,Credit exit,1.47,4.003350012820048e-274,0.9999986064561264,0.999999999783246
+Threshold-crossing,Credit exit,1.48,5.356452713797013e-276,0.9999986876096973,0.9999999998077564
+Threshold-crossing,Credit exit,1.49,7.166894018114645e-278,0.999998764037264,0.9999999998294953
+Threshold-crossing,Credit exit,1.5,9.589250929688425e-280,0.9999988360140466,0.9999999998487759
+Threshold-crossing,Credit exit,1.51,1.2830346308661828e-281,0.9999989037992372,0.9999999998658762
+Threshold-crossing,Credit exit,1.52,1.7166907573150684e-283,0.9999989676369341,0.9999999998810427
+Threshold-crossing,Credit exit,1.53,2.2969193907301415e-285,0.9999990277570201,0.9999999998944944
+Threshold-crossing,Credit exit,1.54,3.0732609285066323e-287,0.9999990843759915,0.9999999999064249
+Threshold-crossing,Credit exit,1.55,4.112000045424812e-289,0.9999991376977367,0.9999999999170064
+Threshold-crossing,Credit exit,1.56,5.501825131541564e-291,0.9999991879142704,0.9999999999263911
+Threshold-crossing,Credit exit,1.57,7.36140057675401e-293,0.9999992352064255,0.9999999999347149
+Threshold-crossing,Credit exit,1.58,9.849498429532818e-295,0.999999279744504,0.9999999999420972
+Threshold-crossing,Credit exit,1.59,1.317855447864175e-296,0.9999993216888903,0.9999999999486449
+Threshold-crossing,Credit exit,1.6,1.763280618651203e-298,0.9999993611906288,0.999999999954452
+Threshold-crossing,Credit exit,1.61,2.3592561104965755e-300,0.9999993983919682,0.9999999999596025
+Threshold-crossing,Credit exit,1.62,3.156666782913238e-302,0.9999994334268726,0.9999999999641707
+Threshold-crossing,Credit exit,1.6300000000000001,4.22359618845047e-304,0.9999994664215053,0.9999999999682223
+Threshold-crossing,Credit exit,1.6400000000000001,5.651139599009169e-306,0.9999994974946822,0.9999999999718157
+Threshold-crossing,Credit exit,1.6500000000000001,7.561181790377751e-308,0.9999995267582998,0.9999999999750027
+Threshold-crossing,Credit exit,1.6600000000000001,0.0,0.9999995543177388,0.9999999999778295
+Threshold-crossing,Credit exit,1.67,0.0,0.9999995802722422,0.9999999999803364
+Threshold-crossing,Credit exit,1.68,0.0,0.9999996047152743,0.99999999998256
+Threshold-crossing,Credit exit,1.69,0.0,0.9999996277348562,0.9999999999845322
+Threshold-crossing,Credit exit,1.7,0.0,0.9999996494138829,0.9999999999862812
+Threshold-crossing,Credit exit,1.71,0.0,0.9999996698304221,0.9999999999878326
+Threshold-crossing,Credit exit,1.72,0.0,0.9999996890579955,0.9999999999892084
+Threshold-crossing,Credit exit,1.73,0.0,0.9999997071658429,0.9999999999904288
+Threshold-crossing,Credit exit,1.74,0.0,0.9999997242191719,0.999999999991511
+Threshold-crossing,Credit exit,1.75,0.0,0.999999740279393,0.9999999999924709
+Threshold-crossing,Credit exit,1.76,0.0,0.9999997554043399,0.9999999999933225
+Threshold-crossing,Credit exit,1.77,0.0,0.9999997696484788,0.9999999999940774
+Threshold-crossing,Credit exit,1.78,0.0,0.9999997830631042,0.9999999999947471
+Threshold-crossing,Credit exit,1.79,0.0,0.999999795696523,0.9999999999953411
+Threshold-crossing,Credit exit,1.8,0.0,0.999999807594229,0.999999999995868
+Threshold-crossing,Credit exit,1.81,0.0,0.9999998187990669,0.9999999999963352
+Threshold-crossing,Credit exit,1.82,0.0,0.9999998293513859,0.9999999999967497
+Threshold-crossing,Credit exit,1.83,0.0,0.9999998392891859,0.9999999999971172
+Threshold-crossing,Credit exit,1.84,0.0,0.9999998486482535,0.9999999999974432
+Threshold-crossing,Credit exit,1.85,0.0,0.999999857462292,0.9999999999977323
+Threshold-crossing,Credit exit,1.86,0.0,0.9999998657630407,0.9999999999979887
+Threshold-crossing,Credit exit,1.87,0.0,0.9999998735803917,0.9999999999982161
+Threshold-crossing,Credit exit,1.8800000000000001,0.0,0.9999998809424957,0.9999999999984179
+Threshold-crossing,Credit exit,1.8900000000000001,0.0,0.9999998878758641,0.9999999999985967
+Threshold-crossing,Credit exit,1.9000000000000001,0.0,0.9999998944054649,0.9999999999987554
+Threshold-crossing,Credit exit,1.9100000000000001,0.0,0.9999999005548111,0.9999999999988962
+Threshold-crossing,Credit exit,1.92,0.0,0.9999999063460477,0.999999999999021
+Threshold-crossing,Credit exit,1.93,0.0,0.9999999118000287,0.9999999999991318
+Threshold-crossing,Credit exit,1.94,0.0,0.9999999169363949,0.99999999999923
+Threshold-crossing,Credit exit,1.95,0.0,0.9999999217736423,0.999999999999317
+Threshold-crossing,Credit exit,1.96,0.0,0.9999999263291902,0.9999999999993943
+Threshold-crossing,Credit exit,1.97,0.0,0.9999999306194439,0.9999999999994627
+Threshold-crossing,Credit exit,1.98,0.0,0.9999999346598527,0.9999999999995235
+Threshold-crossing,Credit exit,1.99,0.0,0.9999999384649665,0.9999999999995774
+Threshold-crossing,Credit exit,2.0,0.0,0.9999999420484875,0.9999999999996252
+Threshold-crossing,Credit exit,2.0100000000000002,0.0,0.9999999454233209,0.9999999999996676
+Threshold-crossing,Credit exit,2.02,0.0,0.9999999486016191,0.9999999999997051
+Threshold-crossing,Credit exit,2.0300000000000002,0.0,0.9999999515948276,0.9999999999997384
+Threshold-crossing,Credit exit,2.04,0.0,0.9999999544137254,0.999999999999768
+Threshold-crossing,Credit exit,2.05,0.0,0.9999999570684631,0.9999999999997944
+Threshold-crossing,Credit exit,2.06,0.0,0.999999959568601,0.9999999999998175
+Threshold-crossing,Credit exit,2.07,0.0,0.9999999619231424,0.9999999999998381
+Threshold-crossing,Credit exit,2.08,0.0,0.9999999641405659,0.9999999999998566
+Threshold-crossing,Credit exit,2.09,0.0,0.9999999662288566,0.9999999999998728
+Threshold-crossing,Credit exit,2.1,0.0,0.9999999681955348,0.9999999999998872
+Threshold-crossing,Credit exit,2.11,0.0,0.9999999700476827,0.9999999999998999
+Threshold-crossing,Credit exit,2.12,0.0,0.9999999717919698,0.9999999999999112
+Threshold-crossing,Credit exit,2.13,0.0,0.9999999734346774,0.9999999999999212
+Threshold-crossing,Credit exit,2.14,0.0,0.9999999749817214,0.9999999999999301
+Threshold-crossing,Credit exit,2.15,0.0,0.9999999764386726,0.999999999999938
+Threshold-crossing,Credit exit,2.16,0.0,0.9999999778107773,0.9999999999999452
+Threshold-crossing,Credit exit,2.17,0.0,0.999999979102977,0.9999999999999512
+Threshold-crossing,Credit exit,2.18,0.0,0.999999980319925,0.9999999999999567
+Threshold-crossing,Credit exit,2.19,0.0,0.9999999814660033,0.9999999999999616
+Threshold-crossing,Credit exit,2.2,0.0,0.9999999825453393,0.999999999999966
+Threshold-crossing,Credit exit,2.21,0.0,0.9999999835618194,0.9999999999999698
+Threshold-crossing,Credit exit,2.22,0.0,0.9999999845191045,0.9999999999999734
+Threshold-crossing,Credit exit,2.23,0.0,0.9999999854206418,0.9999999999999762
+Threshold-crossing,Credit exit,2.24,0.0,0.9999999862696776,0.9999999999999789
+Threshold-crossing,Credit exit,2.25,0.0,0.9999999870692693,0.9999999999999813
+Threshold-crossing,Credit exit,2.2600000000000002,0.0,0.9999999878222964,0.9999999999999833
+Threshold-crossing,Credit exit,2.27,0.0,0.9999999885314704,0.9999999999999853
+Threshold-crossing,Credit exit,2.2800000000000002,0.0,0.9999999891993457,0.9999999999999869
+Threshold-crossing,Credit exit,2.29,0.0,0.9999999898283268,0.9999999999999885
+Threshold-crossing,Credit exit,2.3000000000000003,0.0,0.999999990420679,0.9999999999999898
+Threshold-crossing,Credit exit,2.31,0.0,0.9999999909785352,0.9999999999999909
+Threshold-crossing,Credit exit,2.32,0.0,0.9999999915039045,0.999999999999992
+Threshold-crossing,Credit exit,2.33,0.0,0.9999999919986785,0.9999999999999929
+Threshold-crossing,Credit exit,2.34,0.0,0.9999999924646393,0.9999999999999936
+Threshold-crossing,Credit exit,2.35,0.0,0.9999999929034644,0.9999999999999944
+Threshold-crossing,Credit exit,2.36,0.0,0.9999999933167345,0.9999999999999951
+Threshold-crossing,Credit exit,2.37,0.0,0.9999999937059376,0.9999999999999956
+Threshold-crossing,Credit exit,2.38,0.0,0.9999999940724751,0.999999999999996
+Threshold-crossing,Credit exit,2.39,0.0,0.9999999944176674,0.9999999999999964
+Threshold-crossing,Credit exit,2.4,0.0,0.9999999947427571,0.9999999999999969
+Threshold-crossing,Credit exit,2.41,0.0,0.9999999950489151,0.9999999999999973
+Threshold-crossing,Credit exit,2.42,0.0,0.9999999953372438,0.9999999999999976
+Threshold-crossing,Credit exit,2.43,0.0,0.9999999956087817,0.9999999999999978
+Threshold-crossing,Credit exit,2.44,0.0,0.9999999958645063,0.999999999999998
+Threshold-crossing,Credit exit,2.45,0.0,0.9999999961053387,0.9999999999999982
+Threshold-crossing,Credit exit,2.46,0.0,0.9999999963321462,0.9999999999999984
+Threshold-crossing,Credit exit,2.47,0.0,0.9999999965457453,0.9999999999999987
+Threshold-crossing,Credit exit,2.48,0.0,0.9999999967469053,0.9999999999999989
+Threshold-crossing,Credit exit,2.49,0.0,0.9999999969363509,0.9999999999999989
+Threshold-crossing,Credit exit,2.5,0.0,0.999999997114764,0.9999999999999991
+Threshold-crossing,Credit exit,2.5100000000000002,0.0,0.9999999972827871,0.9999999999999991
+Threshold-crossing,Credit exit,2.52,0.0,0.9999999974410252,0.9999999999999993
+Threshold-crossing,Credit exit,2.5300000000000002,0.0,0.9999999975900482,0.9999999999999993
+Threshold-crossing,Credit exit,2.54,0.0,0.9999999977303928,0.9999999999999993
+Threshold-crossing,Credit exit,2.5500000000000003,0.0,0.9999999978625644,0.9999999999999996
+Threshold-crossing,Credit exit,2.56,0.0,0.9999999979870391,0.9999999999999996
+Threshold-crossing,Credit exit,2.57,0.0,0.9999999981042649,0.9999999999999996
+Threshold-crossing,Credit exit,2.58,0.0,0.9999999982146639,0.9999999999999996
+Threshold-crossing,Credit exit,2.59,0.0,0.9999999983186336,0.9999999999999998
+Threshold-crossing,Credit exit,2.6,0.0,0.9999999984165489,0.9999999999999998
+Threshold-crossing,Credit exit,2.61,0.0,0.999999998508762,0.9999999999999998
+Threshold-crossing,Credit exit,2.62,0.0,0.9999999985956047,0.9999999999999998
+Threshold-crossing,Credit exit,2.63,0.0,0.9999999986773904,0.9999999999999998
+Threshold-crossing,Credit exit,2.64,0.0,0.9999999987544133,0.9999999999999998
+Threshold-crossing,Credit exit,2.65,0.0,0.9999999988269506,0.9999999999999998
+Threshold-crossing,Credit exit,2.66,0.0,0.9999999988952637,0.9999999999999998
+Threshold-crossing,Credit exit,2.67,0.0,0.9999999989595985,0.9999999999999998
+Threshold-crossing,Credit exit,2.68,0.0,0.9999999990201867,1.0
+Threshold-crossing,Credit exit,2.69,0.0,0.9999999990772466,1.0
+Threshold-crossing,Credit exit,2.7,0.0,0.9999999991309836,1.0
+Threshold-crossing,Credit exit,2.71,0.0,0.9999999991815911,1.0
+Threshold-crossing,Credit exit,2.72,0.0,0.9999999992292516,1.0
+Threshold-crossing,Credit exit,2.73,0.0,0.9999999992741364,1.0
+Threshold-crossing,Credit exit,2.74,0.0,0.9999999993164075,1.0
+Threshold-crossing,Credit exit,2.75,0.0,0.9999999993562168,1.0
+Threshold-crossing,Credit exit,2.7600000000000002,0.0,0.9999999993937079,1.0
+Threshold-crossing,Credit exit,2.77,0.0,0.9999999994290156,1.0
+Threshold-crossing,Credit exit,2.7800000000000002,0.0,0.999999999462267,1.0
+Threshold-crossing,Credit exit,2.79,0.0,0.9999999994935822,1.0
+Threshold-crossing,Credit exit,2.8000000000000003,0.0,0.9999999995230737,1.0
+Threshold-crossing,Credit exit,2.81,0.0,0.9999999995508477,1.0
+Threshold-crossing,Credit exit,2.82,0.0,0.9999999995770044,1.0
+Threshold-crossing,Credit exit,2.83,0.0,0.9999999996016375,1.0
+Threshold-crossing,Credit exit,2.84,0.0,0.9999999996248365,1.0
+Threshold-crossing,Credit exit,2.85,0.0,0.9999999996466844,1.0
+Threshold-crossing,Credit exit,2.86,0.0,0.9999999996672597,1.0
+Threshold-crossing,Credit exit,2.87,0.0,0.9999999996866371,1.0
+Threshold-crossing,Credit exit,2.88,0.0,0.9999999997048858,1.0
+Threshold-crossing,Credit exit,2.89,0.0,0.9999999997220721,1.0
+Threshold-crossing,Credit exit,2.9,0.0,0.9999999997382574,1.0
+Threshold-crossing,Credit exit,2.91,0.0,0.9999999997535001,1.0
+Threshold-crossing,Credit exit,2.92,0.0,0.999999999767855,1.0
+Threshold-crossing,Credit exit,2.93,0.0,0.9999999997813742,1.0
+Threshold-crossing,Credit exit,2.94,0.0,0.9999999997941058,1.0
+Threshold-crossing,Credit exit,2.95,0.0,0.9999999998060962,1.0
+Threshold-crossing,Credit exit,2.96,0.0,0.9999999998173883,1.0
+Threshold-crossing,Credit exit,2.97,0.0,0.9999999998280227,1.0
+Threshold-crossing,Credit exit,2.98,0.0,0.999999999838038,1.0
+Threshold-crossing,Credit exit,2.99,0.0,0.9999999998474698,1.0
+Threshold-crossing,Credit exit,3.0,0.0,0.9999999998563525,1.0
+Threshold-crossing,Credit exit,3.0100000000000002,0.0,0.999999999864718,1.0
+Threshold-crossing,Credit exit,3.02,0.0,0.9999999998725961,1.0
+Threshold-crossing,Credit exit,3.0300000000000002,0.0,0.9999999998800155,1.0
+Threshold-crossing,Credit exit,3.04,0.0,0.9999999998870028,1.0
+Threshold-crossing,Credit exit,3.0500000000000003,0.0,0.9999999998935833,1.0
+Threshold-crossing,Credit exit,3.06,0.0,0.9999999998997806,1.0
+Threshold-crossing,Credit exit,3.0700000000000003,0.0,0.9999999999056168,1.0
+Threshold-crossing,Credit exit,3.08,0.0,0.9999999999111133,1.0
+Threshold-crossing,Credit exit,3.09,0.0,0.9999999999162896,1.0
+Threshold-crossing,Credit exit,3.1,0.0,0.9999999999211646,1.0
+Threshold-crossing,Credit exit,3.11,0.0,0.9999999999257556,1.0
+Threshold-crossing,Credit exit,3.12,0.0,0.9999999999300793,1.0
+Threshold-crossing,Credit exit,3.13,0.0,0.9999999999341511,1.0
+Threshold-crossing,Credit exit,3.14,0.0,0.9999999999379858,1.0
+Threshold-crossing,Credit exit,3.15,0.0,0.9999999999415974,1.0
+Threshold-crossing,Credit exit,3.16,0.0,0.9999999999449984,1.0
+Threshold-crossing,Credit exit,3.17,0.0,0.9999999999482014,1.0
+Threshold-crossing,Credit exit,3.18,0.0,0.9999999999512179,1.0
+Threshold-crossing,Credit exit,3.19,0.0,0.9999999999540587,1.0
+Threshold-crossing,Credit exit,3.2,0.0,0.9999999999567342,1.0
+Threshold-crossing,Credit exit,3.21,0.0,0.9999999999592539,1.0
+Threshold-crossing,Credit exit,3.22,0.0,0.9999999999616267,1.0
+Threshold-crossing,Credit exit,3.23,0.0,0.9999999999638614,1.0
+Threshold-crossing,Credit exit,3.24,0.0,0.9999999999659659,1.0
+Threshold-crossing,Credit exit,3.25,0.0,0.9999999999679479,1.0
+Threshold-crossing,Credit exit,3.2600000000000002,0.0,0.9999999999698146,1.0
+Threshold-crossing,Credit exit,3.27,0.0,0.9999999999715723,1.0
+Threshold-crossing,Credit exit,3.2800000000000002,0.0,0.9999999999732279,1.0
+Threshold-crossing,Credit exit,3.29,0.0,0.9999999999747868,1.0
+Threshold-crossing,Credit exit,3.3000000000000003,0.0,0.9999999999762552,1.0
+Threshold-crossing,Credit exit,3.31,0.0,0.9999999999776381,1.0
+Threshold-crossing,Credit exit,3.3200000000000003,0.0,0.9999999999789402,1.0
+Threshold-crossing,Credit exit,3.33,0.0,0.9999999999801668,1.0
+Threshold-crossing,Credit exit,3.34,0.0,0.9999999999813216,1.0
+Threshold-crossing,Credit exit,3.35,0.0,0.9999999999824094,1.0
+Threshold-crossing,Credit exit,3.36,0.0,0.9999999999834339,1.0
+Threshold-crossing,Credit exit,3.37,0.0,0.9999999999843985,1.0
+Threshold-crossing,Credit exit,3.38,0.0,0.9999999999853071,1.0
+Threshold-crossing,Credit exit,3.39,0.0,0.9999999999861628,1.0
+Threshold-crossing,Credit exit,3.4,0.0,0.9999999999869686,1.0
+Threshold-crossing,Credit exit,3.41,0.0,0.9999999999877276,1.0
+Threshold-crossing,Credit exit,3.42,0.0,0.9999999999884421,1.0
+Threshold-crossing,Credit exit,3.43,0.0,0.9999999999891152,1.0
+Threshold-crossing,Credit exit,3.44,0.0,0.9999999999897491,1.0
+Threshold-crossing,Credit exit,3.45,0.0,0.9999999999903462,1.0
+Threshold-crossing,Credit exit,3.46,0.0,0.9999999999909084,1.0
+Threshold-crossing,Credit exit,3.47,0.0,0.9999999999914377,1.0
+Threshold-crossing,Credit exit,3.48,0.0,0.9999999999919365,1.0
+Threshold-crossing,Credit exit,3.49,0.0,0.9999999999924061,1.0
+Threshold-crossing,Credit exit,3.5,0.0,0.9999999999928482,1.0
+Threshold-crossing,Credit exit,3.5100000000000002,0.0,0.9999999999932647,1.0
+Threshold-crossing,Credit exit,3.52,0.0,0.9999999999936569,1.0
+Threshold-crossing,Credit exit,3.5300000000000002,0.0,0.9999999999940263,1.0
+Threshold-crossing,Credit exit,3.54,0.0,0.9999999999943743,1.0
+Threshold-crossing,Credit exit,3.5500000000000003,0.0,0.9999999999947018,1.0
+Threshold-crossing,Credit exit,3.56,0.0,0.9999999999950104,1.0
+Threshold-crossing,Credit exit,3.5700000000000003,0.0,0.9999999999953009,1.0
+Threshold-crossing,Credit exit,3.58,0.0,0.9999999999955747,1.0
+Threshold-crossing,Credit exit,3.59,0.0,0.9999999999958322,1.0
+Threshold-crossing,Credit exit,3.6,0.0,0.9999999999960749,1.0
+Threshold-crossing,Credit exit,3.61,0.0,0.9999999999963036,1.0
+Threshold-crossing,Credit exit,3.62,0.0,0.9999999999965188,1.0
+Threshold-crossing,Credit exit,3.63,0.0,0.9999999999967215,1.0
+Threshold-crossing,Credit exit,3.64,0.0,0.9999999999969125,1.0
+Threshold-crossing,Credit exit,3.65,0.0,0.9999999999970923,1.0
+Threshold-crossing,Credit exit,3.66,0.0,0.9999999999972615,1.0
+Threshold-crossing,Credit exit,3.67,0.0,0.9999999999974212,1.0
+Threshold-crossing,Credit exit,3.68,0.0,0.9999999999975713,1.0
+Threshold-crossing,Credit exit,3.69,0.0,0.9999999999977127,1.0
+Threshold-crossing,Credit exit,3.7,0.0,0.999999999997846,1.0
+Threshold-crossing,Credit exit,3.71,0.0,0.9999999999979714,1.0
+Threshold-crossing,Credit exit,3.72,0.0,0.9999999999980895,1.0
+Threshold-crossing,Credit exit,3.73,0.0,0.9999999999982008,1.0
+Threshold-crossing,Credit exit,3.74,0.0,0.9999999999983056,1.0
+Threshold-crossing,Credit exit,3.75,0.0,0.9999999999984042,1.0
+Threshold-crossing,Credit exit,3.7600000000000002,0.0,0.9999999999984972,1.0
+Threshold-crossing,Credit exit,3.77,0.0,0.9999999999985847,1.0
+Threshold-crossing,Credit exit,3.7800000000000002,0.0,0.9999999999986671,1.0
+Threshold-crossing,Credit exit,3.79,0.0,0.9999999999987448,1.0
+Threshold-crossing,Credit exit,3.8000000000000003,0.0,0.9999999999988178,1.0
+Threshold-crossing,Credit exit,3.81,0.0,0.9999999999988867,1.0
+Threshold-crossing,Credit exit,3.8200000000000003,0.0,0.9999999999989515,1.0
+Threshold-crossing,Credit exit,3.83,0.0,0.9999999999990126,1.0
+Threshold-crossing,Credit exit,3.84,0.0,0.9999999999990701,1.0
+Threshold-crossing,Credit exit,3.85,0.0,0.9999999999991243,1.0
+Threshold-crossing,Credit exit,3.86,0.0,0.9999999999991753,1.0
+Threshold-crossing,Credit exit,3.87,0.0,0.9999999999992233,1.0
+Threshold-crossing,Credit exit,3.88,0.0,0.9999999999992686,1.0
+Threshold-crossing,Credit exit,3.89,0.0,0.999999999999311,1.0
+Threshold-crossing,Credit exit,3.9,0.0,0.9999999999993512,1.0
+Threshold-crossing,Credit exit,3.91,0.0,0.9999999999993889,1.0
+Threshold-crossing,Credit exit,3.92,0.0,0.9999999999994245,1.0
+Threshold-crossing,Credit exit,3.93,0.0,0.999999999999458,1.0
+Threshold-crossing,Credit exit,3.94,0.0,0.9999999999994897,1.0
+Threshold-crossing,Credit exit,3.95,0.0,0.9999999999995193,1.0
+Threshold-crossing,Credit exit,3.96,0.0,0.9999999999995473,1.0
+Threshold-crossing,Credit exit,3.97,0.0,0.9999999999995737,1.0
+Threshold-crossing,Credit exit,3.98,0.0,0.9999999999995985,1.0
+Threshold-crossing,Credit exit,3.99,0.0,0.9999999999996219,1.0
+Threshold-crossing,Credit exit,4.0,0.0,0.9999999999996438,1.0
+Threshold-crossing,Credit exit,4.01,0.0,0.9999999999996647,1.0
+Threshold-crossing,Credit exit,4.0200000000000005,0.0,0.9999999999996843,1.0
+Threshold-crossing,Credit exit,4.03,0.0,0.9999999999997027,1.0
+Threshold-crossing,Credit exit,4.04,0.0,0.99999999999972,1.0
+Threshold-crossing,Credit exit,4.05,0.0,0.9999999999997362,1.0
+Threshold-crossing,Credit exit,4.0600000000000005,0.0,0.9999999999997515,1.0
+Threshold-crossing,Credit exit,4.07,0.0,0.999999999999766,1.0
+Threshold-crossing,Credit exit,4.08,0.0,0.9999999999997797,1.0
+Threshold-crossing,Credit exit,4.09,0.0,0.9999999999997926,1.0
+Threshold-crossing,Credit exit,4.1,0.0,0.9999999999998046,1.0
+Threshold-crossing,Credit exit,4.11,0.0,0.9999999999998159,1.0
+Threshold-crossing,Credit exit,4.12,0.0,0.9999999999998266,1.0
+Threshold-crossing,Credit exit,4.13,0.0,0.9999999999998368,1.0
+Threshold-crossing,Credit exit,4.14,0.0,0.9999999999998463,1.0
+Threshold-crossing,Credit exit,4.15,0.0,0.9999999999998552,1.0
+Threshold-crossing,Credit exit,4.16,0.0,0.9999999999998637,1.0
+Threshold-crossing,Credit exit,4.17,0.0,0.9999999999998717,1.0
+Threshold-crossing,Credit exit,4.18,0.0,0.999999999999879,1.0
+Threshold-crossing,Credit exit,4.19,0.0,0.9999999999998861,1.0
+Threshold-crossing,Credit exit,4.2,0.0,0.9999999999998928,1.0
+Threshold-crossing,Credit exit,4.21,0.0,0.999999999999899,1.0
+Threshold-crossing,Credit exit,4.22,0.0,0.999999999999905,1.0
+Threshold-crossing,Credit exit,4.23,0.0,0.9999999999999105,1.0
+Threshold-crossing,Credit exit,4.24,0.0,0.9999999999999156,1.0
+Threshold-crossing,Credit exit,4.25,0.0,0.9999999999999205,1.0
+Threshold-crossing,Credit exit,4.26,0.0,0.9999999999999252,1.0
+Threshold-crossing,Credit exit,4.2700000000000005,0.0,0.9999999999999296,1.0
+Threshold-crossing,Credit exit,4.28,0.0,0.9999999999999336,1.0
+Threshold-crossing,Credit exit,4.29,0.0,0.9999999999999376,1.0
+Threshold-crossing,Credit exit,4.3,0.0,0.9999999999999412,1.0
+Threshold-crossing,Credit exit,4.3100000000000005,0.0,0.9999999999999445,1.0
+Threshold-crossing,Credit exit,4.32,0.0,0.9999999999999478,1.0
+Threshold-crossing,Credit exit,4.33,0.0,0.9999999999999509,1.0
+Threshold-crossing,Credit exit,4.34,0.0,0.9999999999999536,1.0
+Threshold-crossing,Credit exit,4.3500000000000005,0.0,0.9999999999999565,1.0
+Threshold-crossing,Credit exit,4.36,0.0,0.9999999999999589,1.0
+Threshold-crossing,Credit exit,4.37,0.0,0.9999999999999614,1.0
+Threshold-crossing,Credit exit,4.38,0.0,0.9999999999999636,1.0
+Threshold-crossing,Credit exit,4.39,0.0,0.9999999999999658,1.0
+Threshold-crossing,Credit exit,4.4,0.0,0.9999999999999678,1.0
+Threshold-crossing,Credit exit,4.41,0.0,0.9999999999999696,1.0
+Threshold-crossing,Credit exit,4.42,0.0,0.9999999999999714,1.0
+Threshold-crossing,Credit exit,4.43,0.0,0.9999999999999729,1.0
+Threshold-crossing,Credit exit,4.44,0.0,0.9999999999999747,1.0
+Threshold-crossing,Credit exit,4.45,0.0,0.999999999999976,1.0
+Threshold-crossing,Credit exit,4.46,0.0,0.9999999999999776,1.0
+Threshold-crossing,Credit exit,4.47,0.0,0.9999999999999787,1.0
+Threshold-crossing,Credit exit,4.48,0.0,0.99999999999998,1.0
+Threshold-crossing,Credit exit,4.49,0.0,0.9999999999999811,1.0
+Threshold-crossing,Credit exit,4.5,0.0,0.9999999999999822,1.0
+Threshold-crossing,Credit exit,4.51,0.0,0.9999999999999833,1.0
+Threshold-crossing,Credit exit,4.5200000000000005,0.0,0.9999999999999842,1.0
+Threshold-crossing,Credit exit,4.53,0.0,0.9999999999999851,1.0
+Threshold-crossing,Credit exit,4.54,0.0,0.999999999999986,1.0
+Threshold-crossing,Credit exit,4.55,0.0,0.9999999999999869,1.0
+Threshold-crossing,Credit exit,4.5600000000000005,0.0,0.9999999999999876,1.0
+Threshold-crossing,Credit exit,4.57,0.0,0.9999999999999885,1.0
+Threshold-crossing,Credit exit,4.58,0.0,0.9999999999999891,1.0
+Threshold-crossing,Credit exit,4.59,0.0,0.9999999999999896,1.0
+Threshold-crossing,Credit exit,4.6000000000000005,0.0,0.9999999999999902,1.0
+Threshold-crossing,Credit exit,4.61,0.0,0.9999999999999909,1.0
+Threshold-crossing,Credit exit,4.62,0.0,0.9999999999999913,1.0
+Threshold-crossing,Credit exit,4.63,0.0,0.9999999999999918,1.0
+Threshold-crossing,Credit exit,4.64,0.0,0.9999999999999925,1.0
+Threshold-crossing,Credit exit,4.65,0.0,0.9999999999999929,1.0
+Threshold-crossing,Credit exit,4.66,0.0,0.9999999999999931,1.0
+Threshold-crossing,Credit exit,4.67,0.0,0.9999999999999936,1.0
+Threshold-crossing,Credit exit,4.68,0.0,0.999999999999994,1.0
+Threshold-crossing,Credit exit,4.69,0.0,0.9999999999999942,1.0
+Threshold-crossing,Credit exit,4.7,0.0,0.9999999999999947,1.0
+Threshold-crossing,Credit exit,4.71,0.0,0.9999999999999949,1.0
+Threshold-crossing,Credit exit,4.72,0.0,0.9999999999999953,1.0
+Threshold-crossing,Credit exit,4.73,0.0,0.9999999999999956,1.0
+Threshold-crossing,Credit exit,4.74,0.0,0.9999999999999958,1.0
+Threshold-crossing,Credit exit,4.75,0.0,0.999999999999996,1.0
+Threshold-crossing,Credit exit,4.76,0.0,0.9999999999999962,1.0
+Threshold-crossing,Credit exit,4.7700000000000005,0.0,0.9999999999999964,1.0
+Threshold-crossing,Credit exit,4.78,0.0,0.9999999999999967,1.0
+Threshold-crossing,Credit exit,4.79,0.0,0.9999999999999969,1.0
+Threshold-crossing,Credit exit,4.8,0.0,0.9999999999999971,1.0
+Threshold-crossing,Credit exit,4.8100000000000005,0.0,0.9999999999999973,1.0
+Threshold-crossing,Credit exit,4.82,0.0,0.9999999999999973,1.0
+Threshold-crossing,Credit exit,4.83,0.0,0.9999999999999976,1.0
+Threshold-crossing,Credit exit,4.84,0.0,0.9999999999999978,1.0
+Threshold-crossing,Credit exit,4.8500000000000005,0.0,0.9999999999999978,1.0
+Threshold-crossing,Credit exit,4.86,0.0,0.999999999999998,1.0
+Threshold-crossing,Credit exit,4.87,0.0,0.999999999999998,1.0
+Threshold-crossing,Credit exit,4.88,0.0,0.9999999999999982,1.0
+Threshold-crossing,Credit exit,4.89,0.0,0.9999999999999982,1.0
+Threshold-crossing,Credit exit,4.9,0.0,0.9999999999999984,1.0
+Threshold-crossing,Credit exit,4.91,0.0,0.9999999999999984,1.0
+Threshold-crossing,Credit exit,4.92,0.0,0.9999999999999987,1.0
+Threshold-crossing,Credit exit,4.93,0.0,0.9999999999999987,1.0
+Threshold-crossing,Credit exit,4.94,0.0,0.9999999999999987,1.0
+Threshold-crossing,Credit exit,4.95,0.0,0.9999999999999989,1.0
+Threshold-crossing,Credit exit,4.96,0.0,0.9999999999999989,1.0
+Threshold-crossing,Credit exit,4.97,0.0,0.9999999999999989,1.0
+Threshold-crossing,Credit exit,4.98,0.0,0.9999999999999991,1.0
+Threshold-crossing,Credit exit,4.99,0.0,0.9999999999999991,1.0
+Threshold-crossing,Credit exit,5.0,0.0,0.9999999999999991,1.0
+Threshold-crossing,All policy off,0.0,0.99,0.99,0.99
+Threshold-crossing,All policy off,0.01,0.5705825789467656,0.9912642776493605,0.991465093097421
+Threshold-crossing,All policy off,0.02,0.01751555862034745,0.9918871717567437,0.9924779958612591
+Threshold-crossing,All policy off,0.03,0.00023908852731461936,0.9923394009980133,0.9933126713615911
+Threshold-crossing,All policy off,0.04,3.207313255890997e-06,0.9927660417879851,0.9940547258718461
+Threshold-crossing,All policy off,0.05,4.30076193690754e-08,0.9931707629647806,0.9947153440856839
+Threshold-crossing,All policy off,0.06,5.766025378328821e-10,0.9935544255076082,0.9953033087320996
+Threshold-crossing,All policy off,0.07,7.729327844151344e-12,0.9939178739478305,0.9958264731132512
+Threshold-crossing,All policy off,0.08,1.0359674606631525e-13,0.9942619610183947,0.9962918668326443
+Threshold-crossing,All policy off,0.09,1.3883356376367599e-15,0.9945875390323443,0.9967057775904965
+Threshold-crossing,All policy off,0.1,1.8603351699774336e-17,0.994895452561534,0.9970738256125119
+Threshold-crossing,All policy off,0.11,2.4925296985623686e-19,0.995186532596491,0.9974010313511728
+Threshold-crossing,All policy off,0.12,3.339224669652643e-21,0.9954615919620041,0.997691876922605
+Threshold-crossing,All policy off,0.13,4.4731197864606306e-23,0.9957214217901489,0.9979503617394552
+Threshold-crossing,All policy off,0.14,5.991535913226196e-25,0.9959667888795438,0.9981800527917983
+Threshold-crossing,All policy off,0.15,8.024749080135943e-27,0.9961984337925621,0.9983841300131964
+Threshold-crossing,All policy off,0.16,1.0747144394211565e-28,0.9964170695628711,0.9985654271495146
+Threshold-crossing,All policy off,0.17,1.439214374061315e-30,0.9966233809039567,0.9987264685255093
+Threshold-crossing,All policy off,0.18,1.9272183767026463e-32,0.9968180238280959,0.9988695020796285
+Threshold-crossing,All policy off,0.19,2.5805452335011908e-34,0.9970016256021321,0.9989965290125082
+Threshold-crossing,All policy off,0.2,3.455166929138981e-36,0.9971747849583628,0.9991093303696081
+Threshold-crossing,All policy off,0.21,4.6259970406579584e-38,0.9973380725260871,0.9992094908527781
+Threshold-crossing,All policy off,0.22,6.1932987687756364e-40,0.9974920314269624,0.999298420132146
+Threshold-crossing,All policy off,0.23,8.291260337432245e-42,0.9976371779948662,0.9993773719063774
+Threshold-crossing,All policy off,0.24,1.1099470699421078e-43,0.9977740025895256,0.9994474609375325
+Threshold-crossing,All policy off,0.25,1.4858276311920932e-45,0.9979029704781459,0.9995096782662971
+Threshold-crossing,All policy off,0.26,1.9889331360369933e-47,0.9980245227635864,0.9995649047942878
+Threshold-crossing,All policy off,0.27,2.6623097538822924e-49,0.9981390773413427,0.999613923402456
+Threshold-crossing,All policy off,0.28,3.563564324198511e-51,0.998247029870799,0.9996574297583124
+Threshold-crossing,All policy off,0.29,4.769788650358762e-53,0.9983487547489439,0.9996960419497247
+Threshold-crossing,All policy off,0.3,6.384148908680406e-55,0.9984446060770666,0.999730309069351
+Threshold-crossing,All policy off,0.31,8.544703159371076e-57,0.9985349186129283,0.999760718861286
+Threshold-crossing,All policy off,0.32,1.1436200280512622e-58,0.9986200087025576,0.9997877045301446
+Threshold-crossing,All policy off,0.33,1.5305868325269765e-60,0.9987001751872127,0.9998116508025134
+Threshold-crossing,All policy off,0.34,2.048454107772407e-62,0.9987757002828387,0.9998328993213733
+Threshold-crossing,All policy off,0.35000000000000003,2.7414927547453092e-64,0.99884685043501,0.9998517534456473
+Threshold-crossing,All policy off,0.36,3.668943926622075e-66,0.9989138771351291,0.9998684825196138
+Threshold-crossing,All policy off,0.37,4.910080662004871e-68,0.9989770177061529,0.9998833256698234
+Threshold-crossing,All policy off,0.38,6.570980774204682e-70,0.9990364960570182,0.9998964951811904
+Threshold-crossing,All policy off,0.39,8.793589508390635e-72,0.9990925234034862,0.9999081794983612
+Threshold-crossing,All policy off,0.4,1.1767846041277662e-73,0.9991452989560493,0.9999185458935104
+Threshold-crossing,All policy off,0.41000000000000003,1.5747909568262553e-75,0.9991950105754825,0.9999277428372708
+Threshold-crossing,All policy off,0.42,2.107387084585551e-77,0.9992418353967832,0.9999359021055413
+Threshold-crossing,All policy off,0.43,2.8200803531762636e-79,0.9992859404223536,0.9999431406513458
+Threshold-crossing,All policy off,0.44,3.773763649627394e-81,0.999327483085379,0.9999495622677512
+Threshold-crossing,All policy off,0.45,5.049916699413936e-83,0.9993666117844111,0.999955259064999
+Threshold-crossing,All policy off,0.46,6.757565680636137e-85,0.9994034663902253,0.9999603127824708
+Threshold-crossing,All policy off,0.47000000000000003,9.042595501517235e-87,0.9994381787260358,0.9999647959538479
+Threshold-crossing,All policy off,0.48,1.2100210018311775e-88,0.9994708730221803,0.9999687729417986
+Threshold-crossing,All policy off,0.49,1.6191604292832058e-90,0.9995016663463795,0.999972300856729
+Threshold-crossing,All policy off,0.5,2.1666272677180782e-92,0.9995306690106754,0.9999754303725229
+Threshold-crossing,All policy off,0.51,2.8991857781778677e-94,0.9995579849561386,0.9999782064507747
+Threshold-crossing,All policy off,0.52,3.8794089326966655e-96,0.9995837121164072,0.9999806689837311
+Threshold-crossing,All policy off,0.53,5.191022348477631e-98,0.9996079427611037,0.999982853365037
+Threshold-crossing,All policy off,0.54,6.94605461584765e-100,0.9996307638201373,0.9999847909963612
+Threshold-crossing,All policy off,0.55,9.294404612144901e-102,0.9996522571902897,0.9999865097370803
+Threshold-crossing,All policy off,0.56,1.243664278322328e-103,0.9996725000244736,0.9999880343034048
+Threshold-crossing,All policy off,0.5700000000000001,1.6641139534594319e-105,0.9996915650041471,0.9999893866226108
+Threshold-crossing,All policy off,0.58,2.2266983346589818e-107,0.9997095205968812,0.9999905861474155
+Threshold-crossing,All policy off,0.59,2.9794645619592424e-109,0.9997264312992502,0.9999916501349725
+Threshold-crossing,All policy off,0.6,3.9867010735570996e-111,0.9997423578659173,0.9999925938944538
+Threshold-crossing,All policy off,0.61,5.334427488979176e-113,0.9997573575256732,0.9999934310067538
+Threshold-crossing,All policy off,0.62,7.137740147033551e-115,0.9997714841851494,0.9999941735194419
+Threshold-crossing,All policy off,0.63,9.550640525811839e-117,0.9997847886208875,0.9999948321197527
+Threshold-crossing,All policy off,0.64,1.277918577785975e-118,0.9997973186604128,0.9999954162880793
+Threshold-crossing,All policy off,0.65,1.7099084277855754e-120,0.9998091193529284,0.9999959344341655
+Threshold-crossing,All policy off,0.66,2.2879238623272055e-122,0.9998202331302087,0.9999963940179439
+Threshold-crossing,All policy off,0.67,3.061324635750726e-124,0.9998306999582457,0.9999968016567474
+Threshold-crossing,All policy off,0.68,4.0961548160365534e-126,0.9998405574801696,0.9999971632204299
+Threshold-crossing,All policy off,0.6900000000000001,5.480782238871375e-128,0.9998498411509359,0.9999974839157568
+Threshold-crossing,All policy off,0.7000000000000001,7.333444127625333e-130,0.9998585843642467,0.9999977683612764
+Threshold-crossing,All policy off,0.71,9.812343167802646e-132,0.9998668185721498,0.9999980206537408
+Threshold-crossing,All policy off,0.72,1.3129156094086403e-133,0.9998745733977277,0.9999982444270336
+Threshold-crossing,All policy off,0.73,1.756710822334509e-135,0.999881876741276,0.9999984429044466
+Threshold-crossing,All policy off,0.74,2.350515722644477e-137,0.9998887548803403,0.9999986189450549
+Threshold-crossing,All policy off,0.75,3.145035106273724e-139,0.9998952325639658,0.9999987750848572
+Threshold-crossing,All policy off,0.76,4.208112294196556e-141,0.9999013331014879,0.9999989135732718
+Threshold-crossing,All policy off,0.77,5.630522002117095e-143,0.9999070784461822,0.9999990364055121
+Threshold-crossing,All policy off,0.78,7.533721202298418e-145,0.9999124892740647,0.9999991453513056
+Threshold-crossing,All policy off,0.79,1.008021977600354e-146,0.9999175850581258,0.999999241980369
+Threshold-crossing,All policy off,0.8,1.348745644110676e-148,0.9999223841382578,0.9999993276850089
+Threshold-crossing,All policy off,0.81,1.804636473059687e-150,0.9999269037871267,0.9999994037001666
+Threshold-crossing,All policy off,0.8200000000000001,2.4146214248016326e-152,0.9999311602722225,0.9999994711212009
+Threshold-crossing,All policy off,0.8300000000000001,3.23078482168896e-154,0.999935168914342,0.9999995309196614
+Threshold-crossing,All policy off,0.84,4.322815525635748e-156,0.9999389441426209,0.9999995839572796
+Threshold-crossing,All policy off,0.85,5.783957251589864e-158,0.9999424995463863,0.9999996309983805
+Threshold-crossing,All policy off,0.86,7.738970070329543e-160,0.9999458479240106,0.9999996727208907
+Threshold-crossing,All policy off,0.87,1.0354782875325464e-161,0.999949001328924,0.9999997097261023
+Threshold-crossing,All policy off,0.88,1.38547463484323e-163,0.9999519711129498,0.9999997425473358
+Threshold-crossing,All policy off,0.89,1.8537703377493872e-165,0.9999547679671259,0.9999997716576223
+Threshold-crossing,All policy off,0.9,2.4803505202882747e-167,0.9999574019601504,0.9999997974765172
+Threshold-crossing,All policy off,0.91,3.318715191907775e-169,0.9999598825745931,0.9999998203761463
+Threshold-crossing,All policy off,0.92,4.4404472321238895e-171,0.9999622187410033,0.9999998406865652
+Threshold-crossing,All policy off,0.93,5.941324333722075e-173,0.9999644188700322,0.9999998587005163
+Threshold-crossing,All policy off,0.9400000000000001,7.949496754464158e-175,0.9999664908826892,0.9999998746776461
+Threshold-crossing,All policy off,0.9500000000000001,1.0636429109534919e-176,0.9999684422388381,0.9999998888482463
+Threshold-crossing,All policy off,0.96,1.4231540435338364e-178,0.9999702799640358,0.9999999014165726
+Threshold-crossing,All policy off,0.97,1.904179251959182e-180,0.99997201067481,0.9999999125637876
+Threshold-crossing,All policy off,0.98,2.547789898334552e-182,0.9999736406024673,0.999999922450572
+Threshold-crossing,All policy off,0.99,3.408939289030717e-184,0.9999751756155145,0.9999999312194398
+Threshold-crossing,All policy off,1.0,4.561154701290073e-186,0.999976621240778,0.9999999389967917
+Threshold-crossing,All policy off,1.01,6.102815288114128e-188,0.999977982683292,0.9999999458947373
+Threshold-crossing,All policy off,1.02,8.165551878519961e-190,0.9999792648450313,0.9999999520127109
+Threshold-crossing,All policy off,1.03,1.0925485860536423e-191,0.9999804723425533,0.9999999574389038
+Threshold-crossing,All policy off,1.04,1.461826673890588e-193,0.999981609523613,0.9999999622515364
+Threshold-crossing,All policy off,1.05,1.95591922951685e-195,0.9999826804828121,0.9999999665199846
+Threshold-crossing,All policy off,1.06,2.6170129236711214e-197,0.9999836890763372,0.9999999703057803
+Threshold-crossing,All policy off,1.07,3.501553285540105e-199,0.9999846389358389,0.9999999736634977
+Threshold-crossing,All policy off,1.08,4.685064110066739e-201,0.9999855334815048,0.9999999766415414
+Threshold-crossing,All policy off,1.09,6.26859579375682e-203,0.9999863759343715,0.9999999792828416
+Threshold-crossing,All policy off,1.1,8.387353165804363e-205,0.9999871693279181,0.9999999816254753
+Threshold-crossing,All policy off,1.11,1.1222239469096846e-206,0.9999879165189873,0.9999999837032139
+Threshold-crossing,All policy off,1.12,1.501530212972665e-208,0.9999886201980696,0.99999998554601
+Threshold-crossing,All policy off,1.1300000000000001,2.0090399092515997e-210,0.9999892828989878,0.9999999871804296
+Threshold-crossing,All policy off,1.1400000000000001,2.6880850237487033e-212,0.9999899070080208,0.9999999886300351
+Threshold-crossing,All policy off,1.1500000000000001,3.5966434785638683e-214,0.9999904947724927,0.999999989915724
+Threshold-crossing,All policy off,1.16,4.8122893572499125e-216,0.9999910483088641,0.9999999910560314
+Threshold-crossing,All policy off,1.17,6.438816274600585e-218,0.9999915696103525,0.9999999920673962
+Threshold-crossing,All policy off,1.18,8.615099399092436e-220,0.9999920605541066,0.9999999929643988
+Threshold-crossing,All policy off,1.19,1.15269527765354e-221,0.9999925229079667,0.9999999937599711
+Threshold-crossing,All policy off,1.2,1.5422994345214995e-223,0.9999929583368282,0.999999994465582
+Threshold-crossing,All policy off,1.21,2.0635873213326266e-225,0.9999933684086361,0.999999995091404
+Threshold-crossing,All policy off,1.22,2.761067160456071e-227,0.9999937546000308,0.9999999956464598
+Threshold-crossing,All policy off,1.23,3.6942906457674554e-229,0.9999941183016638,0.9999999961387511
+Threshold-crossing,All policy off,1.24,4.9429375293315577e-231,0.9999944608232058,0.9999999965753752
+Threshold-crossing,All policy off,1.25,6.6136187616906385e-233,0.9999947833980614,0.9999999969626265
+Threshold-crossing,All policy off,1.26,8.848979042748276e-235,0.9999950871878107,0.9999999973060885
+Threshold-crossing,All policy off,1.27,1.1839875969509292e-236,0.9999953732863921,0.9999999976107123
+Threshold-crossing,All policy off,1.28,1.584167564718405e-238,0.9999956427240393,0.9999999978808898
+Threshold-crossing,All policy off,1.29,2.1196056096097684e-240,0.999995896470993,0.9999999981205161
+Threshold-crossing,All policy off,1.3,2.8360180049707362e-242,0.9999961354409926,0.9999999983330459
+Threshold-crossing,All policy off,1.31,3.794572794272928e-244,0.9999963604945679,0.9999999985215431
+Threshold-crossing,All policy off,1.32,5.077112375996678e-246,0.999996572442136,0.9999999986887254
+Threshold-crossing,All policy off,1.33,6.79314128340832e-248,0.9999967720469212,0.999999998837003
+Threshold-crossing,All policy off,1.34,9.089175781862179e-250,0.9999969600277017,0.9999999989685133
+Threshold-crossing,All policy off,1.35,1.2161253560221488e-251,0.9999971370613986,0.9999999990851529
+Threshold-crossing,All policy off,1.36,1.6271671604416864e-253,0.9999973037855129,0.9999999991886028
+Threshold-crossing,All policy off,1.37,2.177138134686898e-255,0.9999974608004216,0.9999999992803548
+Threshold-crossing,All policy off,1.3800000000000001,2.912995320829547e-257,0.9999976086715393,0.9999999993617317
+Threshold-crossing,All policy off,1.3900000000000001,3.89756689293211e-259,0.9999977479313534,0.9999999994339066
+Threshold-crossing,All policy off,1.4000000000000001,5.214916480824536e-261,0.999997879081343,0.9999999994979198
+Threshold-crossing,All policy off,1.41,6.977520594852824e-263,0.999998002593783,0.9999999995546947
+Threshold-crossing,All policy off,1.42,9.33587196596698e-265,0.9999981189134466,0.9999999996050495
+Threshold-crossing,All policy off,1.43,1.2491328742139874e-266,0.9999982284592053,0.9999999996497102
+Threshold-crossing,All policy off,1.44,1.6713306615832581e-268,0.9999983316255373,0.9999999996893207
+Threshold-crossing,All policy off,1.45,2.23622817602075e-270,0.9999984287839494,0.999999999724452
+Threshold-crossing,All policy off,1.46,2.992056858313457e-272,0.9999985202843136,0.9999999997556108
+Threshold-crossing,All policy off,1.47,4.003350012820048e-274,0.9999986064561264,0.999999999783246
+Threshold-crossing,All policy off,1.48,5.356452713797013e-276,0.9999986876096973,0.9999999998077564
+Threshold-crossing,All policy off,1.49,7.166894018114645e-278,0.999998764037264,0.9999999998294953
+Threshold-crossing,All policy off,1.5,9.589250929688425e-280,0.9999988360140466,0.9999999998487759
+Threshold-crossing,All policy off,1.51,1.2830346308661828e-281,0.9999989037992372,0.9999999998658762
+Threshold-crossing,All policy off,1.52,1.7166907573150684e-283,0.9999989676369341,0.9999999998810427
+Threshold-crossing,All policy off,1.53,2.2969193907301415e-285,0.9999990277570201,0.9999999998944944
+Threshold-crossing,All policy off,1.54,3.0732609285066323e-287,0.9999990843759915,0.9999999999064249
+Threshold-crossing,All policy off,1.55,4.112000045424812e-289,0.9999991376977367,0.9999999999170064
+Threshold-crossing,All policy off,1.56,5.501825131541564e-291,0.9999991879142704,0.9999999999263911
+Threshold-crossing,All policy off,1.57,7.36140057675401e-293,0.9999992352064255,0.9999999999347149
+Threshold-crossing,All policy off,1.58,9.849498429532818e-295,0.999999279744504,0.9999999999420972
+Threshold-crossing,All policy off,1.59,1.317855447864175e-296,0.9999993216888903,0.9999999999486449
+Threshold-crossing,All policy off,1.6,1.763280618651203e-298,0.9999993611906288,0.999999999954452
+Threshold-crossing,All policy off,1.61,2.3592561104965755e-300,0.9999993983919682,0.9999999999596025
+Threshold-crossing,All policy off,1.62,3.156666782913238e-302,0.9999994334268726,0.9999999999641707
+Threshold-crossing,All policy off,1.6300000000000001,4.22359618845047e-304,0.9999994664215053,0.9999999999682223
+Threshold-crossing,All policy off,1.6400000000000001,5.651139599009169e-306,0.9999994974946822,0.9999999999718157
+Threshold-crossing,All policy off,1.6500000000000001,7.561181790377751e-308,0.9999995267582998,0.9999999999750027
+Threshold-crossing,All policy off,1.6600000000000001,0.0,0.9999995543177388,0.9999999999778295
+Threshold-crossing,All policy off,1.67,0.0,0.9999995802722422,0.9999999999803364
+Threshold-crossing,All policy off,1.68,0.0,0.9999996047152743,0.99999999998256
+Threshold-crossing,All policy off,1.69,0.0,0.9999996277348562,0.9999999999845322
+Threshold-crossing,All policy off,1.7,0.0,0.9999996494138829,0.9999999999862812
+Threshold-crossing,All policy off,1.71,0.0,0.9999996698304221,0.9999999999878326
+Threshold-crossing,All policy off,1.72,0.0,0.9999996890579955,0.9999999999892084
+Threshold-crossing,All policy off,1.73,0.0,0.9999997071658429,0.9999999999904288
+Threshold-crossing,All policy off,1.74,0.0,0.9999997242191719,0.999999999991511
+Threshold-crossing,All policy off,1.75,0.0,0.999999740279393,0.9999999999924709
+Threshold-crossing,All policy off,1.76,0.0,0.9999997554043399,0.9999999999933225
+Threshold-crossing,All policy off,1.77,0.0,0.9999997696484788,0.9999999999940774
+Threshold-crossing,All policy off,1.78,0.0,0.9999997830631042,0.9999999999947471
+Threshold-crossing,All policy off,1.79,0.0,0.999999795696523,0.9999999999953411
+Threshold-crossing,All policy off,1.8,0.0,0.999999807594229,0.999999999995868
+Threshold-crossing,All policy off,1.81,0.0,0.9999998187990669,0.9999999999963352
+Threshold-crossing,All policy off,1.82,0.0,0.9999998293513859,0.9999999999967497
+Threshold-crossing,All policy off,1.83,0.0,0.9999998392891859,0.9999999999971172
+Threshold-crossing,All policy off,1.84,0.0,0.9999998486482535,0.9999999999974432
+Threshold-crossing,All policy off,1.85,0.0,0.999999857462292,0.9999999999977323
+Threshold-crossing,All policy off,1.86,0.0,0.9999998657630407,0.9999999999979887
+Threshold-crossing,All policy off,1.87,0.0,0.9999998735803917,0.9999999999982161
+Threshold-crossing,All policy off,1.8800000000000001,0.0,0.9999998809424957,0.9999999999984179
+Threshold-crossing,All policy off,1.8900000000000001,0.0,0.9999998878758641,0.9999999999985967
+Threshold-crossing,All policy off,1.9000000000000001,0.0,0.9999998944054649,0.9999999999987554
+Threshold-crossing,All policy off,1.9100000000000001,0.0,0.9999999005548111,0.9999999999988962
+Threshold-crossing,All policy off,1.92,0.0,0.9999999063460477,0.999999999999021
+Threshold-crossing,All policy off,1.93,0.0,0.9999999118000287,0.9999999999991318
+Threshold-crossing,All policy off,1.94,0.0,0.9999999169363949,0.99999999999923
+Threshold-crossing,All policy off,1.95,0.0,0.9999999217736423,0.999999999999317
+Threshold-crossing,All policy off,1.96,0.0,0.9999999263291902,0.9999999999993943
+Threshold-crossing,All policy off,1.97,0.0,0.9999999306194439,0.9999999999994627
+Threshold-crossing,All policy off,1.98,0.0,0.9999999346598527,0.9999999999995235
+Threshold-crossing,All policy off,1.99,0.0,0.9999999384649665,0.9999999999995774
+Threshold-crossing,All policy off,2.0,0.0,0.9999999420484875,0.9999999999996252
+Threshold-crossing,All policy off,2.0100000000000002,0.0,0.9999999454233209,0.9999999999996676
+Threshold-crossing,All policy off,2.02,0.0,0.9999999486016191,0.9999999999997051
+Threshold-crossing,All policy off,2.0300000000000002,0.0,0.9999999515948276,0.9999999999997384
+Threshold-crossing,All policy off,2.04,0.0,0.9999999544137254,0.999999999999768
+Threshold-crossing,All policy off,2.05,0.0,0.9999999570684631,0.9999999999997944
+Threshold-crossing,All policy off,2.06,0.0,0.999999959568601,0.9999999999998175
+Threshold-crossing,All policy off,2.07,0.0,0.9999999619231424,0.9999999999998381
+Threshold-crossing,All policy off,2.08,0.0,0.9999999641405659,0.9999999999998566
+Threshold-crossing,All policy off,2.09,0.0,0.9999999662288566,0.9999999999998728
+Threshold-crossing,All policy off,2.1,0.0,0.9999999681955348,0.9999999999998872
+Threshold-crossing,All policy off,2.11,0.0,0.9999999700476827,0.9999999999998999
+Threshold-crossing,All policy off,2.12,0.0,0.9999999717919698,0.9999999999999112
+Threshold-crossing,All policy off,2.13,0.0,0.9999999734346774,0.9999999999999212
+Threshold-crossing,All policy off,2.14,0.0,0.9999999749817214,0.9999999999999301
+Threshold-crossing,All policy off,2.15,0.0,0.9999999764386726,0.999999999999938
+Threshold-crossing,All policy off,2.16,0.0,0.9999999778107773,0.9999999999999452
+Threshold-crossing,All policy off,2.17,0.0,0.999999979102977,0.9999999999999512
+Threshold-crossing,All policy off,2.18,0.0,0.999999980319925,0.9999999999999567
+Threshold-crossing,All policy off,2.19,0.0,0.9999999814660033,0.9999999999999616
+Threshold-crossing,All policy off,2.2,0.0,0.9999999825453393,0.999999999999966
+Threshold-crossing,All policy off,2.21,0.0,0.9999999835618194,0.9999999999999698
+Threshold-crossing,All policy off,2.22,0.0,0.9999999845191045,0.9999999999999734
+Threshold-crossing,All policy off,2.23,0.0,0.9999999854206418,0.9999999999999762
+Threshold-crossing,All policy off,2.24,0.0,0.9999999862696776,0.9999999999999789
+Threshold-crossing,All policy off,2.25,0.0,0.9999999870692693,0.9999999999999813
+Threshold-crossing,All policy off,2.2600000000000002,0.0,0.9999999878222964,0.9999999999999833
+Threshold-crossing,All policy off,2.27,0.0,0.9999999885314704,0.9999999999999853
+Threshold-crossing,All policy off,2.2800000000000002,0.0,0.9999999891993457,0.9999999999999869
+Threshold-crossing,All policy off,2.29,0.0,0.9999999898283268,0.9999999999999885
+Threshold-crossing,All policy off,2.3000000000000003,0.0,0.999999990420679,0.9999999999999898
+Threshold-crossing,All policy off,2.31,0.0,0.9999999909785352,0.9999999999999909
+Threshold-crossing,All policy off,2.32,0.0,0.9999999915039045,0.999999999999992
+Threshold-crossing,All policy off,2.33,0.0,0.9999999919986785,0.9999999999999929
+Threshold-crossing,All policy off,2.34,0.0,0.9999999924646393,0.9999999999999936
+Threshold-crossing,All policy off,2.35,0.0,0.9999999929034644,0.9999999999999944
+Threshold-crossing,All policy off,2.36,0.0,0.9999999933167345,0.9999999999999951
+Threshold-crossing,All policy off,2.37,0.0,0.9999999937059376,0.9999999999999956
+Threshold-crossing,All policy off,2.38,0.0,0.9999999940724751,0.999999999999996
+Threshold-crossing,All policy off,2.39,0.0,0.9999999944176674,0.9999999999999964
+Threshold-crossing,All policy off,2.4,0.0,0.9999999947427571,0.9999999999999969
+Threshold-crossing,All policy off,2.41,0.0,0.9999999950489151,0.9999999999999973
+Threshold-crossing,All policy off,2.42,0.0,0.9999999953372438,0.9999999999999976
+Threshold-crossing,All policy off,2.43,0.0,0.9999999956087817,0.9999999999999978
+Threshold-crossing,All policy off,2.44,0.0,0.9999999958645063,0.999999999999998
+Threshold-crossing,All policy off,2.45,0.0,0.9999999961053387,0.9999999999999982
+Threshold-crossing,All policy off,2.46,0.0,0.9999999963321462,0.9999999999999984
+Threshold-crossing,All policy off,2.47,0.0,0.9999999965457453,0.9999999999999987
+Threshold-crossing,All policy off,2.48,0.0,0.9999999967469053,0.9999999999999989
+Threshold-crossing,All policy off,2.49,0.0,0.9999999969363509,0.9999999999999989
+Threshold-crossing,All policy off,2.5,0.0,0.999999997114764,0.9999999999999991
+Threshold-crossing,All policy off,2.5100000000000002,0.0,0.9999999972827871,0.9999999999999991
+Threshold-crossing,All policy off,2.52,0.0,0.9999999974410252,0.9999999999999993
+Threshold-crossing,All policy off,2.5300000000000002,0.0,0.9999999975900482,0.9999999999999993
+Threshold-crossing,All policy off,2.54,0.0,0.9999999977303928,0.9999999999999993
+Threshold-crossing,All policy off,2.5500000000000003,0.0,0.9999999978625644,0.9999999999999996
+Threshold-crossing,All policy off,2.56,0.0,0.9999999979870391,0.9999999999999996
+Threshold-crossing,All policy off,2.57,0.0,0.9999999981042649,0.9999999999999996
+Threshold-crossing,All policy off,2.58,0.0,0.9999999982146639,0.9999999999999996
+Threshold-crossing,All policy off,2.59,0.0,0.9999999983186336,0.9999999999999998
+Threshold-crossing,All policy off,2.6,0.0,0.9999999984165489,0.9999999999999998
+Threshold-crossing,All policy off,2.61,0.0,0.999999998508762,0.9999999999999998
+Threshold-crossing,All policy off,2.62,0.0,0.9999999985956047,0.9999999999999998
+Threshold-crossing,All policy off,2.63,0.0,0.9999999986773904,0.9999999999999998
+Threshold-crossing,All policy off,2.64,0.0,0.9999999987544133,0.9999999999999998
+Threshold-crossing,All policy off,2.65,0.0,0.9999999988269506,0.9999999999999998
+Threshold-crossing,All policy off,2.66,0.0,0.9999999988952637,0.9999999999999998
+Threshold-crossing,All policy off,2.67,0.0,0.9999999989595985,0.9999999999999998
+Threshold-crossing,All policy off,2.68,0.0,0.9999999990201867,1.0
+Threshold-crossing,All policy off,2.69,0.0,0.9999999990772466,1.0
+Threshold-crossing,All policy off,2.7,0.0,0.9999999991309836,1.0
+Threshold-crossing,All policy off,2.71,0.0,0.9999999991815911,1.0
+Threshold-crossing,All policy off,2.72,0.0,0.9999999992292516,1.0
+Threshold-crossing,All policy off,2.73,0.0,0.9999999992741364,1.0
+Threshold-crossing,All policy off,2.74,0.0,0.9999999993164075,1.0
+Threshold-crossing,All policy off,2.75,0.0,0.9999999993562168,1.0
+Threshold-crossing,All policy off,2.7600000000000002,0.0,0.9999999993937079,1.0
+Threshold-crossing,All policy off,2.77,0.0,0.9999999994290156,1.0
+Threshold-crossing,All policy off,2.7800000000000002,0.0,0.999999999462267,1.0
+Threshold-crossing,All policy off,2.79,0.0,0.9999999994935822,1.0
+Threshold-crossing,All policy off,2.8000000000000003,0.0,0.9999999995230737,1.0
+Threshold-crossing,All policy off,2.81,0.0,0.9999999995508477,1.0
+Threshold-crossing,All policy off,2.82,0.0,0.9999999995770044,1.0
+Threshold-crossing,All policy off,2.83,0.0,0.9999999996016375,1.0
+Threshold-crossing,All policy off,2.84,0.0,0.9999999996248365,1.0
+Threshold-crossing,All policy off,2.85,0.0,0.9999999996466844,1.0
+Threshold-crossing,All policy off,2.86,0.0,0.9999999996672597,1.0
+Threshold-crossing,All policy off,2.87,0.0,0.9999999996866371,1.0
+Threshold-crossing,All policy off,2.88,0.0,0.9999999997048858,1.0
+Threshold-crossing,All policy off,2.89,0.0,0.9999999997220721,1.0
+Threshold-crossing,All policy off,2.9,0.0,0.9999999997382574,1.0
+Threshold-crossing,All policy off,2.91,0.0,0.9999999997535001,1.0
+Threshold-crossing,All policy off,2.92,0.0,0.999999999767855,1.0
+Threshold-crossing,All policy off,2.93,0.0,0.9999999997813742,1.0
+Threshold-crossing,All policy off,2.94,0.0,0.9999999997941058,1.0
+Threshold-crossing,All policy off,2.95,0.0,0.9999999998060962,1.0
+Threshold-crossing,All policy off,2.96,0.0,0.9999999998173883,1.0
+Threshold-crossing,All policy off,2.97,0.0,0.9999999998280227,1.0
+Threshold-crossing,All policy off,2.98,0.0,0.999999999838038,1.0
+Threshold-crossing,All policy off,2.99,0.0,0.9999999998474698,1.0
+Threshold-crossing,All policy off,3.0,0.0,0.9999999998563525,1.0
+Threshold-crossing,All policy off,3.0100000000000002,0.0,0.999999999864718,1.0
+Threshold-crossing,All policy off,3.02,0.0,0.9999999998725961,1.0
+Threshold-crossing,All policy off,3.0300000000000002,0.0,0.9999999998800155,1.0
+Threshold-crossing,All policy off,3.04,0.0,0.9999999998870028,1.0
+Threshold-crossing,All policy off,3.0500000000000003,0.0,0.9999999998935833,1.0
+Threshold-crossing,All policy off,3.06,0.0,0.9999999998997806,1.0
+Threshold-crossing,All policy off,3.0700000000000003,0.0,0.9999999999056168,1.0
+Threshold-crossing,All policy off,3.08,0.0,0.9999999999111133,1.0
+Threshold-crossing,All policy off,3.09,0.0,0.9999999999162896,1.0
+Threshold-crossing,All policy off,3.1,0.0,0.9999999999211646,1.0
+Threshold-crossing,All policy off,3.11,0.0,0.9999999999257556,1.0
+Threshold-crossing,All policy off,3.12,0.0,0.9999999999300793,1.0
+Threshold-crossing,All policy off,3.13,0.0,0.9999999999341511,1.0
+Threshold-crossing,All policy off,3.14,0.0,0.9999999999379858,1.0
+Threshold-crossing,All policy off,3.15,0.0,0.9999999999415974,1.0
+Threshold-crossing,All policy off,3.16,0.0,0.9999999999449984,1.0
+Threshold-crossing,All policy off,3.17,0.0,0.9999999999482014,1.0
+Threshold-crossing,All policy off,3.18,0.0,0.9999999999512179,1.0
+Threshold-crossing,All policy off,3.19,0.0,0.9999999999540587,1.0
+Threshold-crossing,All policy off,3.2,0.0,0.9999999999567342,1.0
+Threshold-crossing,All policy off,3.21,0.0,0.9999999999592539,1.0
+Threshold-crossing,All policy off,3.22,0.0,0.9999999999616267,1.0
+Threshold-crossing,All policy off,3.23,0.0,0.9999999999638614,1.0
+Threshold-crossing,All policy off,3.24,0.0,0.9999999999659659,1.0
+Threshold-crossing,All policy off,3.25,0.0,0.9999999999679479,1.0
+Threshold-crossing,All policy off,3.2600000000000002,0.0,0.9999999999698146,1.0
+Threshold-crossing,All policy off,3.27,0.0,0.9999999999715723,1.0
+Threshold-crossing,All policy off,3.2800000000000002,0.0,0.9999999999732279,1.0
+Threshold-crossing,All policy off,3.29,0.0,0.9999999999747868,1.0
+Threshold-crossing,All policy off,3.3000000000000003,0.0,0.9999999999762552,1.0
+Threshold-crossing,All policy off,3.31,0.0,0.9999999999776381,1.0
+Threshold-crossing,All policy off,3.3200000000000003,0.0,0.9999999999789402,1.0
+Threshold-crossing,All policy off,3.33,0.0,0.9999999999801668,1.0
+Threshold-crossing,All policy off,3.34,0.0,0.9999999999813216,1.0
+Threshold-crossing,All policy off,3.35,0.0,0.9999999999824094,1.0
+Threshold-crossing,All policy off,3.36,0.0,0.9999999999834339,1.0
+Threshold-crossing,All policy off,3.37,0.0,0.9999999999843985,1.0
+Threshold-crossing,All policy off,3.38,0.0,0.9999999999853071,1.0
+Threshold-crossing,All policy off,3.39,0.0,0.9999999999861628,1.0
+Threshold-crossing,All policy off,3.4,0.0,0.9999999999869686,1.0
+Threshold-crossing,All policy off,3.41,0.0,0.9999999999877276,1.0
+Threshold-crossing,All policy off,3.42,0.0,0.9999999999884421,1.0
+Threshold-crossing,All policy off,3.43,0.0,0.9999999999891152,1.0
+Threshold-crossing,All policy off,3.44,0.0,0.9999999999897491,1.0
+Threshold-crossing,All policy off,3.45,0.0,0.9999999999903462,1.0
+Threshold-crossing,All policy off,3.46,0.0,0.9999999999909084,1.0
+Threshold-crossing,All policy off,3.47,0.0,0.9999999999914377,1.0
+Threshold-crossing,All policy off,3.48,0.0,0.9999999999919365,1.0
+Threshold-crossing,All policy off,3.49,0.0,0.9999999999924061,1.0
+Threshold-crossing,All policy off,3.5,0.0,0.9999999999928482,1.0
+Threshold-crossing,All policy off,3.5100000000000002,0.0,0.9999999999932647,1.0
+Threshold-crossing,All policy off,3.52,0.0,0.9999999999936569,1.0
+Threshold-crossing,All policy off,3.5300000000000002,0.0,0.9999999999940263,1.0
+Threshold-crossing,All policy off,3.54,0.0,0.9999999999943743,1.0
+Threshold-crossing,All policy off,3.5500000000000003,0.0,0.9999999999947018,1.0
+Threshold-crossing,All policy off,3.56,0.0,0.9999999999950104,1.0
+Threshold-crossing,All policy off,3.5700000000000003,0.0,0.9999999999953009,1.0
+Threshold-crossing,All policy off,3.58,0.0,0.9999999999955747,1.0
+Threshold-crossing,All policy off,3.59,0.0,0.9999999999958322,1.0
+Threshold-crossing,All policy off,3.6,0.0,0.9999999999960749,1.0
+Threshold-crossing,All policy off,3.61,0.0,0.9999999999963036,1.0
+Threshold-crossing,All policy off,3.62,0.0,0.9999999999965188,1.0
+Threshold-crossing,All policy off,3.63,0.0,0.9999999999967215,1.0
+Threshold-crossing,All policy off,3.64,0.0,0.9999999999969125,1.0
+Threshold-crossing,All policy off,3.65,0.0,0.9999999999970923,1.0
+Threshold-crossing,All policy off,3.66,0.0,0.9999999999972615,1.0
+Threshold-crossing,All policy off,3.67,0.0,0.9999999999974212,1.0
+Threshold-crossing,All policy off,3.68,0.0,0.9999999999975713,1.0
+Threshold-crossing,All policy off,3.69,0.0,0.9999999999977127,1.0
+Threshold-crossing,All policy off,3.7,0.0,0.999999999997846,1.0
+Threshold-crossing,All policy off,3.71,0.0,0.9999999999979714,1.0
+Threshold-crossing,All policy off,3.72,0.0,0.9999999999980895,1.0
+Threshold-crossing,All policy off,3.73,0.0,0.9999999999982008,1.0
+Threshold-crossing,All policy off,3.74,0.0,0.9999999999983056,1.0
+Threshold-crossing,All policy off,3.75,0.0,0.9999999999984042,1.0
+Threshold-crossing,All policy off,3.7600000000000002,0.0,0.9999999999984972,1.0
+Threshold-crossing,All policy off,3.77,0.0,0.9999999999985847,1.0
+Threshold-crossing,All policy off,3.7800000000000002,0.0,0.9999999999986671,1.0
+Threshold-crossing,All policy off,3.79,0.0,0.9999999999987448,1.0
+Threshold-crossing,All policy off,3.8000000000000003,0.0,0.9999999999988178,1.0
+Threshold-crossing,All policy off,3.81,0.0,0.9999999999988867,1.0
+Threshold-crossing,All policy off,3.8200000000000003,0.0,0.9999999999989515,1.0
+Threshold-crossing,All policy off,3.83,0.0,0.9999999999990126,1.0
+Threshold-crossing,All policy off,3.84,0.0,0.9999999999990701,1.0
+Threshold-crossing,All policy off,3.85,0.0,0.9999999999991243,1.0
+Threshold-crossing,All policy off,3.86,0.0,0.9999999999991753,1.0
+Threshold-crossing,All policy off,3.87,0.0,0.9999999999992233,1.0
+Threshold-crossing,All policy off,3.88,0.0,0.9999999999992686,1.0
+Threshold-crossing,All policy off,3.89,0.0,0.999999999999311,1.0
+Threshold-crossing,All policy off,3.9,0.0,0.9999999999993512,1.0
+Threshold-crossing,All policy off,3.91,0.0,0.9999999999993889,1.0
+Threshold-crossing,All policy off,3.92,0.0,0.9999999999994245,1.0
+Threshold-crossing,All policy off,3.93,0.0,0.999999999999458,1.0
+Threshold-crossing,All policy off,3.94,0.0,0.9999999999994897,1.0
+Threshold-crossing,All policy off,3.95,0.0,0.9999999999995193,1.0
+Threshold-crossing,All policy off,3.96,0.0,0.9999999999995473,1.0
+Threshold-crossing,All policy off,3.97,0.0,0.9999999999995737,1.0
+Threshold-crossing,All policy off,3.98,0.0,0.9999999999995985,1.0
+Threshold-crossing,All policy off,3.99,0.0,0.9999999999996219,1.0
+Threshold-crossing,All policy off,4.0,0.0,0.9999999999996438,1.0
+Threshold-crossing,All policy off,4.01,0.0,0.9999999999996647,1.0
+Threshold-crossing,All policy off,4.0200000000000005,0.0,0.9999999999996843,1.0
+Threshold-crossing,All policy off,4.03,0.0,0.9999999999997027,1.0
+Threshold-crossing,All policy off,4.04,0.0,0.99999999999972,1.0
+Threshold-crossing,All policy off,4.05,0.0,0.9999999999997362,1.0
+Threshold-crossing,All policy off,4.0600000000000005,0.0,0.9999999999997515,1.0
+Threshold-crossing,All policy off,4.07,0.0,0.999999999999766,1.0
+Threshold-crossing,All policy off,4.08,0.0,0.9999999999997797,1.0
+Threshold-crossing,All policy off,4.09,0.0,0.9999999999997926,1.0
+Threshold-crossing,All policy off,4.1,0.0,0.9999999999998046,1.0
+Threshold-crossing,All policy off,4.11,0.0,0.9999999999998159,1.0
+Threshold-crossing,All policy off,4.12,0.0,0.9999999999998266,1.0
+Threshold-crossing,All policy off,4.13,0.0,0.9999999999998368,1.0
+Threshold-crossing,All policy off,4.14,0.0,0.9999999999998463,1.0
+Threshold-crossing,All policy off,4.15,0.0,0.9999999999998552,1.0
+Threshold-crossing,All policy off,4.16,0.0,0.9999999999998637,1.0
+Threshold-crossing,All policy off,4.17,0.0,0.9999999999998717,1.0
+Threshold-crossing,All policy off,4.18,0.0,0.999999999999879,1.0
+Threshold-crossing,All policy off,4.19,0.0,0.9999999999998861,1.0
+Threshold-crossing,All policy off,4.2,0.0,0.9999999999998928,1.0
+Threshold-crossing,All policy off,4.21,0.0,0.999999999999899,1.0
+Threshold-crossing,All policy off,4.22,0.0,0.999999999999905,1.0
+Threshold-crossing,All policy off,4.23,0.0,0.9999999999999105,1.0
+Threshold-crossing,All policy off,4.24,0.0,0.9999999999999156,1.0
+Threshold-crossing,All policy off,4.25,0.0,0.9999999999999205,1.0
+Threshold-crossing,All policy off,4.26,0.0,0.9999999999999252,1.0
+Threshold-crossing,All policy off,4.2700000000000005,0.0,0.9999999999999296,1.0
+Threshold-crossing,All policy off,4.28,0.0,0.9999999999999336,1.0
+Threshold-crossing,All policy off,4.29,0.0,0.9999999999999376,1.0
+Threshold-crossing,All policy off,4.3,0.0,0.9999999999999412,1.0
+Threshold-crossing,All policy off,4.3100000000000005,0.0,0.9999999999999445,1.0
+Threshold-crossing,All policy off,4.32,0.0,0.9999999999999478,1.0
+Threshold-crossing,All policy off,4.33,0.0,0.9999999999999509,1.0
+Threshold-crossing,All policy off,4.34,0.0,0.9999999999999536,1.0
+Threshold-crossing,All policy off,4.3500000000000005,0.0,0.9999999999999565,1.0
+Threshold-crossing,All policy off,4.36,0.0,0.9999999999999589,1.0
+Threshold-crossing,All policy off,4.37,0.0,0.9999999999999614,1.0
+Threshold-crossing,All policy off,4.38,0.0,0.9999999999999636,1.0
+Threshold-crossing,All policy off,4.39,0.0,0.9999999999999658,1.0
+Threshold-crossing,All policy off,4.4,0.0,0.9999999999999678,1.0
+Threshold-crossing,All policy off,4.41,0.0,0.9999999999999696,1.0
+Threshold-crossing,All policy off,4.42,0.0,0.9999999999999714,1.0
+Threshold-crossing,All policy off,4.43,0.0,0.9999999999999729,1.0
+Threshold-crossing,All policy off,4.44,0.0,0.9999999999999747,1.0
+Threshold-crossing,All policy off,4.45,0.0,0.999999999999976,1.0
+Threshold-crossing,All policy off,4.46,0.0,0.9999999999999776,1.0
+Threshold-crossing,All policy off,4.47,0.0,0.9999999999999787,1.0
+Threshold-crossing,All policy off,4.48,0.0,0.99999999999998,1.0
+Threshold-crossing,All policy off,4.49,0.0,0.9999999999999811,1.0
+Threshold-crossing,All policy off,4.5,0.0,0.9999999999999822,1.0
+Threshold-crossing,All policy off,4.51,0.0,0.9999999999999833,1.0
+Threshold-crossing,All policy off,4.5200000000000005,0.0,0.9999999999999842,1.0
+Threshold-crossing,All policy off,4.53,0.0,0.9999999999999851,1.0
+Threshold-crossing,All policy off,4.54,0.0,0.999999999999986,1.0
+Threshold-crossing,All policy off,4.55,0.0,0.9999999999999869,1.0
+Threshold-crossing,All policy off,4.5600000000000005,0.0,0.9999999999999876,1.0
+Threshold-crossing,All policy off,4.57,0.0,0.9999999999999885,1.0
+Threshold-crossing,All policy off,4.58,0.0,0.9999999999999891,1.0
+Threshold-crossing,All policy off,4.59,0.0,0.9999999999999896,1.0
+Threshold-crossing,All policy off,4.6000000000000005,0.0,0.9999999999999902,1.0
+Threshold-crossing,All policy off,4.61,0.0,0.9999999999999909,1.0
+Threshold-crossing,All policy off,4.62,0.0,0.9999999999999913,1.0
+Threshold-crossing,All policy off,4.63,0.0,0.9999999999999918,1.0
+Threshold-crossing,All policy off,4.64,0.0,0.9999999999999925,1.0
+Threshold-crossing,All policy off,4.65,0.0,0.9999999999999929,1.0
+Threshold-crossing,All policy off,4.66,0.0,0.9999999999999931,1.0
+Threshold-crossing,All policy off,4.67,0.0,0.9999999999999936,1.0
+Threshold-crossing,All policy off,4.68,0.0,0.999999999999994,1.0
+Threshold-crossing,All policy off,4.69,0.0,0.9999999999999942,1.0
+Threshold-crossing,All policy off,4.7,0.0,0.9999999999999947,1.0
+Threshold-crossing,All policy off,4.71,0.0,0.9999999999999949,1.0
+Threshold-crossing,All policy off,4.72,0.0,0.9999999999999953,1.0
+Threshold-crossing,All policy off,4.73,0.0,0.9999999999999956,1.0
+Threshold-crossing,All policy off,4.74,0.0,0.9999999999999958,1.0
+Threshold-crossing,All policy off,4.75,0.0,0.999999999999996,1.0
+Threshold-crossing,All policy off,4.76,0.0,0.9999999999999962,1.0
+Threshold-crossing,All policy off,4.7700000000000005,0.0,0.9999999999999964,1.0
+Threshold-crossing,All policy off,4.78,0.0,0.9999999999999967,1.0
+Threshold-crossing,All policy off,4.79,0.0,0.9999999999999969,1.0
+Threshold-crossing,All policy off,4.8,0.0,0.9999999999999971,1.0
+Threshold-crossing,All policy off,4.8100000000000005,0.0,0.9999999999999973,1.0
+Threshold-crossing,All policy off,4.82,0.0,0.9999999999999973,1.0
+Threshold-crossing,All policy off,4.83,0.0,0.9999999999999976,1.0
+Threshold-crossing,All policy off,4.84,0.0,0.9999999999999978,1.0
+Threshold-crossing,All policy off,4.8500000000000005,0.0,0.9999999999999978,1.0
+Threshold-crossing,All policy off,4.86,0.0,0.999999999999998,1.0
+Threshold-crossing,All policy off,4.87,0.0,0.999999999999998,1.0
+Threshold-crossing,All policy off,4.88,0.0,0.9999999999999982,1.0
+Threshold-crossing,All policy off,4.89,0.0,0.9999999999999982,1.0
+Threshold-crossing,All policy off,4.9,0.0,0.9999999999999984,1.0
+Threshold-crossing,All policy off,4.91,0.0,0.9999999999999984,1.0
+Threshold-crossing,All policy off,4.92,0.0,0.9999999999999987,1.0
+Threshold-crossing,All policy off,4.93,0.0,0.9999999999999987,1.0
+Threshold-crossing,All policy off,4.94,0.0,0.9999999999999987,1.0
+Threshold-crossing,All policy off,4.95,0.0,0.9999999999999989,1.0
+Threshold-crossing,All policy off,4.96,0.0,0.9999999999999989,1.0
+Threshold-crossing,All policy off,4.97,0.0,0.9999999999999989,1.0
+Threshold-crossing,All policy off,4.98,0.0,0.9999999999999991,1.0
+Threshold-crossing,All policy off,4.99,0.0,0.9999999999999991,1.0
+Threshold-crossing,All policy off,5.0,0.0,0.9999999999999991,1.0
+Joint-incentive,Continued,0.0,0.99,0.99,0.99
+Joint-incentive,Continued,0.01,0.9999999950153429,0.9971597379845506,0.9938467413290293
+Joint-incentive,Continued,0.02,0.9999999999999976,0.999198940684274,0.9962209197990335
+Joint-incentive,Continued,0.03,1.0,0.9997745978209426,0.997681368028369
+Joint-incentive,Continued,0.04,1.0,0.9999366362519605,0.998578255199622
+Joint-incentive,Continued,0.05,1.0,0.9999821954395063,0.9991285194581414
+Joint-incentive,Continued,0.06,1.0,0.999994998267219,0.9994659273443784
+Joint-incentive,Continued,0.07,1.0,0.9999985950773548,0.9996727452257074
+Joint-incentive,Continued,0.08,1.0,0.9999996054059361,0.9997994896578403
+Joint-incentive,Continued,0.09,1.0,0.9999998891773968,0.9998771525282975
+Joint-incentive,Continued,0.1,1.0,0.9999999688761158,0.9999247368144247
+Joint-incentive,Continued,0.11,1.0,0.9999999912591896,0.999953890441627
+Joint-incentive,Continued,0.12,1.0,0.9999999975452629,0.9999717515629454
+Joint-incentive,Continued,0.13,1.0,0.9999999993106252,0.9999826940724913
+Joint-incentive,Continued,0.14,1.0,0.9999999998064004,0.9999893978609569
+Joint-incentive,Continued,0.15,1.0,0.9999999999456308,0.9999935048231117
+Joint-incentive,Continued,0.16,1.0,0.9999999999847313,0.9999960208731915
+Joint-incentive,Continued,0.17,1.0,0.9999999999957121,0.9999975622781337
+Joint-incentive,Continued,0.18,1.0,0.9999999999987959,0.9999985065858329
+Joint-incentive,Continued,0.19,1.0,0.9999999999996618,0.9999990850945346
+Joint-incentive,Continued,0.2,1.0,0.999999999999905,0.999999439504565
+Joint-incentive,Continued,0.21,1.0,0.9999999999999734,0.9999996566256282
+Joint-incentive,Continued,0.22,1.0,0.9999999999999925,0.9999997896397689
+Joint-incentive,Continued,0.23,1.0,0.999999999999998,0.9999998711277596
+Joint-incentive,Continued,0.24,1.0,0.9999999999999993,0.9999999210494601
+Joint-incentive,Continued,0.25,1.0,0.9999999999999998,0.9999999516328139
+Joint-incentive,Continued,0.26,1.0,1.0,0.9999999703689846
+Joint-incentive,Continued,0.27,1.0,1.0,0.9999999818472577
+Joint-incentive,Continued,0.28,1.0,1.0,0.9999999888791508
+Joint-incentive,Continued,0.29,1.0,1.0,0.9999999931870742
+Joint-incentive,Continued,0.3,1.0,1.0,0.9999999958262218
+Joint-incentive,Continued,0.31,1.0,1.0,0.9999999974430334
+Joint-incentive,Continued,0.32,1.0,1.0,0.9999999984335348
+Joint-incentive,Continued,0.33,1.0,1.0,0.9999999990403421
+Joint-incentive,Continued,0.34,1.0,1.0,0.9999999994120883
+Joint-incentive,Continued,0.35000000000000003,1.0,1.0,0.9999999996398297
+Joint-incentive,Continued,0.36,1.0,1.0,0.9999999997793503
+Joint-incentive,Continued,0.37,1.0,1.0,0.9999999998648241
+Joint-incentive,Continued,0.38,1.0,1.0,0.9999999999171876
+Joint-incentive,Continued,0.39,1.0,1.0,0.999999999949267
+Joint-incentive,Continued,0.4,1.0,1.0,0.9999999999689195
+Joint-incentive,Continued,0.41000000000000003,1.0,1.0,0.9999999999809592
+Joint-incentive,Continued,0.42,1.0,1.0,0.9999999999883351
+Joint-incentive,Continued,0.43,1.0,1.0,0.9999999999928537
+Joint-incentive,Continued,0.44,1.0,1.0,0.9999999999956222
+Joint-incentive,Continued,0.45,1.0,1.0,0.9999999999973179
+Joint-incentive,Continued,0.46,1.0,1.0,0.9999999999983569
+Joint-incentive,Continued,0.47000000000000003,1.0,1.0,0.9999999999989935
+Joint-incentive,Continued,0.48,1.0,1.0,0.9999999999993834
+Joint-incentive,Continued,0.49,1.0,1.0,0.9999999999996223
+Joint-incentive,Continued,0.5,1.0,1.0,0.9999999999997686
+Joint-incentive,Continued,0.51,1.0,1.0,0.9999999999998581
+Joint-incentive,Continued,0.52,1.0,1.0,0.9999999999999132
+Joint-incentive,Continued,0.53,1.0,1.0,0.9999999999999467
+Joint-incentive,Continued,0.54,1.0,1.0,0.9999999999999674
+Joint-incentive,Continued,0.55,1.0,1.0,0.99999999999998
+Joint-incentive,Continued,0.56,1.0,1.0,0.9999999999999878
+Joint-incentive,Continued,0.5700000000000001,1.0,1.0,0.9999999999999925
+Joint-incentive,Continued,0.58,1.0,1.0,0.9999999999999953
+Joint-incentive,Continued,0.59,1.0,1.0,0.9999999999999971
+Joint-incentive,Continued,0.6,1.0,1.0,0.9999999999999982
+Joint-incentive,Continued,0.61,1.0,1.0,0.9999999999999989
+Joint-incentive,Continued,0.62,1.0,1.0,0.9999999999999993
+Joint-incentive,Continued,0.63,1.0,1.0,0.9999999999999996
+Joint-incentive,Continued,0.64,1.0,1.0,0.9999999999999998
+Joint-incentive,Continued,0.65,1.0,1.0,0.9999999999999998
+Joint-incentive,Continued,0.66,1.0,1.0,1.0
+Joint-incentive,Continued,0.67,1.0,1.0,1.0
+Joint-incentive,Continued,0.68,1.0,1.0,1.0
+Joint-incentive,Continued,0.6900000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,0.7000000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,0.71,1.0,1.0,1.0
+Joint-incentive,Continued,0.72,1.0,1.0,1.0
+Joint-incentive,Continued,0.73,1.0,1.0,1.0
+Joint-incentive,Continued,0.74,1.0,1.0,1.0
+Joint-incentive,Continued,0.75,1.0,1.0,1.0
+Joint-incentive,Continued,0.76,1.0,1.0,1.0
+Joint-incentive,Continued,0.77,1.0,1.0,1.0
+Joint-incentive,Continued,0.78,1.0,1.0,1.0
+Joint-incentive,Continued,0.79,1.0,1.0,1.0
+Joint-incentive,Continued,0.8,1.0,1.0,1.0
+Joint-incentive,Continued,0.81,1.0,1.0,1.0
+Joint-incentive,Continued,0.8200000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,0.8300000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,0.84,1.0,1.0,1.0
+Joint-incentive,Continued,0.85,1.0,1.0,1.0
+Joint-incentive,Continued,0.86,1.0,1.0,1.0
+Joint-incentive,Continued,0.87,1.0,1.0,1.0
+Joint-incentive,Continued,0.88,1.0,1.0,1.0
+Joint-incentive,Continued,0.89,1.0,1.0,1.0
+Joint-incentive,Continued,0.9,1.0,1.0,1.0
+Joint-incentive,Continued,0.91,1.0,1.0,1.0
+Joint-incentive,Continued,0.92,1.0,1.0,1.0
+Joint-incentive,Continued,0.93,1.0,1.0,1.0
+Joint-incentive,Continued,0.9400000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,0.9500000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,0.96,1.0,1.0,1.0
+Joint-incentive,Continued,0.97,1.0,1.0,1.0
+Joint-incentive,Continued,0.98,1.0,1.0,1.0
+Joint-incentive,Continued,0.99,1.0,1.0,1.0
+Joint-incentive,Continued,1.0,1.0,1.0,1.0
+Joint-incentive,Continued,1.01,1.0,1.0,1.0
+Joint-incentive,Continued,1.02,1.0,1.0,1.0
+Joint-incentive,Continued,1.03,1.0,1.0,1.0
+Joint-incentive,Continued,1.04,1.0,1.0,1.0
+Joint-incentive,Continued,1.05,1.0,1.0,1.0
+Joint-incentive,Continued,1.06,1.0,1.0,1.0
+Joint-incentive,Continued,1.07,1.0,1.0,1.0
+Joint-incentive,Continued,1.08,1.0,1.0,1.0
+Joint-incentive,Continued,1.09,1.0,1.0,1.0
+Joint-incentive,Continued,1.1,1.0,1.0,1.0
+Joint-incentive,Continued,1.11,1.0,1.0,1.0
+Joint-incentive,Continued,1.12,1.0,1.0,1.0
+Joint-incentive,Continued,1.1300000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.1400000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.1500000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.16,1.0,1.0,1.0
+Joint-incentive,Continued,1.17,1.0,1.0,1.0
+Joint-incentive,Continued,1.18,1.0,1.0,1.0
+Joint-incentive,Continued,1.19,1.0,1.0,1.0
+Joint-incentive,Continued,1.2,1.0,1.0,1.0
+Joint-incentive,Continued,1.21,1.0,1.0,1.0
+Joint-incentive,Continued,1.22,1.0,1.0,1.0
+Joint-incentive,Continued,1.23,1.0,1.0,1.0
+Joint-incentive,Continued,1.24,1.0,1.0,1.0
+Joint-incentive,Continued,1.25,1.0,1.0,1.0
+Joint-incentive,Continued,1.26,1.0,1.0,1.0
+Joint-incentive,Continued,1.27,1.0,1.0,1.0
+Joint-incentive,Continued,1.28,1.0,1.0,1.0
+Joint-incentive,Continued,1.29,1.0,1.0,1.0
+Joint-incentive,Continued,1.3,1.0,1.0,1.0
+Joint-incentive,Continued,1.31,1.0,1.0,1.0
+Joint-incentive,Continued,1.32,1.0,1.0,1.0
+Joint-incentive,Continued,1.33,1.0,1.0,1.0
+Joint-incentive,Continued,1.34,1.0,1.0,1.0
+Joint-incentive,Continued,1.35,1.0,1.0,1.0
+Joint-incentive,Continued,1.36,1.0,1.0,1.0
+Joint-incentive,Continued,1.37,1.0,1.0,1.0
+Joint-incentive,Continued,1.3800000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.3900000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.4000000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.41,1.0,1.0,1.0
+Joint-incentive,Continued,1.42,1.0,1.0,1.0
+Joint-incentive,Continued,1.43,1.0,1.0,1.0
+Joint-incentive,Continued,1.44,1.0,1.0,1.0
+Joint-incentive,Continued,1.45,1.0,1.0,1.0
+Joint-incentive,Continued,1.46,1.0,1.0,1.0
+Joint-incentive,Continued,1.47,1.0,1.0,1.0
+Joint-incentive,Continued,1.48,1.0,1.0,1.0
+Joint-incentive,Continued,1.49,1.0,1.0,1.0
+Joint-incentive,Continued,1.5,1.0,1.0,1.0
+Joint-incentive,Continued,1.51,1.0,1.0,1.0
+Joint-incentive,Continued,1.52,1.0,1.0,1.0
+Joint-incentive,Continued,1.53,1.0,1.0,1.0
+Joint-incentive,Continued,1.54,1.0,1.0,1.0
+Joint-incentive,Continued,1.55,1.0,1.0,1.0
+Joint-incentive,Continued,1.56,1.0,1.0,1.0
+Joint-incentive,Continued,1.57,1.0,1.0,1.0
+Joint-incentive,Continued,1.58,1.0,1.0,1.0
+Joint-incentive,Continued,1.59,1.0,1.0,1.0
+Joint-incentive,Continued,1.6,1.0,1.0,1.0
+Joint-incentive,Continued,1.61,1.0,1.0,1.0
+Joint-incentive,Continued,1.62,1.0,1.0,1.0
+Joint-incentive,Continued,1.6300000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.6400000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.6500000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.6600000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.67,1.0,1.0,1.0
+Joint-incentive,Continued,1.68,1.0,1.0,1.0
+Joint-incentive,Continued,1.69,1.0,1.0,1.0
+Joint-incentive,Continued,1.7,1.0,1.0,1.0
+Joint-incentive,Continued,1.71,1.0,1.0,1.0
+Joint-incentive,Continued,1.72,1.0,1.0,1.0
+Joint-incentive,Continued,1.73,1.0,1.0,1.0
+Joint-incentive,Continued,1.74,1.0,1.0,1.0
+Joint-incentive,Continued,1.75,1.0,1.0,1.0
+Joint-incentive,Continued,1.76,1.0,1.0,1.0
+Joint-incentive,Continued,1.77,1.0,1.0,1.0
+Joint-incentive,Continued,1.78,1.0,1.0,1.0
+Joint-incentive,Continued,1.79,1.0,1.0,1.0
+Joint-incentive,Continued,1.8,1.0,1.0,1.0
+Joint-incentive,Continued,1.81,1.0,1.0,1.0
+Joint-incentive,Continued,1.82,1.0,1.0,1.0
+Joint-incentive,Continued,1.83,1.0,1.0,1.0
+Joint-incentive,Continued,1.84,1.0,1.0,1.0
+Joint-incentive,Continued,1.85,1.0,1.0,1.0
+Joint-incentive,Continued,1.86,1.0,1.0,1.0
+Joint-incentive,Continued,1.87,1.0,1.0,1.0
+Joint-incentive,Continued,1.8800000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.8900000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.9000000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.9100000000000001,1.0,1.0,1.0
+Joint-incentive,Continued,1.92,1.0,1.0,1.0
+Joint-incentive,Continued,1.93,1.0,1.0,1.0
+Joint-incentive,Continued,1.94,1.0,1.0,1.0
+Joint-incentive,Continued,1.95,1.0,1.0,1.0
+Joint-incentive,Continued,1.96,1.0,1.0,1.0
+Joint-incentive,Continued,1.97,1.0,1.0,1.0
+Joint-incentive,Continued,1.98,1.0,1.0,1.0
+Joint-incentive,Continued,1.99,1.0,1.0,1.0
+Joint-incentive,Continued,2.0,1.0,1.0,1.0
+Joint-incentive,Continued,2.0100000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.02,1.0,1.0,1.0
+Joint-incentive,Continued,2.0300000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.04,1.0,1.0,1.0
+Joint-incentive,Continued,2.05,1.0,1.0,1.0
+Joint-incentive,Continued,2.06,1.0,1.0,1.0
+Joint-incentive,Continued,2.07,1.0,1.0,1.0
+Joint-incentive,Continued,2.08,1.0,1.0,1.0
+Joint-incentive,Continued,2.09,1.0,1.0,1.0
+Joint-incentive,Continued,2.1,1.0,1.0,1.0
+Joint-incentive,Continued,2.11,1.0,1.0,1.0
+Joint-incentive,Continued,2.12,1.0,1.0,1.0
+Joint-incentive,Continued,2.13,1.0,1.0,1.0
+Joint-incentive,Continued,2.14,1.0,1.0,1.0
+Joint-incentive,Continued,2.15,1.0,1.0,1.0
+Joint-incentive,Continued,2.16,1.0,1.0,1.0
+Joint-incentive,Continued,2.17,1.0,1.0,1.0
+Joint-incentive,Continued,2.18,1.0,1.0,1.0
+Joint-incentive,Continued,2.19,1.0,1.0,1.0
+Joint-incentive,Continued,2.2,1.0,1.0,1.0
+Joint-incentive,Continued,2.21,1.0,1.0,1.0
+Joint-incentive,Continued,2.22,1.0,1.0,1.0
+Joint-incentive,Continued,2.23,1.0,1.0,1.0
+Joint-incentive,Continued,2.24,1.0,1.0,1.0
+Joint-incentive,Continued,2.25,1.0,1.0,1.0
+Joint-incentive,Continued,2.2600000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.27,1.0,1.0,1.0
+Joint-incentive,Continued,2.2800000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.29,1.0,1.0,1.0
+Joint-incentive,Continued,2.3000000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,2.31,1.0,1.0,1.0
+Joint-incentive,Continued,2.32,1.0,1.0,1.0
+Joint-incentive,Continued,2.33,1.0,1.0,1.0
+Joint-incentive,Continued,2.34,1.0,1.0,1.0
+Joint-incentive,Continued,2.35,1.0,1.0,1.0
+Joint-incentive,Continued,2.36,1.0,1.0,1.0
+Joint-incentive,Continued,2.37,1.0,1.0,1.0
+Joint-incentive,Continued,2.38,1.0,1.0,1.0
+Joint-incentive,Continued,2.39,1.0,1.0,1.0
+Joint-incentive,Continued,2.4,1.0,1.0,1.0
+Joint-incentive,Continued,2.41,1.0,1.0,1.0
+Joint-incentive,Continued,2.42,1.0,1.0,1.0
+Joint-incentive,Continued,2.43,1.0,1.0,1.0
+Joint-incentive,Continued,2.44,1.0,1.0,1.0
+Joint-incentive,Continued,2.45,1.0,1.0,1.0
+Joint-incentive,Continued,2.46,1.0,1.0,1.0
+Joint-incentive,Continued,2.47,1.0,1.0,1.0
+Joint-incentive,Continued,2.48,1.0,1.0,1.0
+Joint-incentive,Continued,2.49,1.0,1.0,1.0
+Joint-incentive,Continued,2.5,1.0,1.0,1.0
+Joint-incentive,Continued,2.5100000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.52,1.0,1.0,1.0
+Joint-incentive,Continued,2.5300000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.54,1.0,1.0,1.0
+Joint-incentive,Continued,2.5500000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,2.56,1.0,1.0,1.0
+Joint-incentive,Continued,2.57,1.0,1.0,1.0
+Joint-incentive,Continued,2.58,1.0,1.0,1.0
+Joint-incentive,Continued,2.59,1.0,1.0,1.0
+Joint-incentive,Continued,2.6,1.0,1.0,1.0
+Joint-incentive,Continued,2.61,1.0,1.0,1.0
+Joint-incentive,Continued,2.62,1.0,1.0,1.0
+Joint-incentive,Continued,2.63,1.0,1.0,1.0
+Joint-incentive,Continued,2.64,1.0,1.0,1.0
+Joint-incentive,Continued,2.65,1.0,1.0,1.0
+Joint-incentive,Continued,2.66,1.0,1.0,1.0
+Joint-incentive,Continued,2.67,1.0,1.0,1.0
+Joint-incentive,Continued,2.68,1.0,1.0,1.0
+Joint-incentive,Continued,2.69,1.0,1.0,1.0
+Joint-incentive,Continued,2.7,1.0,1.0,1.0
+Joint-incentive,Continued,2.71,1.0,1.0,1.0
+Joint-incentive,Continued,2.72,1.0,1.0,1.0
+Joint-incentive,Continued,2.73,1.0,1.0,1.0
+Joint-incentive,Continued,2.74,1.0,1.0,1.0
+Joint-incentive,Continued,2.75,1.0,1.0,1.0
+Joint-incentive,Continued,2.7600000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.77,1.0,1.0,1.0
+Joint-incentive,Continued,2.7800000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,2.79,1.0,1.0,1.0
+Joint-incentive,Continued,2.8000000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,2.81,1.0,1.0,1.0
+Joint-incentive,Continued,2.82,1.0,1.0,1.0
+Joint-incentive,Continued,2.83,1.0,1.0,1.0
+Joint-incentive,Continued,2.84,1.0,1.0,1.0
+Joint-incentive,Continued,2.85,1.0,1.0,1.0
+Joint-incentive,Continued,2.86,1.0,1.0,1.0
+Joint-incentive,Continued,2.87,1.0,1.0,1.0
+Joint-incentive,Continued,2.88,1.0,1.0,1.0
+Joint-incentive,Continued,2.89,1.0,1.0,1.0
+Joint-incentive,Continued,2.9,1.0,1.0,1.0
+Joint-incentive,Continued,2.91,1.0,1.0,1.0
+Joint-incentive,Continued,2.92,1.0,1.0,1.0
+Joint-incentive,Continued,2.93,1.0,1.0,1.0
+Joint-incentive,Continued,2.94,1.0,1.0,1.0
+Joint-incentive,Continued,2.95,1.0,1.0,1.0
+Joint-incentive,Continued,2.96,1.0,1.0,1.0
+Joint-incentive,Continued,2.97,1.0,1.0,1.0
+Joint-incentive,Continued,2.98,1.0,1.0,1.0
+Joint-incentive,Continued,2.99,1.0,1.0,1.0
+Joint-incentive,Continued,3.0,1.0,1.0,1.0
+Joint-incentive,Continued,3.0100000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.02,1.0,1.0,1.0
+Joint-incentive,Continued,3.0300000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.04,1.0,1.0,1.0
+Joint-incentive,Continued,3.0500000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.06,1.0,1.0,1.0
+Joint-incentive,Continued,3.0700000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.08,1.0,1.0,1.0
+Joint-incentive,Continued,3.09,1.0,1.0,1.0
+Joint-incentive,Continued,3.1,1.0,1.0,1.0
+Joint-incentive,Continued,3.11,1.0,1.0,1.0
+Joint-incentive,Continued,3.12,1.0,1.0,1.0
+Joint-incentive,Continued,3.13,1.0,1.0,1.0
+Joint-incentive,Continued,3.14,1.0,1.0,1.0
+Joint-incentive,Continued,3.15,1.0,1.0,1.0
+Joint-incentive,Continued,3.16,1.0,1.0,1.0
+Joint-incentive,Continued,3.17,1.0,1.0,1.0
+Joint-incentive,Continued,3.18,1.0,1.0,1.0
+Joint-incentive,Continued,3.19,1.0,1.0,1.0
+Joint-incentive,Continued,3.2,1.0,1.0,1.0
+Joint-incentive,Continued,3.21,1.0,1.0,1.0
+Joint-incentive,Continued,3.22,1.0,1.0,1.0
+Joint-incentive,Continued,3.23,1.0,1.0,1.0
+Joint-incentive,Continued,3.24,1.0,1.0,1.0
+Joint-incentive,Continued,3.25,1.0,1.0,1.0
+Joint-incentive,Continued,3.2600000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.27,1.0,1.0,1.0
+Joint-incentive,Continued,3.2800000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.29,1.0,1.0,1.0
+Joint-incentive,Continued,3.3000000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.31,1.0,1.0,1.0
+Joint-incentive,Continued,3.3200000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.33,1.0,1.0,1.0
+Joint-incentive,Continued,3.34,1.0,1.0,1.0
+Joint-incentive,Continued,3.35,1.0,1.0,1.0
+Joint-incentive,Continued,3.36,1.0,1.0,1.0
+Joint-incentive,Continued,3.37,1.0,1.0,1.0
+Joint-incentive,Continued,3.38,1.0,1.0,1.0
+Joint-incentive,Continued,3.39,1.0,1.0,1.0
+Joint-incentive,Continued,3.4,1.0,1.0,1.0
+Joint-incentive,Continued,3.41,1.0,1.0,1.0
+Joint-incentive,Continued,3.42,1.0,1.0,1.0
+Joint-incentive,Continued,3.43,1.0,1.0,1.0
+Joint-incentive,Continued,3.44,1.0,1.0,1.0
+Joint-incentive,Continued,3.45,1.0,1.0,1.0
+Joint-incentive,Continued,3.46,1.0,1.0,1.0
+Joint-incentive,Continued,3.47,1.0,1.0,1.0
+Joint-incentive,Continued,3.48,1.0,1.0,1.0
+Joint-incentive,Continued,3.49,1.0,1.0,1.0
+Joint-incentive,Continued,3.5,1.0,1.0,1.0
+Joint-incentive,Continued,3.5100000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.52,1.0,1.0,1.0
+Joint-incentive,Continued,3.5300000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.54,1.0,1.0,1.0
+Joint-incentive,Continued,3.5500000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.56,1.0,1.0,1.0
+Joint-incentive,Continued,3.5700000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.58,1.0,1.0,1.0
+Joint-incentive,Continued,3.59,1.0,1.0,1.0
+Joint-incentive,Continued,3.6,1.0,1.0,1.0
+Joint-incentive,Continued,3.61,1.0,1.0,1.0
+Joint-incentive,Continued,3.62,1.0,1.0,1.0
+Joint-incentive,Continued,3.63,1.0,1.0,1.0
+Joint-incentive,Continued,3.64,1.0,1.0,1.0
+Joint-incentive,Continued,3.65,1.0,1.0,1.0
+Joint-incentive,Continued,3.66,1.0,1.0,1.0
+Joint-incentive,Continued,3.67,1.0,1.0,1.0
+Joint-incentive,Continued,3.68,1.0,1.0,1.0
+Joint-incentive,Continued,3.69,1.0,1.0,1.0
+Joint-incentive,Continued,3.7,1.0,1.0,1.0
+Joint-incentive,Continued,3.71,1.0,1.0,1.0
+Joint-incentive,Continued,3.72,1.0,1.0,1.0
+Joint-incentive,Continued,3.73,1.0,1.0,1.0
+Joint-incentive,Continued,3.74,1.0,1.0,1.0
+Joint-incentive,Continued,3.75,1.0,1.0,1.0
+Joint-incentive,Continued,3.7600000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.77,1.0,1.0,1.0
+Joint-incentive,Continued,3.7800000000000002,1.0,1.0,1.0
+Joint-incentive,Continued,3.79,1.0,1.0,1.0
+Joint-incentive,Continued,3.8000000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.81,1.0,1.0,1.0
+Joint-incentive,Continued,3.8200000000000003,1.0,1.0,1.0
+Joint-incentive,Continued,3.83,1.0,1.0,1.0
+Joint-incentive,Continued,3.84,1.0,1.0,1.0
+Joint-incentive,Continued,3.85,1.0,1.0,1.0
+Joint-incentive,Continued,3.86,1.0,1.0,1.0
+Joint-incentive,Continued,3.87,1.0,1.0,1.0
+Joint-incentive,Continued,3.88,1.0,1.0,1.0
+Joint-incentive,Continued,3.89,1.0,1.0,1.0
+Joint-incentive,Continued,3.9,1.0,1.0,1.0
+Joint-incentive,Continued,3.91,1.0,1.0,1.0
+Joint-incentive,Continued,3.92,1.0,1.0,1.0
+Joint-incentive,Continued,3.93,1.0,1.0,1.0
+Joint-incentive,Continued,3.94,1.0,1.0,1.0
+Joint-incentive,Continued,3.95,1.0,1.0,1.0
+Joint-incentive,Continued,3.96,1.0,1.0,1.0
+Joint-incentive,Continued,3.97,1.0,1.0,1.0
+Joint-incentive,Continued,3.98,1.0,1.0,1.0
+Joint-incentive,Continued,3.99,1.0,1.0,1.0
+Joint-incentive,Continued,4.0,1.0,1.0,1.0
+Joint-incentive,Continued,4.01,1.0,1.0,1.0
+Joint-incentive,Continued,4.0200000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.03,1.0,1.0,1.0
+Joint-incentive,Continued,4.04,1.0,1.0,1.0
+Joint-incentive,Continued,4.05,1.0,1.0,1.0
+Joint-incentive,Continued,4.0600000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.07,1.0,1.0,1.0
+Joint-incentive,Continued,4.08,1.0,1.0,1.0
+Joint-incentive,Continued,4.09,1.0,1.0,1.0
+Joint-incentive,Continued,4.1,1.0,1.0,1.0
+Joint-incentive,Continued,4.11,1.0,1.0,1.0
+Joint-incentive,Continued,4.12,1.0,1.0,1.0
+Joint-incentive,Continued,4.13,1.0,1.0,1.0
+Joint-incentive,Continued,4.14,1.0,1.0,1.0
+Joint-incentive,Continued,4.15,1.0,1.0,1.0
+Joint-incentive,Continued,4.16,1.0,1.0,1.0
+Joint-incentive,Continued,4.17,1.0,1.0,1.0
+Joint-incentive,Continued,4.18,1.0,1.0,1.0
+Joint-incentive,Continued,4.19,1.0,1.0,1.0
+Joint-incentive,Continued,4.2,1.0,1.0,1.0
+Joint-incentive,Continued,4.21,1.0,1.0,1.0
+Joint-incentive,Continued,4.22,1.0,1.0,1.0
+Joint-incentive,Continued,4.23,1.0,1.0,1.0
+Joint-incentive,Continued,4.24,1.0,1.0,1.0
+Joint-incentive,Continued,4.25,1.0,1.0,1.0
+Joint-incentive,Continued,4.26,1.0,1.0,1.0
+Joint-incentive,Continued,4.2700000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.28,1.0,1.0,1.0
+Joint-incentive,Continued,4.29,1.0,1.0,1.0
+Joint-incentive,Continued,4.3,1.0,1.0,1.0
+Joint-incentive,Continued,4.3100000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.32,1.0,1.0,1.0
+Joint-incentive,Continued,4.33,1.0,1.0,1.0
+Joint-incentive,Continued,4.34,1.0,1.0,1.0
+Joint-incentive,Continued,4.3500000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.36,1.0,1.0,1.0
+Joint-incentive,Continued,4.37,1.0,1.0,1.0
+Joint-incentive,Continued,4.38,1.0,1.0,1.0
+Joint-incentive,Continued,4.39,1.0,1.0,1.0
+Joint-incentive,Continued,4.4,1.0,1.0,1.0
+Joint-incentive,Continued,4.41,1.0,1.0,1.0
+Joint-incentive,Continued,4.42,1.0,1.0,1.0
+Joint-incentive,Continued,4.43,1.0,1.0,1.0
+Joint-incentive,Continued,4.44,1.0,1.0,1.0
+Joint-incentive,Continued,4.45,1.0,1.0,1.0
+Joint-incentive,Continued,4.46,1.0,1.0,1.0
+Joint-incentive,Continued,4.47,1.0,1.0,1.0
+Joint-incentive,Continued,4.48,1.0,1.0,1.0
+Joint-incentive,Continued,4.49,1.0,1.0,1.0
+Joint-incentive,Continued,4.5,1.0,1.0,1.0
+Joint-incentive,Continued,4.51,1.0,1.0,1.0
+Joint-incentive,Continued,4.5200000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.53,1.0,1.0,1.0
+Joint-incentive,Continued,4.54,1.0,1.0,1.0
+Joint-incentive,Continued,4.55,1.0,1.0,1.0
+Joint-incentive,Continued,4.5600000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.57,1.0,1.0,1.0
+Joint-incentive,Continued,4.58,1.0,1.0,1.0
+Joint-incentive,Continued,4.59,1.0,1.0,1.0
+Joint-incentive,Continued,4.6000000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.61,1.0,1.0,1.0
+Joint-incentive,Continued,4.62,1.0,1.0,1.0
+Joint-incentive,Continued,4.63,1.0,1.0,1.0
+Joint-incentive,Continued,4.64,1.0,1.0,1.0
+Joint-incentive,Continued,4.65,1.0,1.0,1.0
+Joint-incentive,Continued,4.66,1.0,1.0,1.0
+Joint-incentive,Continued,4.67,1.0,1.0,1.0
+Joint-incentive,Continued,4.68,1.0,1.0,1.0
+Joint-incentive,Continued,4.69,1.0,1.0,1.0
+Joint-incentive,Continued,4.7,1.0,1.0,1.0
+Joint-incentive,Continued,4.71,1.0,1.0,1.0
+Joint-incentive,Continued,4.72,1.0,1.0,1.0
+Joint-incentive,Continued,4.73,1.0,1.0,1.0
+Joint-incentive,Continued,4.74,1.0,1.0,1.0
+Joint-incentive,Continued,4.75,1.0,1.0,1.0
+Joint-incentive,Continued,4.76,1.0,1.0,1.0
+Joint-incentive,Continued,4.7700000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.78,1.0,1.0,1.0
+Joint-incentive,Continued,4.79,1.0,1.0,1.0
+Joint-incentive,Continued,4.8,1.0,1.0,1.0
+Joint-incentive,Continued,4.8100000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.82,1.0,1.0,1.0
+Joint-incentive,Continued,4.83,1.0,1.0,1.0
+Joint-incentive,Continued,4.84,1.0,1.0,1.0
+Joint-incentive,Continued,4.8500000000000005,1.0,1.0,1.0
+Joint-incentive,Continued,4.86,1.0,1.0,1.0
+Joint-incentive,Continued,4.87,1.0,1.0,1.0
+Joint-incentive,Continued,4.88,1.0,1.0,1.0
+Joint-incentive,Continued,4.89,1.0,1.0,1.0
+Joint-incentive,Continued,4.9,1.0,1.0,1.0
+Joint-incentive,Continued,4.91,1.0,1.0,1.0
+Joint-incentive,Continued,4.92,1.0,1.0,1.0
+Joint-incentive,Continued,4.93,1.0,1.0,1.0
+Joint-incentive,Continued,4.94,1.0,1.0,1.0
+Joint-incentive,Continued,4.95,1.0,1.0,1.0
+Joint-incentive,Continued,4.96,1.0,1.0,1.0
+Joint-incentive,Continued,4.97,1.0,1.0,1.0
+Joint-incentive,Continued,4.98,1.0,1.0,1.0
+Joint-incentive,Continued,4.99,1.0,1.0,1.0
+Joint-incentive,Continued,5.0,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.0,0.99,0.99,0.99
+Joint-incentive,Credit exit,0.01,0.9999992602088208,0.9971590522237027,0.9938463558524587
+Joint-incentive,Credit exit,0.02,0.9999999999473206,0.9991987467252716,0.9962206823375536
+Joint-incentive,Credit exit,0.03,0.9999999999999962,0.9997745431938094,0.9976812221055871
+Joint-incentive,Credit exit,0.04,1.0,0.99993662088964,0.998578165636865
+Joint-incentive,Credit exit,0.05,1.0,0.9999821911220778,0.9991284645292392
+Joint-incentive,Credit exit,0.06,1.0,0.9999949970542329,0.9994658936707399
+Joint-incentive,Credit exit,0.07,1.0,0.9999985947366233,0.9996727245875803
+Joint-incentive,Credit exit,0.08,1.0,0.9999996053102337,0.9997994770111657
+Joint-incentive,Credit exit,0.09,1.0,0.9999998891505181,0.9998771447794423
+Joint-incentive,Credit exit,0.1,1.0,0.9999999688685669,0.9999247320668257
+Joint-incentive,Credit exit,0.11,1.0,0.9999999912570697,0.9999538875329508
+Joint-incentive,Credit exit,0.12,1.0,0.9999999975446674,0.9999717497809483
+Joint-incentive,Credit exit,0.13,1.0,0.9999999993104578,0.9999826929807681
+Joint-incentive,Credit exit,0.14,1.0,0.9999999998063536,0.9999893971921299
+Joint-incentive,Credit exit,0.15,1.0,0.9999999999456177,0.9999935044133672
+Joint-incentive,Credit exit,0.16,1.0,0.9999999999847278,0.9999960206221701
+Joint-incentive,Credit exit,0.17,1.0,0.999999999995711,0.9999975621243509
+Joint-incentive,Credit exit,0.18,1.0,0.9999999999987956,0.9999985064916211
+Joint-incentive,Credit exit,0.19,1.0,0.9999999999996618,0.9999990850368179
+Joint-incentive,Credit exit,0.2,1.0,0.999999999999905,0.9999994394692062
+Joint-incentive,Credit exit,0.21,1.0,0.9999999999999734,0.9999996566039664
+Joint-incentive,Credit exit,0.22,1.0,0.9999999999999925,0.9999997896264982
+Joint-incentive,Credit exit,0.23,1.0,0.999999999999998,0.9999998711196296
+Joint-incentive,Credit exit,0.24,1.0,0.9999999999999993,0.9999999210444794
+Joint-incentive,Credit exit,0.25,1.0,0.9999999999999998,0.9999999516297627
+Joint-incentive,Credit exit,0.26,1.0,1.0,0.9999999703671154
+Joint-incentive,Credit exit,0.27,1.0,1.0,0.9999999818461126
+Joint-incentive,Credit exit,0.28,1.0,1.0,0.9999999888784493
+Joint-incentive,Credit exit,0.29,1.0,1.0,0.9999999931866443
+Joint-incentive,Credit exit,0.3,1.0,1.0,0.9999999958259584
+Joint-incentive,Credit exit,0.31,1.0,1.0,0.9999999974428719
+Joint-incentive,Credit exit,0.32,1.0,1.0,0.999999998433436
+Joint-incentive,Credit exit,0.33,1.0,1.0,0.9999999990402815
+Joint-incentive,Credit exit,0.34,1.0,1.0,0.9999999994120512
+Joint-incentive,Credit exit,0.35000000000000003,1.0,1.0,0.999999999639807
+Joint-incentive,Credit exit,0.36,1.0,1.0,0.9999999997793363
+Joint-incentive,Credit exit,0.37,1.0,1.0,0.9999999998648155
+Joint-incentive,Credit exit,0.38,1.0,1.0,0.9999999999171825
+Joint-incentive,Credit exit,0.39,1.0,1.0,0.9999999999492637
+Joint-incentive,Credit exit,0.4,1.0,1.0,0.9999999999689178
+Joint-incentive,Credit exit,0.41000000000000003,1.0,1.0,0.9999999999809581
+Joint-incentive,Credit exit,0.42,1.0,1.0,0.9999999999883344
+Joint-incentive,Credit exit,0.43,1.0,1.0,0.9999999999928533
+Joint-incentive,Credit exit,0.44,1.0,1.0,0.9999999999956217
+Joint-incentive,Credit exit,0.45,1.0,1.0,0.9999999999973177
+Joint-incentive,Credit exit,0.46,1.0,1.0,0.9999999999983569
+Joint-incentive,Credit exit,0.47000000000000003,1.0,1.0,0.9999999999989932
+Joint-incentive,Credit exit,0.48,1.0,1.0,0.9999999999993834
+Joint-incentive,Credit exit,0.49,1.0,1.0,0.9999999999996221
+Joint-incentive,Credit exit,0.5,1.0,1.0,0.9999999999997686
+Joint-incentive,Credit exit,0.51,1.0,1.0,0.9999999999998581
+Joint-incentive,Credit exit,0.52,1.0,1.0,0.9999999999999132
+Joint-incentive,Credit exit,0.53,1.0,1.0,0.9999999999999467
+Joint-incentive,Credit exit,0.54,1.0,1.0,0.9999999999999674
+Joint-incentive,Credit exit,0.55,1.0,1.0,0.99999999999998
+Joint-incentive,Credit exit,0.56,1.0,1.0,0.9999999999999878
+Joint-incentive,Credit exit,0.5700000000000001,1.0,1.0,0.9999999999999925
+Joint-incentive,Credit exit,0.58,1.0,1.0,0.9999999999999953
+Joint-incentive,Credit exit,0.59,1.0,1.0,0.9999999999999971
+Joint-incentive,Credit exit,0.6,1.0,1.0,0.9999999999999982
+Joint-incentive,Credit exit,0.61,1.0,1.0,0.9999999999999989
+Joint-incentive,Credit exit,0.62,1.0,1.0,0.9999999999999993
+Joint-incentive,Credit exit,0.63,1.0,1.0,0.9999999999999996
+Joint-incentive,Credit exit,0.64,1.0,1.0,0.9999999999999998
+Joint-incentive,Credit exit,0.65,1.0,1.0,0.9999999999999998
+Joint-incentive,Credit exit,0.66,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.67,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.68,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.6900000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.7000000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.71,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.72,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.73,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.74,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.75,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.76,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.77,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.78,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.79,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.8,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.81,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.8200000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.8300000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.84,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.85,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.86,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.87,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.88,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.89,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.9,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.91,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.92,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.93,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.9400000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.9500000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.96,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.97,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.98,1.0,1.0,1.0
+Joint-incentive,Credit exit,0.99,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.0,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.01,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.02,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.03,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.04,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.05,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.06,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.07,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.08,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.09,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.1,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.11,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.12,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.1300000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.1400000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.1500000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.16,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.17,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.18,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.19,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.2,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.21,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.22,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.23,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.24,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.25,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.26,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.27,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.28,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.29,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.3,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.31,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.32,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.33,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.34,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.35,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.36,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.37,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.3800000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.3900000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.4000000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.41,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.42,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.43,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.44,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.45,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.46,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.47,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.48,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.49,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.5,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.51,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.52,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.53,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.54,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.55,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.56,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.57,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.58,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.59,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.6,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.61,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.62,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.6300000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.6400000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.6500000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.6600000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.67,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.68,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.69,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.7,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.71,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.72,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.73,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.74,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.75,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.76,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.77,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.78,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.79,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.8,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.81,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.82,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.83,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.84,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.85,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.86,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.87,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.8800000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.8900000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.9000000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.9100000000000001,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.92,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.93,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.94,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.95,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.96,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.97,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.98,1.0,1.0,1.0
+Joint-incentive,Credit exit,1.99,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.0,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.0100000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.02,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.0300000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.04,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.05,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.06,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.07,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.08,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.09,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.1,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.11,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.12,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.13,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.14,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.15,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.16,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.17,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.18,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.19,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.2,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.21,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.22,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.23,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.24,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.25,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.2600000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.27,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.2800000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.29,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.3000000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.31,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.32,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.33,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.34,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.35,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.36,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.37,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.38,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.39,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.4,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.41,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.42,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.43,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.44,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.45,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.46,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.47,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.48,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.49,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.5,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.5100000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.52,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.5300000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.54,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.5500000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.56,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.57,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.58,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.59,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.6,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.61,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.62,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.63,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.64,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.65,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.66,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.67,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.68,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.69,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.7,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.71,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.72,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.73,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.74,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.75,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.7600000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.77,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.7800000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.79,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.8000000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.81,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.82,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.83,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.84,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.85,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.86,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.87,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.88,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.89,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.9,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.91,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.92,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.93,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.94,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.95,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.96,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.97,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.98,1.0,1.0,1.0
+Joint-incentive,Credit exit,2.99,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.0,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.0100000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.02,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.0300000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.04,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.0500000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.06,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.0700000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.08,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.09,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.1,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.11,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.12,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.13,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.14,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.15,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.16,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.17,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.18,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.19,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.2,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.21,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.22,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.23,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.24,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.25,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.2600000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.27,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.2800000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.29,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.3000000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.31,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.3200000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.33,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.34,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.35,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.36,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.37,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.38,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.39,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.4,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.41,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.42,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.43,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.44,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.45,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.46,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.47,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.48,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.49,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.5,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.5100000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.52,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.5300000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.54,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.5500000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.56,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.5700000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.58,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.59,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.6,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.61,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.62,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.63,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.64,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.65,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.66,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.67,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.68,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.69,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.7,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.71,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.72,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.73,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.74,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.75,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.7600000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.77,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.7800000000000002,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.79,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.8000000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.81,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.8200000000000003,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.83,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.84,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.85,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.86,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.87,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.88,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.89,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.9,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.91,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.92,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.93,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.94,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.95,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.96,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.97,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.98,1.0,1.0,1.0
+Joint-incentive,Credit exit,3.99,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.0,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.01,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.0200000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.03,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.04,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.05,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.0600000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.07,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.08,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.09,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.1,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.11,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.12,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.13,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.14,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.15,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.16,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.17,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.18,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.19,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.2,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.21,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.22,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.23,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.24,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.25,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.26,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.2700000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.28,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.29,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.3,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.3100000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.32,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.33,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.34,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.3500000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.36,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.37,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.38,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.39,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.4,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.41,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.42,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.43,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.44,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.45,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.46,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.47,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.48,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.49,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.5,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.51,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.5200000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.53,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.54,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.55,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.5600000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.57,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.58,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.59,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.6000000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.61,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.62,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.63,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.64,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.65,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.66,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.67,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.68,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.69,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.7,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.71,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.72,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.73,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.74,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.75,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.76,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.7700000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.78,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.79,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.8,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.8100000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.82,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.83,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.84,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.8500000000000005,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.86,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.87,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.88,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.89,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.9,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.91,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.92,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.93,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.94,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.95,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.96,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.97,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.98,1.0,1.0,1.0
+Joint-incentive,Credit exit,4.99,1.0,1.0,1.0
+Joint-incentive,Credit exit,5.0,1.0,1.0,1.0
+Joint-incentive,All policy off,0.0,0.99,0.99,0.99
+Joint-incentive,All policy off,0.01,0.9992317792983001,0.9957737428027703,0.9924942054964707
+Joint-incentive,All policy off,0.02,0.9999418237189908,0.9982240272819436,0.9943725529550845
+Joint-incentive,All policy off,0.03,0.9999956107911372,0.9992549562894558,0.9957831025586396
+Joint-incentive,All policy off,0.04,0.9999996694544149,0.9996876586669702,0.9968412642255717
+Joint-incentive,All policy off,0.05,0.9999999751349495,0.9998690988119937,0.997634542288967
+Joint-incentive,All policy off,0.06,0.9999999981309426,0.9999451478135569,0.9982289564761369
+Joint-incentive,All policy off,0.07,0.9999999998595799,0.9999770167387066,0.9986742005953791
+Joint-incentive,All policy off,0.08,0.9999999999894544,0.9999903703334536,0.9990076210948095
+Joint-incentive,All policy off,0.09,0.9999999999992082,0.9999959654051541,0.9992572533731323
+Joint-incentive,All policy off,0.1,0.9999999999999405,0.9999983096308799,0.999444125793897
+Joint-incentive,All policy off,0.11,0.9999999999999956,0.9999992917960379,0.9995840013617836
+Joint-incentive,All policy off,0.12,0.9999999999999996,0.9999997032903017,0.9996886907709878
+Joint-incentive,All policy off,0.13,1.0,0.9999998756909753,0.9997670403882029
+Joint-incentive,All policy off,0.14,1.0,0.9999999479199058,0.9998256745862683
+Joint-incentive,All policy off,0.15,1.0,0.9999999781807651,0.9998695529193631
+Joint-incentive,All policy off,0.16,1.0,0.9999999908587355,0.9999023879966236
+Joint-incentive,All policy off,0.17,1.0,0.9999999961702335,0.9999269586992997
+Joint-incentive,All policy off,0.18,1.0,0.9999999983955072,0.9999453448508029
+Joint-incentive,All policy off,0.19,1.0,0.9999999993277935,0.9999591029803848
+Joint-incentive,All policy off,0.2,1.0,0.9999999997183775,0.9999693979351427
+Joint-incentive,All policy off,0.21,1.0,0.9999999998820135,0.9999771014133716
+Joint-incentive,All policy off,0.22,1.0,0.9999999999505693,0.999982865723108
+Joint-incentive,All policy off,0.23,1.0,0.999999999979291,0.9999871789895437
+Joint-incentive,All policy off,0.24,1.0,0.9999999999913238,0.9999904064740128
+Joint-incentive,All policy off,0.25,1.0,0.9999999999963651,0.9999928214966828
+Joint-incentive,All policy off,0.26,1.0,0.9999999999984772,0.9999946285777913
+Joint-incentive,All policy off,0.27,1.0,0.9999999999993621,0.9999959807550205
+Joint-incentive,All policy off,0.28,1.0,0.9999999999997327,0.9999969925423698
+Joint-incentive,All policy off,0.29,1.0,0.9999999999998881,0.9999977496273205
+Joint-incentive,All policy off,0.3,1.0,0.9999999999999531,0.9999983161271565
+Joint-incentive,All policy off,0.31,1.0,0.9999999999999802,0.9999987400187645
+Joint-incentive,All policy off,0.32,1.0,0.9999999999999918,0.9999990572016468
+Joint-incentive,All policy off,0.33,1.0,0.9999999999999964,0.9999992945381734
+Joint-incentive,All policy off,0.34,1.0,0.9999999999999984,0.999999472128523
+Joint-incentive,All policy off,0.35000000000000003,1.0,0.9999999999999993,0.9999996050129528
+Joint-incentive,All policy off,0.36,1.0,0.9999999999999998,0.9999997044455536
+Joint-incentive,All policy off,0.37,1.0,1.0,0.999999778847359
+Joint-incentive,All policy off,0.38,1.0,1.0,0.9999998345195268
+Joint-incentive,All policy off,0.39,1.0,1.0,0.9999998761769855
+Joint-incentive,All policy off,0.4,1.0,1.0,0.9999999073477465
+Joint-incentive,All policy off,0.41000000000000003,1.0,1.0,0.9999999306716926
+Joint-incentive,All policy off,0.42,1.0,1.0,0.9999999481241526
+Joint-incentive,All policy off,0.43,1.0,1.0,0.9999999611831929
+Joint-incentive,All policy off,0.44,1.0,1.0,0.9999999709547971
+Joint-incentive,All policy off,0.45,1.0,1.0,0.9999999782665328
+Joint-incentive,All policy off,0.46,1.0,1.0,0.9999999837376381
+Joint-incentive,All policy off,0.47000000000000003,1.0,1.0,0.999999987831467
+Joint-incentive,All policy off,0.48,1.0,1.0,0.99999999089473
+Joint-incentive,All policy off,0.49,1.0,1.0,0.9999999931868582
+Joint-incentive,All policy off,0.5,1.0,1.0,0.9999999949019742
+Joint-incentive,All policy off,0.51,1.0,1.0,0.999999996185333
+Joint-incentive,All policy off,0.52,1.0,1.0,0.9999999971456237
+Joint-incentive,All policy off,0.53,1.0,1.0,0.9999999978641743
+Joint-incentive,All policy off,0.54,1.0,1.0,0.9999999984018393
+Joint-incentive,All policy off,0.55,1.0,1.0,0.9999999988041546
+Joint-incentive,All policy off,0.56,1.0,1.0,0.9999999991051924
+Joint-incentive,All policy off,0.5700000000000001,1.0,1.0,0.999999999330448
+Joint-incentive,All policy off,0.58,1.0,1.0,0.9999999994989988
+Joint-incentive,All policy off,0.59,1.0,1.0,0.999999999625119
+Joint-incentive,All policy off,0.6,1.0,1.0,0.9999999997194902
+Joint-incentive,All policy off,0.61,1.0,1.0,0.9999999997901048
+Joint-incentive,All policy off,0.62,1.0,1.0,0.999999999842943
+Joint-incentive,All policy off,0.63,1.0,1.0,0.99999999988248
+Joint-incentive,All policy off,0.64,1.0,1.0,0.9999999999120641
+Joint-incentive,All policy off,0.65,1.0,1.0,0.9999999999342006
+Joint-incentive,All policy off,0.66,1.0,1.0,0.9999999999507647
+Joint-incentive,All policy off,0.67,1.0,1.0,0.999999999963159
+Joint-incentive,All policy off,0.68,1.0,1.0,0.9999999999724334
+Joint-incentive,All policy off,0.6900000000000001,1.0,1.0,0.9999999999793729
+Joint-incentive,All policy off,0.7000000000000001,1.0,1.0,0.9999999999845655
+Joint-incentive,All policy off,0.71,1.0,1.0,0.9999999999884508
+Joint-incentive,All policy off,0.72,1.0,1.0,0.9999999999913582
+Joint-incentive,All policy off,0.73,1.0,1.0,0.9999999999935336
+Joint-incentive,All policy off,0.74,1.0,1.0,0.9999999999951614
+Joint-incentive,All policy off,0.75,1.0,1.0,0.9999999999963796
+Joint-incentive,All policy off,0.76,1.0,1.0,0.9999999999972908
+Joint-incentive,All policy off,0.77,1.0,1.0,0.999999999997973
+Joint-incentive,All policy off,0.78,1.0,1.0,0.9999999999984832
+Joint-incentive,All policy off,0.79,1.0,1.0,0.9999999999988651
+Joint-incentive,All policy off,0.8,1.0,1.0,0.9999999999991507
+Joint-incentive,All policy off,0.81,1.0,1.0,0.9999999999993645
+Joint-incentive,All policy off,0.8200000000000001,1.0,1.0,0.9999999999995246
+Joint-incentive,All policy off,0.8300000000000001,1.0,1.0,0.9999999999996443
+Joint-incentive,All policy off,0.84,1.0,1.0,0.9999999999997338
+Joint-incentive,All policy off,0.85,1.0,1.0,0.9999999999998008
+Joint-incentive,All policy off,0.86,1.0,1.0,0.999999999999851
+Joint-incentive,All policy off,0.87,1.0,1.0,0.9999999999998885
+Joint-incentive,All policy off,0.88,1.0,1.0,0.9999999999999165
+Joint-incentive,All policy off,0.89,1.0,1.0,0.9999999999999376
+Joint-incentive,All policy off,0.9,1.0,1.0,0.9999999999999534
+Joint-incentive,All policy off,0.91,1.0,1.0,0.9999999999999651
+Joint-incentive,All policy off,0.92,1.0,1.0,0.9999999999999738
+Joint-incentive,All policy off,0.93,1.0,1.0,0.9999999999999805
+Joint-incentive,All policy off,0.9400000000000001,1.0,1.0,0.9999999999999853
+Joint-incentive,All policy off,0.9500000000000001,1.0,1.0,0.9999999999999891
+Joint-incentive,All policy off,0.96,1.0,1.0,0.9999999999999918
+Joint-incentive,All policy off,0.97,1.0,1.0,0.9999999999999938
+Joint-incentive,All policy off,0.98,1.0,1.0,0.9999999999999953
+Joint-incentive,All policy off,0.99,1.0,1.0,0.9999999999999967
+Joint-incentive,All policy off,1.0,1.0,1.0,0.9999999999999973
+Joint-incentive,All policy off,1.01,1.0,1.0,0.999999999999998
+Joint-incentive,All policy off,1.02,1.0,1.0,0.9999999999999987
+Joint-incentive,All policy off,1.03,1.0,1.0,0.9999999999999989
+Joint-incentive,All policy off,1.04,1.0,1.0,0.9999999999999991
+Joint-incentive,All policy off,1.05,1.0,1.0,0.9999999999999993
+Joint-incentive,All policy off,1.06,1.0,1.0,0.9999999999999996
+Joint-incentive,All policy off,1.07,1.0,1.0,0.9999999999999996
+Joint-incentive,All policy off,1.08,1.0,1.0,0.9999999999999998
+Joint-incentive,All policy off,1.09,1.0,1.0,0.9999999999999998
+Joint-incentive,All policy off,1.1,1.0,1.0,0.9999999999999998
+Joint-incentive,All policy off,1.11,1.0,1.0,1.0
+Joint-incentive,All policy off,1.12,1.0,1.0,1.0
+Joint-incentive,All policy off,1.1300000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.1400000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.1500000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.16,1.0,1.0,1.0
+Joint-incentive,All policy off,1.17,1.0,1.0,1.0
+Joint-incentive,All policy off,1.18,1.0,1.0,1.0
+Joint-incentive,All policy off,1.19,1.0,1.0,1.0
+Joint-incentive,All policy off,1.2,1.0,1.0,1.0
+Joint-incentive,All policy off,1.21,1.0,1.0,1.0
+Joint-incentive,All policy off,1.22,1.0,1.0,1.0
+Joint-incentive,All policy off,1.23,1.0,1.0,1.0
+Joint-incentive,All policy off,1.24,1.0,1.0,1.0
+Joint-incentive,All policy off,1.25,1.0,1.0,1.0
+Joint-incentive,All policy off,1.26,1.0,1.0,1.0
+Joint-incentive,All policy off,1.27,1.0,1.0,1.0
+Joint-incentive,All policy off,1.28,1.0,1.0,1.0
+Joint-incentive,All policy off,1.29,1.0,1.0,1.0
+Joint-incentive,All policy off,1.3,1.0,1.0,1.0
+Joint-incentive,All policy off,1.31,1.0,1.0,1.0
+Joint-incentive,All policy off,1.32,1.0,1.0,1.0
+Joint-incentive,All policy off,1.33,1.0,1.0,1.0
+Joint-incentive,All policy off,1.34,1.0,1.0,1.0
+Joint-incentive,All policy off,1.35,1.0,1.0,1.0
+Joint-incentive,All policy off,1.36,1.0,1.0,1.0
+Joint-incentive,All policy off,1.37,1.0,1.0,1.0
+Joint-incentive,All policy off,1.3800000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.3900000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.4000000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.41,1.0,1.0,1.0
+Joint-incentive,All policy off,1.42,1.0,1.0,1.0
+Joint-incentive,All policy off,1.43,1.0,1.0,1.0
+Joint-incentive,All policy off,1.44,1.0,1.0,1.0
+Joint-incentive,All policy off,1.45,1.0,1.0,1.0
+Joint-incentive,All policy off,1.46,1.0,1.0,1.0
+Joint-incentive,All policy off,1.47,1.0,1.0,1.0
+Joint-incentive,All policy off,1.48,1.0,1.0,1.0
+Joint-incentive,All policy off,1.49,1.0,1.0,1.0
+Joint-incentive,All policy off,1.5,1.0,1.0,1.0
+Joint-incentive,All policy off,1.51,1.0,1.0,1.0
+Joint-incentive,All policy off,1.52,1.0,1.0,1.0
+Joint-incentive,All policy off,1.53,1.0,1.0,1.0
+Joint-incentive,All policy off,1.54,1.0,1.0,1.0
+Joint-incentive,All policy off,1.55,1.0,1.0,1.0
+Joint-incentive,All policy off,1.56,1.0,1.0,1.0
+Joint-incentive,All policy off,1.57,1.0,1.0,1.0
+Joint-incentive,All policy off,1.58,1.0,1.0,1.0
+Joint-incentive,All policy off,1.59,1.0,1.0,1.0
+Joint-incentive,All policy off,1.6,1.0,1.0,1.0
+Joint-incentive,All policy off,1.61,1.0,1.0,1.0
+Joint-incentive,All policy off,1.62,1.0,1.0,1.0
+Joint-incentive,All policy off,1.6300000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.6400000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.6500000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.6600000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.67,1.0,1.0,1.0
+Joint-incentive,All policy off,1.68,1.0,1.0,1.0
+Joint-incentive,All policy off,1.69,1.0,1.0,1.0
+Joint-incentive,All policy off,1.7,1.0,1.0,1.0
+Joint-incentive,All policy off,1.71,1.0,1.0,1.0
+Joint-incentive,All policy off,1.72,1.0,1.0,1.0
+Joint-incentive,All policy off,1.73,1.0,1.0,1.0
+Joint-incentive,All policy off,1.74,1.0,1.0,1.0
+Joint-incentive,All policy off,1.75,1.0,1.0,1.0
+Joint-incentive,All policy off,1.76,1.0,1.0,1.0
+Joint-incentive,All policy off,1.77,1.0,1.0,1.0
+Joint-incentive,All policy off,1.78,1.0,1.0,1.0
+Joint-incentive,All policy off,1.79,1.0,1.0,1.0
+Joint-incentive,All policy off,1.8,1.0,1.0,1.0
+Joint-incentive,All policy off,1.81,1.0,1.0,1.0
+Joint-incentive,All policy off,1.82,1.0,1.0,1.0
+Joint-incentive,All policy off,1.83,1.0,1.0,1.0
+Joint-incentive,All policy off,1.84,1.0,1.0,1.0
+Joint-incentive,All policy off,1.85,1.0,1.0,1.0
+Joint-incentive,All policy off,1.86,1.0,1.0,1.0
+Joint-incentive,All policy off,1.87,1.0,1.0,1.0
+Joint-incentive,All policy off,1.8800000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.8900000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.9000000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.9100000000000001,1.0,1.0,1.0
+Joint-incentive,All policy off,1.92,1.0,1.0,1.0
+Joint-incentive,All policy off,1.93,1.0,1.0,1.0
+Joint-incentive,All policy off,1.94,1.0,1.0,1.0
+Joint-incentive,All policy off,1.95,1.0,1.0,1.0
+Joint-incentive,All policy off,1.96,1.0,1.0,1.0
+Joint-incentive,All policy off,1.97,1.0,1.0,1.0
+Joint-incentive,All policy off,1.98,1.0,1.0,1.0
+Joint-incentive,All policy off,1.99,1.0,1.0,1.0
+Joint-incentive,All policy off,2.0,1.0,1.0,1.0
+Joint-incentive,All policy off,2.0100000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.02,1.0,1.0,1.0
+Joint-incentive,All policy off,2.0300000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.04,1.0,1.0,1.0
+Joint-incentive,All policy off,2.05,1.0,1.0,1.0
+Joint-incentive,All policy off,2.06,1.0,1.0,1.0
+Joint-incentive,All policy off,2.07,1.0,1.0,1.0
+Joint-incentive,All policy off,2.08,1.0,1.0,1.0
+Joint-incentive,All policy off,2.09,1.0,1.0,1.0
+Joint-incentive,All policy off,2.1,1.0,1.0,1.0
+Joint-incentive,All policy off,2.11,1.0,1.0,1.0
+Joint-incentive,All policy off,2.12,1.0,1.0,1.0
+Joint-incentive,All policy off,2.13,1.0,1.0,1.0
+Joint-incentive,All policy off,2.14,1.0,1.0,1.0
+Joint-incentive,All policy off,2.15,1.0,1.0,1.0
+Joint-incentive,All policy off,2.16,1.0,1.0,1.0
+Joint-incentive,All policy off,2.17,1.0,1.0,1.0
+Joint-incentive,All policy off,2.18,1.0,1.0,1.0
+Joint-incentive,All policy off,2.19,1.0,1.0,1.0
+Joint-incentive,All policy off,2.2,1.0,1.0,1.0
+Joint-incentive,All policy off,2.21,1.0,1.0,1.0
+Joint-incentive,All policy off,2.22,1.0,1.0,1.0
+Joint-incentive,All policy off,2.23,1.0,1.0,1.0
+Joint-incentive,All policy off,2.24,1.0,1.0,1.0
+Joint-incentive,All policy off,2.25,1.0,1.0,1.0
+Joint-incentive,All policy off,2.2600000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.27,1.0,1.0,1.0
+Joint-incentive,All policy off,2.2800000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.29,1.0,1.0,1.0
+Joint-incentive,All policy off,2.3000000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,2.31,1.0,1.0,1.0
+Joint-incentive,All policy off,2.32,1.0,1.0,1.0
+Joint-incentive,All policy off,2.33,1.0,1.0,1.0
+Joint-incentive,All policy off,2.34,1.0,1.0,1.0
+Joint-incentive,All policy off,2.35,1.0,1.0,1.0
+Joint-incentive,All policy off,2.36,1.0,1.0,1.0
+Joint-incentive,All policy off,2.37,1.0,1.0,1.0
+Joint-incentive,All policy off,2.38,1.0,1.0,1.0
+Joint-incentive,All policy off,2.39,1.0,1.0,1.0
+Joint-incentive,All policy off,2.4,1.0,1.0,1.0
+Joint-incentive,All policy off,2.41,1.0,1.0,1.0
+Joint-incentive,All policy off,2.42,1.0,1.0,1.0
+Joint-incentive,All policy off,2.43,1.0,1.0,1.0
+Joint-incentive,All policy off,2.44,1.0,1.0,1.0
+Joint-incentive,All policy off,2.45,1.0,1.0,1.0
+Joint-incentive,All policy off,2.46,1.0,1.0,1.0
+Joint-incentive,All policy off,2.47,1.0,1.0,1.0
+Joint-incentive,All policy off,2.48,1.0,1.0,1.0
+Joint-incentive,All policy off,2.49,1.0,1.0,1.0
+Joint-incentive,All policy off,2.5,1.0,1.0,1.0
+Joint-incentive,All policy off,2.5100000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.52,1.0,1.0,1.0
+Joint-incentive,All policy off,2.5300000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.54,1.0,1.0,1.0
+Joint-incentive,All policy off,2.5500000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,2.56,1.0,1.0,1.0
+Joint-incentive,All policy off,2.57,1.0,1.0,1.0
+Joint-incentive,All policy off,2.58,1.0,1.0,1.0
+Joint-incentive,All policy off,2.59,1.0,1.0,1.0
+Joint-incentive,All policy off,2.6,1.0,1.0,1.0
+Joint-incentive,All policy off,2.61,1.0,1.0,1.0
+Joint-incentive,All policy off,2.62,1.0,1.0,1.0
+Joint-incentive,All policy off,2.63,1.0,1.0,1.0
+Joint-incentive,All policy off,2.64,1.0,1.0,1.0
+Joint-incentive,All policy off,2.65,1.0,1.0,1.0
+Joint-incentive,All policy off,2.66,1.0,1.0,1.0
+Joint-incentive,All policy off,2.67,1.0,1.0,1.0
+Joint-incentive,All policy off,2.68,1.0,1.0,1.0
+Joint-incentive,All policy off,2.69,1.0,1.0,1.0
+Joint-incentive,All policy off,2.7,1.0,1.0,1.0
+Joint-incentive,All policy off,2.71,1.0,1.0,1.0
+Joint-incentive,All policy off,2.72,1.0,1.0,1.0
+Joint-incentive,All policy off,2.73,1.0,1.0,1.0
+Joint-incentive,All policy off,2.74,1.0,1.0,1.0
+Joint-incentive,All policy off,2.75,1.0,1.0,1.0
+Joint-incentive,All policy off,2.7600000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.77,1.0,1.0,1.0
+Joint-incentive,All policy off,2.7800000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,2.79,1.0,1.0,1.0
+Joint-incentive,All policy off,2.8000000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,2.81,1.0,1.0,1.0
+Joint-incentive,All policy off,2.82,1.0,1.0,1.0
+Joint-incentive,All policy off,2.83,1.0,1.0,1.0
+Joint-incentive,All policy off,2.84,1.0,1.0,1.0
+Joint-incentive,All policy off,2.85,1.0,1.0,1.0
+Joint-incentive,All policy off,2.86,1.0,1.0,1.0
+Joint-incentive,All policy off,2.87,1.0,1.0,1.0
+Joint-incentive,All policy off,2.88,1.0,1.0,1.0
+Joint-incentive,All policy off,2.89,1.0,1.0,1.0
+Joint-incentive,All policy off,2.9,1.0,1.0,1.0
+Joint-incentive,All policy off,2.91,1.0,1.0,1.0
+Joint-incentive,All policy off,2.92,1.0,1.0,1.0
+Joint-incentive,All policy off,2.93,1.0,1.0,1.0
+Joint-incentive,All policy off,2.94,1.0,1.0,1.0
+Joint-incentive,All policy off,2.95,1.0,1.0,1.0
+Joint-incentive,All policy off,2.96,1.0,1.0,1.0
+Joint-incentive,All policy off,2.97,1.0,1.0,1.0
+Joint-incentive,All policy off,2.98,1.0,1.0,1.0
+Joint-incentive,All policy off,2.99,1.0,1.0,1.0
+Joint-incentive,All policy off,3.0,1.0,1.0,1.0
+Joint-incentive,All policy off,3.0100000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.02,1.0,1.0,1.0
+Joint-incentive,All policy off,3.0300000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.04,1.0,1.0,1.0
+Joint-incentive,All policy off,3.0500000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.06,1.0,1.0,1.0
+Joint-incentive,All policy off,3.0700000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.08,1.0,1.0,1.0
+Joint-incentive,All policy off,3.09,1.0,1.0,1.0
+Joint-incentive,All policy off,3.1,1.0,1.0,1.0
+Joint-incentive,All policy off,3.11,1.0,1.0,1.0
+Joint-incentive,All policy off,3.12,1.0,1.0,1.0
+Joint-incentive,All policy off,3.13,1.0,1.0,1.0
+Joint-incentive,All policy off,3.14,1.0,1.0,1.0
+Joint-incentive,All policy off,3.15,1.0,1.0,1.0
+Joint-incentive,All policy off,3.16,1.0,1.0,1.0
+Joint-incentive,All policy off,3.17,1.0,1.0,1.0
+Joint-incentive,All policy off,3.18,1.0,1.0,1.0
+Joint-incentive,All policy off,3.19,1.0,1.0,1.0
+Joint-incentive,All policy off,3.2,1.0,1.0,1.0
+Joint-incentive,All policy off,3.21,1.0,1.0,1.0
+Joint-incentive,All policy off,3.22,1.0,1.0,1.0
+Joint-incentive,All policy off,3.23,1.0,1.0,1.0
+Joint-incentive,All policy off,3.24,1.0,1.0,1.0
+Joint-incentive,All policy off,3.25,1.0,1.0,1.0
+Joint-incentive,All policy off,3.2600000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.27,1.0,1.0,1.0
+Joint-incentive,All policy off,3.2800000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.29,1.0,1.0,1.0
+Joint-incentive,All policy off,3.3000000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.31,1.0,1.0,1.0
+Joint-incentive,All policy off,3.3200000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.33,1.0,1.0,1.0
+Joint-incentive,All policy off,3.34,1.0,1.0,1.0
+Joint-incentive,All policy off,3.35,1.0,1.0,1.0
+Joint-incentive,All policy off,3.36,1.0,1.0,1.0
+Joint-incentive,All policy off,3.37,1.0,1.0,1.0
+Joint-incentive,All policy off,3.38,1.0,1.0,1.0
+Joint-incentive,All policy off,3.39,1.0,1.0,1.0
+Joint-incentive,All policy off,3.4,1.0,1.0,1.0
+Joint-incentive,All policy off,3.41,1.0,1.0,1.0
+Joint-incentive,All policy off,3.42,1.0,1.0,1.0
+Joint-incentive,All policy off,3.43,1.0,1.0,1.0
+Joint-incentive,All policy off,3.44,1.0,1.0,1.0
+Joint-incentive,All policy off,3.45,1.0,1.0,1.0
+Joint-incentive,All policy off,3.46,1.0,1.0,1.0
+Joint-incentive,All policy off,3.47,1.0,1.0,1.0
+Joint-incentive,All policy off,3.48,1.0,1.0,1.0
+Joint-incentive,All policy off,3.49,1.0,1.0,1.0
+Joint-incentive,All policy off,3.5,1.0,1.0,1.0
+Joint-incentive,All policy off,3.5100000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.52,1.0,1.0,1.0
+Joint-incentive,All policy off,3.5300000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.54,1.0,1.0,1.0
+Joint-incentive,All policy off,3.5500000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.56,1.0,1.0,1.0
+Joint-incentive,All policy off,3.5700000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.58,1.0,1.0,1.0
+Joint-incentive,All policy off,3.59,1.0,1.0,1.0
+Joint-incentive,All policy off,3.6,1.0,1.0,1.0
+Joint-incentive,All policy off,3.61,1.0,1.0,1.0
+Joint-incentive,All policy off,3.62,1.0,1.0,1.0
+Joint-incentive,All policy off,3.63,1.0,1.0,1.0
+Joint-incentive,All policy off,3.64,1.0,1.0,1.0
+Joint-incentive,All policy off,3.65,1.0,1.0,1.0
+Joint-incentive,All policy off,3.66,1.0,1.0,1.0
+Joint-incentive,All policy off,3.67,1.0,1.0,1.0
+Joint-incentive,All policy off,3.68,1.0,1.0,1.0
+Joint-incentive,All policy off,3.69,1.0,1.0,1.0
+Joint-incentive,All policy off,3.7,1.0,1.0,1.0
+Joint-incentive,All policy off,3.71,1.0,1.0,1.0
+Joint-incentive,All policy off,3.72,1.0,1.0,1.0
+Joint-incentive,All policy off,3.73,1.0,1.0,1.0
+Joint-incentive,All policy off,3.74,1.0,1.0,1.0
+Joint-incentive,All policy off,3.75,1.0,1.0,1.0
+Joint-incentive,All policy off,3.7600000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.77,1.0,1.0,1.0
+Joint-incentive,All policy off,3.7800000000000002,1.0,1.0,1.0
+Joint-incentive,All policy off,3.79,1.0,1.0,1.0
+Joint-incentive,All policy off,3.8000000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.81,1.0,1.0,1.0
+Joint-incentive,All policy off,3.8200000000000003,1.0,1.0,1.0
+Joint-incentive,All policy off,3.83,1.0,1.0,1.0
+Joint-incentive,All policy off,3.84,1.0,1.0,1.0
+Joint-incentive,All policy off,3.85,1.0,1.0,1.0
+Joint-incentive,All policy off,3.86,1.0,1.0,1.0
+Joint-incentive,All policy off,3.87,1.0,1.0,1.0
+Joint-incentive,All policy off,3.88,1.0,1.0,1.0
+Joint-incentive,All policy off,3.89,1.0,1.0,1.0
+Joint-incentive,All policy off,3.9,1.0,1.0,1.0
+Joint-incentive,All policy off,3.91,1.0,1.0,1.0
+Joint-incentive,All policy off,3.92,1.0,1.0,1.0
+Joint-incentive,All policy off,3.93,1.0,1.0,1.0
+Joint-incentive,All policy off,3.94,1.0,1.0,1.0
+Joint-incentive,All policy off,3.95,1.0,1.0,1.0
+Joint-incentive,All policy off,3.96,1.0,1.0,1.0
+Joint-incentive,All policy off,3.97,1.0,1.0,1.0
+Joint-incentive,All policy off,3.98,1.0,1.0,1.0
+Joint-incentive,All policy off,3.99,1.0,1.0,1.0
+Joint-incentive,All policy off,4.0,1.0,1.0,1.0
+Joint-incentive,All policy off,4.01,1.0,1.0,1.0
+Joint-incentive,All policy off,4.0200000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.03,1.0,1.0,1.0
+Joint-incentive,All policy off,4.04,1.0,1.0,1.0
+Joint-incentive,All policy off,4.05,1.0,1.0,1.0
+Joint-incentive,All policy off,4.0600000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.07,1.0,1.0,1.0
+Joint-incentive,All policy off,4.08,1.0,1.0,1.0
+Joint-incentive,All policy off,4.09,1.0,1.0,1.0
+Joint-incentive,All policy off,4.1,1.0,1.0,1.0
+Joint-incentive,All policy off,4.11,1.0,1.0,1.0
+Joint-incentive,All policy off,4.12,1.0,1.0,1.0
+Joint-incentive,All policy off,4.13,1.0,1.0,1.0
+Joint-incentive,All policy off,4.14,1.0,1.0,1.0
+Joint-incentive,All policy off,4.15,1.0,1.0,1.0
+Joint-incentive,All policy off,4.16,1.0,1.0,1.0
+Joint-incentive,All policy off,4.17,1.0,1.0,1.0
+Joint-incentive,All policy off,4.18,1.0,1.0,1.0
+Joint-incentive,All policy off,4.19,1.0,1.0,1.0
+Joint-incentive,All policy off,4.2,1.0,1.0,1.0
+Joint-incentive,All policy off,4.21,1.0,1.0,1.0
+Joint-incentive,All policy off,4.22,1.0,1.0,1.0
+Joint-incentive,All policy off,4.23,1.0,1.0,1.0
+Joint-incentive,All policy off,4.24,1.0,1.0,1.0
+Joint-incentive,All policy off,4.25,1.0,1.0,1.0
+Joint-incentive,All policy off,4.26,1.0,1.0,1.0
+Joint-incentive,All policy off,4.2700000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.28,1.0,1.0,1.0
+Joint-incentive,All policy off,4.29,1.0,1.0,1.0
+Joint-incentive,All policy off,4.3,1.0,1.0,1.0
+Joint-incentive,All policy off,4.3100000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.32,1.0,1.0,1.0
+Joint-incentive,All policy off,4.33,1.0,1.0,1.0
+Joint-incentive,All policy off,4.34,1.0,1.0,1.0
+Joint-incentive,All policy off,4.3500000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.36,1.0,1.0,1.0
+Joint-incentive,All policy off,4.37,1.0,1.0,1.0
+Joint-incentive,All policy off,4.38,1.0,1.0,1.0
+Joint-incentive,All policy off,4.39,1.0,1.0,1.0
+Joint-incentive,All policy off,4.4,1.0,1.0,1.0
+Joint-incentive,All policy off,4.41,1.0,1.0,1.0
+Joint-incentive,All policy off,4.42,1.0,1.0,1.0
+Joint-incentive,All policy off,4.43,1.0,1.0,1.0
+Joint-incentive,All policy off,4.44,1.0,1.0,1.0
+Joint-incentive,All policy off,4.45,1.0,1.0,1.0
+Joint-incentive,All policy off,4.46,1.0,1.0,1.0
+Joint-incentive,All policy off,4.47,1.0,1.0,1.0
+Joint-incentive,All policy off,4.48,1.0,1.0,1.0
+Joint-incentive,All policy off,4.49,1.0,1.0,1.0
+Joint-incentive,All policy off,4.5,1.0,1.0,1.0
+Joint-incentive,All policy off,4.51,1.0,1.0,1.0
+Joint-incentive,All policy off,4.5200000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.53,1.0,1.0,1.0
+Joint-incentive,All policy off,4.54,1.0,1.0,1.0
+Joint-incentive,All policy off,4.55,1.0,1.0,1.0
+Joint-incentive,All policy off,4.5600000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.57,1.0,1.0,1.0
+Joint-incentive,All policy off,4.58,1.0,1.0,1.0
+Joint-incentive,All policy off,4.59,1.0,1.0,1.0
+Joint-incentive,All policy off,4.6000000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.61,1.0,1.0,1.0
+Joint-incentive,All policy off,4.62,1.0,1.0,1.0
+Joint-incentive,All policy off,4.63,1.0,1.0,1.0
+Joint-incentive,All policy off,4.64,1.0,1.0,1.0
+Joint-incentive,All policy off,4.65,1.0,1.0,1.0
+Joint-incentive,All policy off,4.66,1.0,1.0,1.0
+Joint-incentive,All policy off,4.67,1.0,1.0,1.0
+Joint-incentive,All policy off,4.68,1.0,1.0,1.0
+Joint-incentive,All policy off,4.69,1.0,1.0,1.0
+Joint-incentive,All policy off,4.7,1.0,1.0,1.0
+Joint-incentive,All policy off,4.71,1.0,1.0,1.0
+Joint-incentive,All policy off,4.72,1.0,1.0,1.0
+Joint-incentive,All policy off,4.73,1.0,1.0,1.0
+Joint-incentive,All policy off,4.74,1.0,1.0,1.0
+Joint-incentive,All policy off,4.75,1.0,1.0,1.0
+Joint-incentive,All policy off,4.76,1.0,1.0,1.0
+Joint-incentive,All policy off,4.7700000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.78,1.0,1.0,1.0
+Joint-incentive,All policy off,4.79,1.0,1.0,1.0
+Joint-incentive,All policy off,4.8,1.0,1.0,1.0
+Joint-incentive,All policy off,4.8100000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.82,1.0,1.0,1.0
+Joint-incentive,All policy off,4.83,1.0,1.0,1.0
+Joint-incentive,All policy off,4.84,1.0,1.0,1.0
+Joint-incentive,All policy off,4.8500000000000005,1.0,1.0,1.0
+Joint-incentive,All policy off,4.86,1.0,1.0,1.0
+Joint-incentive,All policy off,4.87,1.0,1.0,1.0
+Joint-incentive,All policy off,4.88,1.0,1.0,1.0
+Joint-incentive,All policy off,4.89,1.0,1.0,1.0
+Joint-incentive,All policy off,4.9,1.0,1.0,1.0
+Joint-incentive,All policy off,4.91,1.0,1.0,1.0
+Joint-incentive,All policy off,4.92,1.0,1.0,1.0
+Joint-incentive,All policy off,4.93,1.0,1.0,1.0
+Joint-incentive,All policy off,4.94,1.0,1.0,1.0
+Joint-incentive,All policy off,4.95,1.0,1.0,1.0
+Joint-incentive,All policy off,4.96,1.0,1.0,1.0
+Joint-incentive,All policy off,4.97,1.0,1.0,1.0
+Joint-incentive,All policy off,4.98,1.0,1.0,1.0
+Joint-incentive,All policy off,4.99,1.0,1.0,1.0
+Joint-incentive,All policy off,5.0,1.0,1.0,1.0

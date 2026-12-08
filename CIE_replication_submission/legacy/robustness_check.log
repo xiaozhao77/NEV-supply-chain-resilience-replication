@@ -1,0 +1,18 @@
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+/private/tmp/CIE-audit/legacy/robustness_check.py:255: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Scenario                                Ratio  Stable point
+--------------------------------------------------------------------
+(a) Baseline scenario (low incentives)     5%  E(1,1,1)
+(a) Baseline scenario (low incentives)    10%  E(0,0,0)
+(a) Baseline scenario (low incentives)    15%  E(0,0,0)
+(b) Reputation-driven scenario (medium)     5%  E(1,1,1)
+(b) Reputation-driven scenario (medium)    10%  E(0,0,0)
+(b) Reputation-driven scenario (medium)    15%  E(0,0,0)
+(c) High policy-incentive scenario         5%  E(1,1,1)
+(c) High policy-incentive scenario        10%  E(1,1,1)
+(c) High policy-incentive scenario        15%  E(1,1,1)
+
+Saved -> /private/tmp/CIE-audit/legacy/NEV_figures_publication/fig_robustness.png  (+tiff/pdf/eps/svg)
+
+Done. Font used: Times New Roman
